@@ -2,8 +2,8 @@
  "schema": 2,
  "source": "WHO International Clinical Trials Registry Platform (ICTRP)",
  "sourceUrl": "https://trialsearch.who.int/",
- "generated": "2026-11-29T13:27:14+00:00",
- "oldestRecord": "2026-11-23",
+ "generated": "2026-11-30T15:32:03+00:00",
+ "oldestRecord": "2026-11-26",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -45,7 +45,7 @@
    "id": "NL-OMON57205",
    "title": "*Childhood brain Cancer, InSight in Sight; New EXpertise on Tailored ophthalmological follow up in a prospective nationwide study in the Netherlands*",
    "scientificTitle": "*Childhood brain Cancer, InSight in Sight; New EXpertise on Tailored ophthalmological follow up in a prospective nationwide study in the Netherlands* - CCISS Next study",
-   "conditions": "10047518",
+   "conditions": "Visual decline visual impairment",
    "interventions": "",
    "sponsor": "Universitair Medisch Centrum Utrecht",
    "phase": "",
@@ -191,9 +191,7 @@
    "registered": "2023-01-23",
    "firstEnrolment": "2023-02-27",
    "lastUpdated": "2024-11-11",
-   "otherIds": [
-    "NCT05566795"
-   ],
+   "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NL-OMON53920"
   },
   {
@@ -203,7 +201,7 @@
    "id": "ACTRN12626001060336",
    "title": "A phase II clinical trial to assess safety and efficacy of personalised mRNA vaccine for children and young adults with high-risk brain tumours",
    "scientificTitle": "Multicentre, investigator-initiated phase II clinical trial to assess safety and efficacy of personalised mRNA vaccine targeting tumour-associated neoantigens in children and young adults with high-risk brain tumours: the PaedNeoVax study",
-   "conditions": "Brain Cancer; Brain Cancer",
+   "conditions": "Cancer - Children's - Brain",
    "interventions": "PTX-108 is a personalised mRNA anti-tumour vaccine designed for the treatment of young patients with brain cancer. The vaccine comprises an individualised mRNA sequence encapsulated in a common lipid nanoparticle. The personalised vaccine is generated from a participant's neoantigens and tumour-associated antigens. This phase II clinical trial will investigate the safety and efficacy of the personalised PTX-108 mRNA cancer vaccine in paediatric and young adult patients with high-risk brain tumours including relapsed or refractory high-grade tumours and patients with newly diagnosed Diffuse Mid",
    "sponsor": "Australian and New Zealand Children's Haematology Oncology Group",
    "phase": "Phase 2",
@@ -218,7 +216,7 @@
    "enrolledRaw": "65",
    "registered": "2026-08-27",
    "firstEnrolment": "2026-10-30",
-   "lastUpdated": "2026-11-09",
+   "lastUpdated": "2026-11-23",
    "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ACTRN12626001060336"
   },
@@ -229,7 +227,7 @@
    "id": "NL-OMON30368",
    "title": "A Phase II Study of Concurrent Radiation and Temozolomide Followed by Temozolomide and Lomustine (CCNU) in the Treatment of Children with High Grade Glioma",
    "scientificTitle": "A Phase II Study of Concurrent Radiation and Temozolomide Followed by Temozolomide and Lomustine (CCNU) in the Treatment of Children with High Grade Glioma - Temozolomide and Lomustine for children with a high grade glioma",
-   "conditions": "10029211",
+   "conditions": "High Grade Glioma; malignant Brain tumor",
    "interventions": "See study design",
    "sponsor": "Stichting Kinderoncologie Nederland",
    "phase": "2",
@@ -563,9 +561,7 @@
    "registered": "2022-08-26",
    "firstEnrolment": "2022-09-27",
    "lastUpdated": "2026-06-29",
-   "otherIds": [
-    "NCT05503264"
-   ],
+   "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=JPRN-jRCT2011220016"
   },
   {
@@ -863,7 +859,7 @@
    "id": "ACTRN12624000884505",
    "title": "BrainPOP Precision: Implementation of precision medicine into the care of patients with brain cancers",
    "scientificTitle": "BrainPOP Precision: Evaluating the feasibility and impact of the implementation of precision medicine into the care of patients with brain cancers",
-   "conditions": "Brain cancer ;Central nervous system cancer;Glioblastoma; Brain cancer Central nervous system cancer Glioblastoma",
+   "conditions": "Cancer - Brain",
    "interventions": "Molecular profiling will be completed on participant's tumour tissue samples taken during routine operations. CSF will be taken during the same operations where safe and feasible. Participants may opt-in to an additional consent of lumbar puncture for collection of CSF where deemed appropriate by the treating clinician, however this is not required and is optional. Blood samples will be taken longitudinally at enrolment, throughout treatment and during follow up. BrainPOP Precision aims to deliver prospective real time molecular characterisation of CNS tumours. Biospecimens including tumour ti",
    "sponsor": "Walter and Eliza Hall Institute of Medical Research",
    "phase": "Not Applicable",
@@ -942,7 +938,7 @@
    "title": "Clinical Outcomes of Treatment in Pediatric Medulloblastoma Based on Molecular Subgroup: A Single-center Experience.",
    "scientificTitle": "Clinical Outcomes of Treatment in Pediatric Medulloblastoma Based on Molecular Subgroup: A Single-center Experience.",
    "conditions": "Medulloblastoma Medulloblastoma Molecular Subgroup overall survival",
-   "interventions": "Treatment",
+   "interventions": "Pediatric medulloblastoma patients treated at King Chulalongkorn memorial hospital from 2008 till 2019",
    "sponsor": "Ratchadapiseksompotch Fund,Faculty of Medicine, Chulalongkorn university",
    "phase": "N/A",
    "studyType": "Observational",
@@ -1139,9 +1135,7 @@
    "registered": "2009-05-22",
    "firstEnrolment": "2009-03-26",
    "lastUpdated": "2021-11-24",
-   "otherIds": [
-    "NCT00761280"
-   ],
+   "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTRI%2F2009%2F091%2F000171"
   },
   {
@@ -1273,7 +1267,9 @@
    "registered": "2022-09-05",
    "firstEnrolment": "2023-08-14",
    "lastUpdated": "2026-08-03",
-   "otherIds": [],
+   "otherIds": [
+    "NCT02300766"
+   ],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NL-OMON53502"
   },
   {
@@ -1309,7 +1305,7 @@
    "id": "IRCT20240112060688N1",
    "title": "Everolimus in sub ependymal giant cell astrocytoma",
    "scientificTitle": "Efficacy of Everolimus in pediatric patients with tuberous sclerosis and sub ependymal giant cell astrocytoma",
-   "conditions": "Q85.1",
+   "conditions": "tuberous sclerosis. Tuberous sclerosis",
    "interventions": "Intervention group: eligible children (aged under ?? years old) with a definite diagnosis of tuberous sclerosis complex will be included by convenience sampling method based on the inclusion exclusion criteria: Everolimus will be administered orally at a starting dose of ?.? mg/m? body surface area per day for ?? months duration and adjusted to attain blood trough concentrations of ?-?? ng/mL considering toxic side effects. All patients were monitored for adverse effects during everolimus treatment, like stomatitis, aphthous ulcer, flushing, hypertension, peripheral edema, hyperglycemia, abdom",
    "sponsor": "Shiraz University of Medical Sciences",
    "phase": "4",
@@ -1504,7 +1500,7 @@
    "id": "DRKS00017089",
    "title": "German HIT-LOGGIC-Registry, Prospective multicenter registry for children and adolescents with low-grade glioma",
    "scientificTitle": "German HIT-LOGGIC-Registry, Prospective multicenter registry for children and adolescents with low-grade glioma - German HIT-LOGGIC-Registry",
-   "conditions": "Cerebrum, except lobes and ventricles",
+   "conditions": "Brain, unspecified",
    "interventions": "Group 1: Cliinical patient data are recorded. These will be linked with biological and molecular data of the tumors from the LOGGIC Bioclinical Databank",
    "sponsor": "Charité - Universitätsmedizin Berlin",
    "phase": "",
@@ -1531,7 +1527,7 @@
    "title": "h-R3 MaB and radiotherapy in pediatric patients with intrinsic diffuse astrocytomas of brain stem, phase II.",
    "scientificTitle": "Use of h-R3 MaB and radiotherapy in treatment of pediatric patients with intrinsic diffuse astrocytomas of brain stem",
    "conditions": "Brain Neoplasms",
-   "interventions": "Antibodies, Monoclonal",
+   "interventions": "AcMh-R3",
    "sponsor": "Center of Molecular Immunology(CIM)",
    "phase": "2",
    "studyType": "Interventional",
@@ -1634,7 +1630,7 @@
    "id": "DRKS00035830",
    "title": "Influence of a motor-cognitive exercise program on cognitive performance, cancer-related fatigue and brain activity in pediatric oncology patients during the acute phase.",
    "scientificTitle": "Influence of a motor-cognitive exercise program on cognitive performance, cancer-related fatigue and brain activity in pediatric oncology patients during the acute phase. - ExerBrain study",
-   "conditions": "Malignant neoplasms",
+   "conditions": "C00-C97",
    "interventions": "Group 1: Motor-cognitive training program: in the intervention group, a 5-week motor-cognitive movement-oriented program is integrated into the patients daily routine. The exercise program is conducted twice a week and ten times in total, both individually on the inpatient unit and online in a small group. The motor-cognitive training consists of the simultaneous execution of an active movement and a cognitive task (dual task). Group 2: Motor training: in the observation group, a 5-week motor exercise program is integrated into the patients' daily routine. These consist of a combination of str",
    "sponsor": "Deutsche Sporthochschule Köln, Institut für Bewegungs- und Neurowissenschaft",
    "phase": "N/A",
@@ -1766,7 +1762,9 @@
    "registered": "2023-02-27",
    "firstEnrolment": "2023-10-24",
    "lastUpdated": "2026-08-31",
-   "otherIds": [],
+   "otherIds": [
+    "NCT03243461"
+   ],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NL-OMON54159"
   },
   {
@@ -1876,7 +1874,7 @@
    "id": "JPRN-jRCT1050220134",
    "title": "Long-term observational study for pediatric brain tumors",
    "scientificTitle": "Long-term observational study for pediatric brain tumors - PBT-LTFU",
-   "conditions": "brain tumor",
+   "conditions": "D001932",
    "interventions": "",
    "sponsor": "Fujisaki Hiroyuki",
    "phase": "N/A",
@@ -1900,7 +1898,7 @@
    "id": "JPRN-jRCTs071190010",
    "title": "Memantine RCT",
    "scientificTitle": "Efficacy of memantine treatment for the prevention and restoration to cognitive dysfunction in high grade glioma patients receiving radiotherapy combined with hyperbaric oxygenation: randomized phase 3 study",
-   "conditions": "Malignant glioma classified as Grade3-4 by WHO classification 2016 gliobalastoma, anaplastic astrocytoma,anaplastic oligodendroglioma",
+   "conditions": "9440,9441,9442/3,9401,9451,9460,9382",
    "interventions": "1)Arm A: Patients randomly selected group have placebo tablets during radiotherapy 2)Arm B:Patients have 5mg of memantine during radiotherapy. 3)Arm C: Patients have 20mg of memantine during radiotherapy. They begin to have 5mg of memantine in the first week.Then a dose is escalating 5mg per week.",
    "sponsor": "Hamasaki Tadashi",
    "phase": "3",
@@ -1924,7 +1922,7 @@
    "id": "ACTRN12622000045718",
    "title": "METMED: Metformin for cognitive and brain recovery in children treated for a brain tumour",
    "scientificTitle": "Phase III randomized double-blind placebo-controlled trial of metformin for cognitive recovery and white matter growth in paediatric patients with a brain tumour",
-   "conditions": "Brain Tumour; Brain Tumour",
+   "conditions": "Cancer - Children's - Brain",
    "interventions": "For all participants in the treatment group, the intervention is as follows: Week 1: 500mg/m^2 metformin hydrochloride tablet administered orally once per day Weeks 2-16: 1000 mg/m^2 metformin hydrochloride tablet administered orally once per day Doses will be rounded to increments of half tablets (250mg, 500mg, 750mg and 1000mg). Pill counts will be conducted to calculate percent adherence to therapy based on the number of pills consumed vs. anticipated pill consumption.",
    "sponsor": "The Hospital for Sick Children (SickKids), Canada",
    "phase": "Phase 3",
@@ -2133,7 +2131,7 @@
    "id": "ACTRN12626000585325",
    "title": "PaedNeoVax - A phase I clinical trial to assess safety and efficacy of personalised mRNA vaccine for children and young adults with high-risk brain tumours",
    "scientificTitle": "Multicentre, investigator-initiated phase I clinical trial to assess safety and efficacy of personalised mRNA vaccine targeting tumour-associated neoantigens in children and young adults with high-risk brain tumours: the PaedNeoVax study",
-   "conditions": "Cancer - Children's - Brain",
+   "conditions": "Brain Cancer; Brain Cancer",
    "interventions": "PTX-108 is a personalised mRNA anti-tumour vaccine designed for the treatment of young patients with brain cancer. The vaccine comprises an individualised mRNA sequence encapsulated in a common lipid nanoparticle. This phase I clinical trial will investigate the safety and efficacy of the personalised PTX-108 mRNA cancer vaccine in paediatric and young adult patients with high-risk brain tumours including relapsed or refractory high-grade tumours and patients with newly diagnosed Diffuse Midline Glioma (DMG) following completion of radiation therapy. Phase I of the trial will evaluate safety o",
    "sponsor": "Australian and New Zealand Children's Haematology Oncology Group",
    "phase": "Phase 1",
@@ -2939,7 +2937,7 @@
    "id": "NL-OMON56817",
    "title": "Verb processing and verb learning in children with paediatric posterior fossa tumours",
    "scientificTitle": "Verb processing and verb learning in children with paediatric posterior fossa tumours - VePLIC-PFTs",
-   "conditions": "brain tumors cancer",
+   "conditions": "10009720",
    "interventions": "",
    "sponsor": "Rijksuniversiteit Groningen",
    "phase": "NA",
@@ -3192,7 +3190,9 @@
    "registered": "2020-06-24",
    "firstEnrolment": "2020-07-08",
    "lastUpdated": "2026-06-29",
-   "otherIds": [],
+   "otherIds": [
+    "NCT04458272"
+   ],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=JPRN-jRCT2080225243"
   },
   {
@@ -3408,7 +3408,7 @@
    "id": "ACTRN12618001934235",
    "title": "A study to evaluate the safety,tolerability and pharmacokinetics of ACT001 in children with advanced brain and solid tumors",
    "scientificTitle": "A phase 1 dose-escalation study to evaluate the safety, tolerability and pharmacokinetics of ACT001 in children with advanced brain and solid tumors.",
-   "conditions": "Cancer - Children's - Other",
+   "conditions": "Cancer - Children's - Brain",
    "interventions": "ACT001 self administration will be done twice-daily, in the morning and in the evening, separated by approximately 12 hours and within 30 minutes of completing a meal or snack. Patients will self administer ACT001 orally with a full cup (approximately 240 mL) of noncarbonated room temperature water. Additional water is permitted, if needed, with a maximum of 480 mL. Alternatively, capsules are able to be opened and dissolved in apple juice with mixing. 100mg ACT001 is well dissolved in 1ml apple juice and is stable at room temperature (25oC) for 24h or at 2-8oC for 10 days. The study has two p",
    "sponsor": "Accendatech AU Pty Ltd",
    "phase": "Phase 1",
@@ -3434,7 +3434,7 @@
    "id": "NL-OMON35496",
    "title": "ACNS 0331: a study evaluating limited target volume boost irradiation and reduced dose craniospinal radiotherapy (18.00 Gy) and chemotherapy in children with newly diagnosed standard risk medulloblastoma: a phase III double randomized trial.",
    "scientificTitle": "ACNS 0331: a study evaluating limited target volume boost irradiation and reduced dose craniospinal radiotherapy (18.00 Gy) and chemotherapy in children with newly diagnosed standard risk medulloblastoma: a phase III double randomized trial. - ACNS 0331 Medulloblastoma SR",
-   "conditions": "brain tumor medulloblastoma",
+   "conditions": "10029211",
    "interventions": "Part 1: Chemo-radiotherapy 1. radiotherapy Craniospinal irradiation will be given 5 times per week for a period of 6 weeks Randomisation will determine if the patient receives 18,00 or 23,4 Gy. All patients receive 54 Gy in the tumor region. A second randomisation will determine if only the tumor + margin will be irradiated or the whole posterior fossa 2. chemotherapy vincristin (bolus, i.v.) will be given once a week for a period of 6 weeks, starting in week 1 (1 week after start of irradiation) Part 2: maintenance therapy During this part of treatment only chemotherapy is given. De treatment",
    "sponsor": "Stichting Kinderoncologie Nederland",
    "phase": "3",
@@ -3460,7 +3460,7 @@
    "id": "NL-OMON46576",
    "title": "An Open-label, Multicenter, Phase 2 Study Evaluating the Efficacy and Safety of Daratumumab in Pediatric and Young Adult Subjects >=1 and < =30 Years of Age With Relapsed/Refractory Precursor B-cell or T-cell Acute Lymphoblastic Leukemia or Lymphoblastic Lymphoma",
    "scientificTitle": "An Open-label, Multicenter, Phase 2 Study Evaluating the Efficacy and Safety of Daratumumab in Pediatric and Young Adult Subjects >=1 and < =30 Years of Age With Relapsed/Refractory Precursor B-cell or T-cell Acute Lymphoblastic Leukemia or Lymphoblastic Lymphoma - 54767414ALL2005",
-   "conditions": "10024324",
+   "conditions": "Voorloper B en T-cel Acute lymfatische leukemie en Lymfoblastair lymfoom, Leukemia Lymphoblastic Lymphoma",
    "interventions": "Subjects with B-cell ALL/LL will receive treatment continuously in 28-day cycles until disease progression or unacceptable toxicity. Treatment will consist of daratumumab 16 mg/kg IV weekly for 8 doses, then every 2 weeks for 8 doses, then every 28 days thereafter; vincristine 1.5 mg/m2 (maximum 2 mg) IV weekly for 4 doses, then every 2 weeks for 2 doses, then every 28 days thereafter; and prednisone 40 mg/m2 orally daily for 28 days, then pulses on the first 5 days of each cycle thereafter. Subjects with T-cell ALL/LL will receive up to two 28-day cycles of therapy. Subjects who achieve CR sh",
    "sponsor": "Janssen-Cilag",
    "phase": "2",
@@ -3476,9 +3476,7 @@
    "registered": "2018-05-07",
    "firstEnrolment": "2018-10-09",
    "lastUpdated": "2025-09-08",
-   "otherIds": [
-    "NCT03384654"
-   ],
+   "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NL-OMON46576"
   },
   {
@@ -3488,7 +3486,7 @@
    "id": "NL-OMON49636",
    "title": "Biological Medicine for Diffuse Intrinsic Pontine Glioma (DIPG) Eradication",
    "scientificTitle": "Biological Medicine for Diffuse Intrinsic Pontine Glioma (DIPG) Eradication - BIOMEDE",
-   "conditions": "diffuse intrinsic pontine glioma - brainstem glioma",
+   "conditions": "10029211",
    "interventions": "Subjects in the study will receive everolimus",
    "sponsor": "Gustave Roussy",
    "phase": "2",
@@ -3514,7 +3512,7 @@
    "id": "DRKS00006080",
    "title": "Cerebral hemodynamics after brachytherapy in pediatric patients with supratentorial low-grade astrocytoma or optic pathway glioma in patients with and without neurofibromatosis type I",
    "scientificTitle": "Cerebral hemodynamics after brachytherapy in pediatric patients with supratentorial low-grade astrocytoma or optic pathway glioma in patients with and without neurofibromatosis type I",
-   "conditions": "Neurofibromatosis (nonmalignant)",
+   "conditions": "Cerebrovascular disease, unspecified",
    "interventions": "Group 1: Cerebral autoregulation (phase and gain) and neurovascular coupling (rate time, natural frequency, attenuation, gain) and simultaneous recording of visually-evoked potential (latency and amplitude of VEP) of children and young adults with history of interstitial radiotherapy due to a supratentorial low-grade astrocytoma or optic pathway glioma by a single-time dopplersonographic examination. Clinical data will be assessed by means of a questionnaire. Group 2: Cerebral autoregulation (phase and gain) and neurovascular coupling (rate time, natural frequency, attenuation, gain) and simul",
    "sponsor": "Zentrum für Kinder- und Jugendmedizin, Abteilung für Neuropädiatrie und Muskelerkrankungen",
    "phase": "",
@@ -3540,7 +3538,7 @@
    "id": "JPRN-jRCTs071210071",
    "title": "Clinical study of patient-proposed healthcare services with dabrafenib and trametinib for BRAF V600 mutant pediatric glioma",
    "scientificTitle": "Clinical study of patient-proposed healthcare services with dabrafenib and trametinib in children with BRAF V600 mutant progressive glioma",
-   "conditions": "BRAF V600 mutant glioma",
+   "conditions": "D005910",
    "interventions": "mokecular target therapy",
    "sponsor": "Koga Yuhki",
    "phase": "2",
@@ -3616,7 +3614,7 @@
    "id": "DRKS00003861",
    "title": "Determination of the optimal windowing of the amino acid positron emission tomography in locationg/outlining of the target area for ratiation therapy in the follow-up exposure of a glioblastoma WHO grade IV",
    "scientificTitle": "Determination of the optimal windowing of the amino acid positron emission tomography in locationg/outlining of the target area for ratiation therapy in the follow-up exposure of a glioblastoma WHO grade IV",
-   "conditions": "C71",
+   "conditions": "Malignant neoplasm of brain",
    "interventions": "Group 1: We use anonymized PET pictures of patients who were treated at our clinic. Several experts and radiation oncologists will contoure the tumor and other structures in the scans with different display mode. We want to compare the size and the localisation of this contoures.",
    "sponsor": "Klinik für Strahlenheilkunde, Uniklinikum Freiburg",
    "phase": "",
@@ -3836,9 +3834,7 @@
    "registered": "2016-02-15",
    "firstEnrolment": "2016-09-06",
    "lastUpdated": "2024-04-23",
-   "otherIds": [
-    "NCT02300766"
-   ],
+   "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NL-OMON42392"
   },
   {
@@ -3874,7 +3870,7 @@
    "id": "JPRN-jRCTs051180233",
    "title": "Pediatric intracranial ependymoma clinical trial",
    "scientificTitle": "Phase II study of multidisciplinary therapy of pediatric intracranial ependymoma with risk classification by postoperative residual tumor size and histological malignancy. - JCCG EPN1501",
-   "conditions": "ependymoma",
+   "conditions": "intracranial ependymoma",
    "interventions": "Surgical resection, chemotherapy, radiotherapy",
    "sponsor": "Sakamoto Hiroaki",
    "phase": "2-3",
@@ -3898,7 +3894,7 @@
    "id": "JPRN-jRCTs032220546",
    "title": "PET/MRI simultaneous imaging",
    "scientificTitle": "PET/MRI simultaneous brain imaging with PET integrated MRI coil, Add-on PET/MRI clinical study",
-   "conditions": "Brain tumor Epilepsy",
+   "conditions": "D001932 D004827",
    "interventions": "Brain PET and MRI scan with Add-on PET/MRI (unapproved)",
    "sponsor": "Takahashi Miwako",
    "phase": "1",
@@ -3942,7 +3938,9 @@
    "registered": "2025-11-25",
    "firstEnrolment": "2024-08-09",
    "lastUpdated": "2026-11-09",
-   "otherIds": [],
+   "otherIds": [
+    "NCT06528691"
+   ],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=PER-033-25"
   },
   {
@@ -4134,8 +4132,8 @@
    "id": "RBR-7ygspd",
    "title": "Study of the treatment of children and adolescents with diffuse brainstem tumors using Valproic Acid with Chemotherapy and Radiation Therapy",
    "scientificTitle": "Clinical trial of valproic acid with radiochemotherapy for diffuse pontine intrinsic glioma patients - VALKYRIE: Valproic acid with radiochemotherapy for DIPG",
-   "conditions": "C04.557.465.625.600.380",
-   "interventions": "E02.815.635.700",
+   "conditions": "Glioma, brain stem neoplasm",
+   "interventions": "D02.241.081.944.509.900",
    "sponsor": "Hospital Infantil Albert Sabin",
    "phase": "2",
    "studyType": "Intervention",
@@ -4187,7 +4185,7 @@
    "title": "The Effect of Vitamin D on Attention Deficit Hyperactivity Disorder",
    "scientificTitle": "The effect of vitamin D supplementation on inflammatory cytokines (Interleukin 6, Tumor Necrosis Factor alpha), Brain-derived neurotrophic factor (BDNF), Dopamine, Serotonin, Paroxonase-1 enzyme (PON-1),Total Antioxidant Capacity (TAC), 8-Isoprostane, Soluble intercellular adhesion molecule-1(sICAM-1) and Soluble vascular cell adhesion molecule-1(sVCAM-1) in school- aged children with Attention Deficit Hyperactivity Disorder",
    "conditions": "Disturbance of activity and attention",
-   "interventions": "Treatment - Drugs",
+   "interventions": "Intervention group: vitamin D3, 25 mcg oral tablet manufactured by Jalinous, twice a day for 3 months",
    "sponsor": "Tehran University of Medical Sciences",
    "phase": "N/A",
    "studyType": "interventional",
@@ -4238,7 +4236,7 @@
    "id": "ACTRN12620001229965",
    "title": "TiNT: Trametinib in Neurofibromatosis type 1 associated tumours",
    "scientificTitle": "A phase II study of trametinib in paediatric, adolescent and young adult patients with neurofibromatosis type 1 associated plexiform neurofibromas or progressive optic pathway gliomas",
-   "conditions": "Cancer - Children's - Brain",
+   "conditions": "Human Genetics and Inherited Disorders - Other human genetics and inherited disorders",
    "interventions": "In the main study, Cohorts 1 and 2 will all receive Trametinib intervention as follows: Cohort 1: Neurofibromatosis Type 1 associated Plexiform Neurofibroma (NF1-PN) Cohort 2: Neurofibromatosis Type 1 associated Optic Pathway Glioma (NF1-OPG) Drug: Trametinib Dose: 0.025mg/kg once daily for children 6 years and over, 0.032mg/kg once daily for children under 6. Duration: 24 months Mode of administration: Oral Formulation: 0.5 or 2mg tablets; or Solution (for participants under 6 years old, or those 6 years old and over who are unable to swallow tablets). Compliance to drug administration will b",
    "sponsor": "Australian and New Zealand Children's Haematology/Oncology Group",
    "phase": "Phase 2",
@@ -4266,7 +4264,7 @@
    "title": "Toxicities and survival outcomes of proton beam craniospinal irradiation (P-CSI) for pediatric brain tumor",
    "scientificTitle": "Toxicities and survival outcomes of proton beam craniospinal irradiation (P-CSI) for pediatric brain tumor",
    "conditions": "Proton therapy, CSI, pediatric brain tumor, radiation, radiotherapy",
-   "interventions": "Treatment",
+   "interventions": "Proton CSI",
    "sponsor": "Ratchadapiseksompotch Fund",
    "phase": "",
    "studyType": "Observational",
@@ -4292,7 +4290,7 @@
    "title": "TTF therapy for pediatric glioblastoma",
    "scientificTitle": "A safety / efficacy trial of NovoTTF-100A for pediatric glioblastoma",
    "conditions": "C04.557.465.625.600.380.080.335, C04.557.470.670.380.080.335, C04.557.580.625.600.380.080.335",
-   "interventions": "Tumor treating field therapy using NovoTTF-100A for 28 days as a course, repeating up to 26 courses.",
+   "interventions": "NovoTTF-100A, Tumor treating field therapy",
    "sponsor": "Yuza Yuki",
    "phase": "2",
    "studyType": "Interventional",
