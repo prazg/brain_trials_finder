@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-11-30T15:20:33+00:00",
+ "generated": "2026-12-01T22:36:08+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -26,7 +26,7 @@
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
  "count": 166,
- "recruitingCount": 83,
+ "recruitingCount": 84,
  "detailCarriedForward": 0,
  "trials": [
   {
@@ -720,6 +720,82 @@
    ],
    "otherIds": [
     "NCT06589596"
+   ]
+  },
+  {
+   "register": "CTIS",
+   "id": "2023-509067-24-01",
+   "title": "A Phase 2 Evaluation of the Safety and Efficacy of Veonetinib (AL8326) in ≥2nd Line Small Cell Lung Cancer (SCLC), Non Small Cell Lung Cancer (NSCLC) and Renal Cell Carcinoma (RCC) Treatment",
+   "conditions": "- Small Cell Lung Cancer (SCLC) patients who need ≥2nd line treatment without or with brain metastasis which is controlled with no active hemorrhage.\n- Non Small Cell Lung Cancer (NSCLC) patients who need ≥2nd line treatment with brain metastasis which is controlled with no active hemorrhage. \n- Renal Cell Carcinoma (RCC) patients who need ≥2nd line treatment., - Small Cell Lung Cancer (SCLC) patients who need ≥2nd line treatment without or with brain metastasis which is controlled with no active hemorrhage.\n- Non Small Cell Lung Cancer (NSCLC) patients who need ≥2nd line treatment with brain metastasis which is controlled with no active hemorrhage. \n- Renal Cell Carcinoma (RCC) patients who need ≥2nd line treatment.",
+   "sponsor": "Advenchen Pharmaceuticals LLC",
+   "sponsorType": "Pharmaceutical company",
+   "phase": "Therapeutic exploratory (Phase II)",
+   "countries": [
+    "Italy",
+    "Spain"
+   ],
+   "statusCode": 4,
+   "statusLabel": "Authorised",
+   "ageGroup": "18-64 years, 65+ years",
+   "gender": "Female, Male",
+   "enrolled": "50",
+   "startDate": "2026-04-22",
+   "lastUpdated": "2026-09-04",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509067-24-01",
+   "recruitment": "recruiting",
+   "recruitingCountries": [
+    "Spain"
+   ],
+   "criteria": "Inclusion:\n- 1. Male or female, 18 years of age or older. 2. ECOG performance status of 0 or 1. 3. Histologically or cytologically confirmed SCLC or advanced (not amenable to curativesurgery) non - small cell lung cancer (NSCLC), or advanced /metastatic renal cellcarcinoma (RCC, histopathological confirmed clear cell renal cell cancer or with acomponent of clear cell), which has received at least first - line standard care therapy andnow requires second, third, or fourth - line therapy). 4. Have at least 1 lesion that meets the criteria for being measurable, as defined by RECIST 1.1. 5. Have a life expectancy of at least 3 months (for SCLC and NSCLC); have a lifeexpectancy of ≥6 months (for RCC).\n\nExclusion:\n- Serious, non-healing wound, ulcer or bone fracture Major surgical procedure within 28 days or minor surgical procedure performed within 7 days prior to treatment Active bleeding or pathologic conditions that carry high risk of bleeding, such as known bleeding disorder, coagulopathy, or tumor involving major vessels Clinically significant cardiovascular disease including uncontrolled hypertension; myocardial infarction or unstable angina within 6 months prior to enrollment; New York Heart Association (NYHA) Grade II or greater congestive heart failure serious cardiac arrhythmia requiring medication; and Grade II or greater peripheral vascular disease Hemoptysis within 3 months prior to enrollment Concomitant treatment with strong inhibitors or inducers of CYP3A4, CYP2C9 and CYP2C19 within 14 days prior to enrollment and during the study unless there is an emergent or life-threatening medical condition that required it.",
+   "sites": [
+    {
+     "facility": "Hospital Universitario Ramon Y Cajal",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Complexo Hospitalario Universitario A Coruna",
+     "city": "A Coruna",
+     "country": "Spain"
+    },
+    {
+     "facility": "Vall D'hebron Institut De Recerca",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Clinic De Barcelona",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario Y Politecnico La Fe",
+     "city": "Valencia",
+     "country": "Spain"
+    },
+    {
+     "facility": "Fondazione Policlinico Universitario Campus Bio-Medico",
+     "city": "Rome",
+     "country": "Italy"
+    },
+    {
+     "facility": "Istituto Oncologico Veneto",
+     "city": "Padova",
+     "country": "Italy"
+    },
+    {
+     "facility": "European Institute Of Oncology S.r.l.",
+     "city": "Milan",
+     "country": "Italy"
+    },
+    {
+     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
+     "city": "Milan",
+     "country": "Italy"
+    }
+   ],
+   "otherIds": [
+    "NCT05363280"
    ]
   },
   {
@@ -5194,7 +5270,7 @@
    "gender": "Female, Male",
    "enrolled": "56",
    "startDate": "2025-12-19",
-   "lastUpdated": "2026-10-02",
+   "lastUpdated": "2026-11-30",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-521843-19-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -8445,11 +8521,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "0-17 years, 18-64 years",
+   "ageGroup": "18-64 years, 0-17 years",
    "gender": "Female, Male",
    "enrolled": "894",
    "startDate": "2015-06-02",
-   "lastUpdated": "2026-06-10",
+   "lastUpdated": "2026-11-30",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-512222-28-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -8999,16 +9075,6 @@
      "country": "Spain"
     },
     {
-     "facility": "Fakultni Nemocnice V Motole",
-     "city": "Prague",
-     "country": "Czechia"
-    },
-    {
-     "facility": "Fakultni Nemocnice Brno",
-     "city": "Brno",
-     "country": "Czechia"
-    },
-    {
      "facility": "Children's Health Ireland",
      "city": "Dublin 12",
      "country": "Ireland"
@@ -9182,6 +9248,16 @@
      "facility": "Centre Hospitalier Universitaire De Rennes",
      "city": "Rennes",
      "country": "France"
+    },
+    {
+     "facility": "Fakultni Nemocnice V Motole",
+     "city": "Prague",
+     "country": "Czechia"
+    },
+    {
+     "facility": "Fakultni Nemocnice Brno",
+     "city": "Brno",
+     "country": "Czechia"
     }
    ],
    "otherIds": [
@@ -10765,80 +10841,6 @@
    ],
    "otherIds": [
     "NCT06478212"
-   ]
-  },
-  {
-   "register": "CTIS",
-   "id": "2023-509067-24-01",
-   "title": "A Phase 2 Evaluation of the Safety and Efficacy of Veonetinib (AL8326) in ≥2nd Line Small Cell Lung Cancer (SCLC), Non Small Cell Lung Cancer (NSCLC) and Renal Cell Carcinoma (RCC) Treatment",
-   "conditions": "- Small Cell Lung Cancer (SCLC) patients who need ≥2nd line treatment without or with brain metastasis which is controlled with no active hemorrhage.\n- Non Small Cell Lung Cancer (NSCLC) patients who need ≥2nd line treatment with brain metastasis which is controlled with no active hemorrhage. \n- Renal Cell Carcinoma (RCC) patients who need ≥2nd line treatment., - Small Cell Lung Cancer (SCLC) patients who need ≥2nd line treatment without or with brain metastasis which is controlled with no active hemorrhage.\n- Non Small Cell Lung Cancer (NSCLC) patients who need ≥2nd line treatment with brain metastasis which is controlled with no active hemorrhage. \n- Renal Cell Carcinoma (RCC) patients who need ≥2nd line treatment.",
-   "sponsor": "Advenchen Pharmaceuticals LLC",
-   "sponsorType": "Pharmaceutical company",
-   "phase": "Therapeutic exploratory (Phase II)",
-   "countries": [
-    "Italy",
-    "Spain"
-   ],
-   "statusCode": 5,
-   "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
-   "gender": "Female, Male",
-   "enrolled": "50",
-   "startDate": "2026-04-22",
-   "lastUpdated": "2026-09-04",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509067-24-01",
-   "recruitment": "closed",
-   "recruitingCountries": [],
-   "criteria": "Inclusion:\n- 1. Male or female, 18 years of age or older. 2. ECOG performance status of 0 or 1. 3. Histologically or cytologically confirmed SCLC or advanced (not amenable to curativesurgery) non - small cell lung cancer (NSCLC), or advanced /metastatic renal cellcarcinoma (RCC, histopathological confirmed clear cell renal cell cancer or with acomponent of clear cell), which has received at least first - line standard care therapy andnow requires second, third, or fourth - line therapy). 4. Have at least 1 lesion that meets the criteria for being measurable, as defined by RECIST 1.1. 5. Have a life expectancy of at least 3 months (for SCLC and NSCLC); have a lifeexpectancy of ≥6 months (for RCC).\n\nExclusion:\n- Serious, non-healing wound, ulcer or bone fracture Major surgical procedure within 28 days or minor surgical procedure performed within 7 days prior to treatment Active bleeding or pathologic conditions that carry high risk of bleeding, such as known bleeding disorder, coagulopathy, or tumor involving major vessels Clinically significant cardiovascular disease including uncontrolled hypertension; myocardial infarction or unstable angina within 6 months prior to enrollment; New York Heart Association (NYHA) Grade II or greater congestive heart failure serious cardiac arrhythmia requiring medication; and Grade II or greater peripheral vascular disease Hemoptysis within 3 months prior to enrollment Concomitant treatment with strong inhibitors or inducers of CYP3A4, CYP2C9 and CYP2C19 within 14 days prior to enrollment and during the study unless there is an emergent or life-threatening medical condition that required it.",
-   "sites": [
-    {
-     "facility": "Hospital Universitario Ramon Y Cajal",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Complexo Hospitalario Universitario A Coruna",
-     "city": "A Coruna",
-     "country": "Spain"
-    },
-    {
-     "facility": "Vall D'hebron Institut De Recerca",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Clinic De Barcelona",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario Y Politecnico La Fe",
-     "city": "Valencia",
-     "country": "Spain"
-    },
-    {
-     "facility": "Fondazione Policlinico Universitario Campus Bio-Medico",
-     "city": "Rome",
-     "country": "Italy"
-    },
-    {
-     "facility": "Istituto Oncologico Veneto",
-     "city": "Padova",
-     "country": "Italy"
-    },
-    {
-     "facility": "European Institute Of Oncology S.r.l.",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
-     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
-     "city": "Milan",
-     "country": "Italy"
-    }
-   ],
-   "otherIds": [
-    "NCT05363280"
    ]
   },
   {
@@ -12641,7 +12643,7 @@
    "gender": "Female, Male",
    "enrolled": "20",
    "startDate": "2026-10-21",
-   "lastUpdated": "2026-07-31",
+   "lastUpdated": "2026-11-30",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518545-13-00",
    "recruitment": "not_started",
    "recruitingCountries": [],
@@ -16017,22 +16019,12 @@
    "gender": "Female, Male",
    "enrolled": "245",
    "startDate": "2023-04-19",
-   "lastUpdated": "2026-03-23",
+   "lastUpdated": "2026-11-30",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-510742-13-00",
    "recruitment": "closed",
    "recruitingCountries": [],
    "criteria": "Inclusion:\n- Less than 25 years of age with LGG with known activating RAF alteration\n- Histopathologic diagnosis of glioma or glioneuronal tumor\n- At least one measurable lesion\n- Meet indication for first-line systemic therapy\n\nExclusion:\n- Patient has any of the following tumor-histological findings: a. Schwannoma b. Subependymal giant cell astrocytoma (Tuberous Sclerosis) c. Diffuse intrinsic pontine glioma, even if histologically diagnosed as WHO Grade I-II\n- Patient's tumor has additional pathogenic molecular alterations\n- Known or suspected diagnosis of neurofibromatosis Type 1 or 2 (NF1/NF-2)\n- Prior or ongoing nonsurgical anticancer therapy for this indication (eg, chemotherapy, oral/IV targeted therapy) including radiation.",
    "sites": [
-    {
-     "facility": "Rigshospitalet",
-     "city": "Copenhagen Oe",
-     "country": "Denmark"
-    },
-    {
-     "facility": "Aarhus Universitetshospital",
-     "city": "Aarhus N",
-     "country": "Denmark"
-    },
     {
      "facility": "Hospital Universitari Vall D Hebron",
      "city": "Barcelona",
@@ -16132,31 +16124,6 @@
      "facility": "Cliniques Universitaires Saint-Luc",
      "city": "Sint-Lambrechts-Woluwe",
      "country": "Belgium"
-    },
-    {
-     "facility": "Centre Hospitalier Regional De Marseille",
-     "city": "Marseille",
-     "country": "France"
-    },
-    {
-     "facility": "Hospices Civils De Lyon",
-     "city": "Lyon",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Gustave Roussy",
-     "city": "Villejuif",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Oscar Lambret",
-     "city": "Lille",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Curie",
-     "city": "Paris",
-     "country": "France"
     },
     {
      "facility": "Azienda Sanitaria Universitaria Friuli Centrale",
@@ -16307,6 +16274,41 @@
      "facility": "Fakultni Nemocnice Brno",
      "city": "Brno",
      "country": "Czechia"
+    },
+    {
+     "facility": "Institut Curie",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Regional De Marseille",
+     "city": "Marseille",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Oscar Lambret",
+     "city": "Lille",
+     "country": "France"
+    },
+    {
+     "facility": "Hospices Civils De Lyon",
+     "city": "Lyon",
+     "country": "France"
+    },
+    {
+     "facility": "Institut Gustave Roussy",
+     "city": "Villejuif",
+     "country": "France"
+    },
+    {
+     "facility": "Rigshospitalet",
+     "city": "Copenhagen Oe",
+     "country": "Denmark"
+    },
+    {
+     "facility": "Aarhus Universitetshospital",
+     "city": "Aarhus N",
+     "country": "Denmark"
     }
    ],
    "otherIds": [
