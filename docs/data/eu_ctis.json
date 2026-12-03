@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-01T22:36:08+00:00",
+ "generated": "2026-12-03T03:48:05+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -4502,11 +4502,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 0-17 years, 65+ years",
+   "ageGroup": "65+ years, 0-17 years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "464",
    "startDate": "2014-10-01",
-   "lastUpdated": "2026-09-04",
+   "lastUpdated": "2026-12-02",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506027-29-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4906,21 +4906,6 @@
      "country": "Finland"
     },
     {
-     "facility": "Oslo Universitetssykehus HF",
-     "city": "Oslo",
-     "country": "Norway"
-    },
-    {
-     "facility": "Helse Bergen HF",
-     "city": "Bergen",
-     "country": "Norway"
-    },
-    {
-     "facility": "St. Olavs Hospital HF",
-     "city": "Trondheim",
-     "country": "Norway"
-    },
-    {
      "facility": "Nosokomeio Paidon I Agia Sofia",
      "city": "Athens",
      "country": "Greece"
@@ -4959,6 +4944,21 @@
      "facility": "Medical University Of Vienna",
      "city": "Vienna",
      "country": "Austria"
+    },
+    {
+     "facility": "St. Olavs Hospital HF",
+     "city": "Trondheim",
+     "country": "Norway"
+    },
+    {
+     "facility": "Helse Bergen HF",
+     "city": "Bergen",
+     "country": "Norway"
+    },
+    {
+     "facility": "Oslo Universitetssykehus HF",
+     "city": "Oslo",
+     "country": "Norway"
     }
    ],
    "otherIds": []
@@ -7876,11 +7876,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
+   "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "33",
    "startDate": "2025-05-16",
-   "lastUpdated": "2026-08-12",
+   "lastUpdated": "2026-12-01",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-513375-40-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -16019,47 +16019,12 @@
    "gender": "Female, Male",
    "enrolled": "245",
    "startDate": "2023-04-19",
-   "lastUpdated": "2026-11-30",
+   "lastUpdated": "2026-12-02",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-510742-13-00",
    "recruitment": "closed",
    "recruitingCountries": [],
    "criteria": "Inclusion:\n- Less than 25 years of age with LGG with known activating RAF alteration\n- Histopathologic diagnosis of glioma or glioneuronal tumor\n- At least one measurable lesion\n- Meet indication for first-line systemic therapy\n\nExclusion:\n- Patient has any of the following tumor-histological findings: a. Schwannoma b. Subependymal giant cell astrocytoma (Tuberous Sclerosis) c. Diffuse intrinsic pontine glioma, even if histologically diagnosed as WHO Grade I-II\n- Patient's tumor has additional pathogenic molecular alterations\n- Known or suspected diagnosis of neurofibromatosis Type 1 or 2 (NF1/NF-2)\n- Prior or ongoing nonsurgical anticancer therapy for this indication (eg, chemotherapy, oral/IV targeted therapy) including radiation.",
    "sites": [
-    {
-     "facility": "Hospital Universitari Vall D Hebron",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Sant Joan De Deu Barcelona",
-     "city": "Esplugues De Llobregat",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario De Cruces",
-     "city": "Barakaldo",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario Y Politecnico La Fe",
-     "city": "Valencia",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario La Paz",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "University Hospital Virgen Del Rocio S.L.",
-     "city": "Sevilla",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Infantil Universitario Nino Jesus",
-     "city": "Madrid",
-     "country": "Spain"
-    },
     {
      "facility": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
      "city": "Utrecht",
@@ -16086,29 +16051,9 @@
      "country": "Hungary"
     },
     {
-     "facility": "Oslo University Hospital HF",
-     "city": "Oslo",
-     "country": "Norway"
-    },
-    {
-     "facility": "Universitetssykehuset Nord-Norge HF",
-     "city": "Tromsoe",
-     "country": "Norway"
-    },
-    {
      "facility": "Children's Health Ireland",
      "city": "Dublin 12",
      "country": "Ireland"
-    },
-    {
-     "facility": "Nosokomeio Paidon I Agia Sofia",
-     "city": "Athens",
-     "country": "Greece"
-    },
-    {
-     "facility": "Athens General Children's Hospital Panagioti And Aglaia Kyriakou",
-     "city": "Athens",
-     "country": "Greece"
     },
     {
      "facility": "UZ Leuven",
@@ -16171,101 +16116,6 @@
      "country": "Italy"
     },
     {
-     "facility": "HUS-Yhtymae",
-     "city": "Helsinki",
-     "country": "Finland"
-    },
-    {
-     "facility": "Tampere University Hospital",
-     "city": "Tampere",
-     "country": "Finland"
-    },
-    {
-     "facility": "Region Skane Skanes Universitetssjukhus",
-     "city": "Lund",
-     "country": "Sweden"
-    },
-    {
-     "facility": "Queen Silvia Childrens Hospital - Sahlgrenska University Hospital - Vaestra Goetalandsregionen",
-     "city": "Gothenburg",
-     "country": "Sweden"
-    },
-    {
-     "facility": "Karolinska University Hospital",
-     "city": "Solna",
-     "country": "Sweden"
-    },
-    {
-     "facility": "Universitaetsklinikum Essen AöR",
-     "city": "Essen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Heidelberg AöR",
-     "city": "Heidelberg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Erlangen AöR",
-     "city": "Erlangen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Charite Universitaetsmedizin Berlin KöR",
-     "city": "Berlin",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaet Leipzig",
-     "city": "Leipzig",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Frankfurt AöR",
-     "city": "Frankfurt Am Main",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsmedizin Goettingen",
-     "city": "Goettingen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Evangelisches Klinikum Bethel gGmbH",
-     "city": "Bielefeld",
-     "country": "Germany"
-    },
-    {
-     "facility": "University Medical Center Hamburg-Eppendorf",
-     "city": "Hamburg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Augsburg",
-     "city": "Augsburg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Tuebingen AöR",
-     "city": "Tuebingen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Medical Center - University Of Freiburg",
-     "city": "Freiburg Im Breisgau",
-     "country": "Germany"
-    },
-    {
-     "facility": "Medizinische Hochschule Hannover",
-     "city": "Hanover",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Wuerzburg AöR",
-     "city": "Wuerzburg",
-     "country": "Germany"
-    },
-    {
      "facility": "Fakultni Nemocnice Motol A Homolka",
      "city": "Prague",
      "country": "Czechia"
@@ -16274,6 +16124,41 @@
      "facility": "Fakultni Nemocnice Brno",
      "city": "Brno",
      "country": "Czechia"
+    },
+    {
+     "facility": "Region Skane Skanes Universitetssjukhus",
+     "city": "Lund",
+     "country": "Sweden"
+    },
+    {
+     "facility": "Karolinska University Hospital",
+     "city": "Solna",
+     "country": "Sweden"
+    },
+    {
+     "facility": "Queen Silvia Childrens Hospital - Sahlgrenska University Hospital - Vaestra Goetalandsregionen",
+     "city": "Gothenburg",
+     "country": "Sweden"
+    },
+    {
+     "facility": "Oslo University Hospital HF",
+     "city": "Oslo",
+     "country": "Norway"
+    },
+    {
+     "facility": "Universitetssykehuset Nord-Norge HF",
+     "city": "Tromsoe",
+     "country": "Norway"
+    },
+    {
+     "facility": "HUS-Yhtymae",
+     "city": "Helsinki",
+     "country": "Finland"
+    },
+    {
+     "facility": "Tampere University Hospital",
+     "city": "Tampere",
+     "country": "Finland"
     },
     {
      "facility": "Institut Curie",
@@ -16301,6 +16186,46 @@
      "country": "France"
     },
     {
+     "facility": "Nosokomeio Paidon I Agia Sofia",
+     "city": "Athens",
+     "country": "Greece"
+    },
+    {
+     "facility": "Athens General Children's Hospital Panagioti And Aglaia Kyriakou",
+     "city": "Athens",
+     "country": "Greece"
+    },
+    {
+     "facility": "University Hospital Virgen Del Rocio S.L.",
+     "city": "Sevilla",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Sant Joan De Deu Barcelona",
+     "city": "Esplugues De Llobregat",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario Y Politecnico La Fe",
+     "city": "Valencia",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Infantil Universitario Nino Jesus",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario De Cruces",
+     "city": "Barakaldo",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitari Vall D Hebron",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
      "facility": "Rigshospitalet",
      "city": "Copenhagen Oe",
      "country": "Denmark"
@@ -16309,6 +16234,66 @@
      "facility": "Aarhus Universitetshospital",
      "city": "Aarhus N",
      "country": "Denmark"
+    },
+    {
+     "facility": "Charite Universitaetsmedizin Berlin KöR",
+     "city": "Berlin",
+     "country": "Germany"
+    },
+    {
+     "facility": "University Medical Center Hamburg-Eppendorf",
+     "city": "Hamburg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Frankfurt AöR",
+     "city": "Frankfurt Am Main",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Heidelberg AöR",
+     "city": "Heidelberg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaet Leipzig",
+     "city": "Leipzig",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Erlangen AöR",
+     "city": "Erlangen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Medizinische Hochschule Hannover",
+     "city": "Hanover",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Augsburg",
+     "city": "Augsburg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Essen AöR",
+     "city": "Essen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Evangelisches Klinikum Bethel gGmbH",
+     "city": "Bielefeld",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Tuebingen AöR",
+     "city": "Tuebingen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Medical Center - University Of Freiburg",
+     "city": "Freiburg Im Breisgau",
+     "country": "Germany"
     }
    ],
    "otherIds": [
@@ -16614,7 +16599,7 @@
    "gender": "Female, Male",
    "enrolled": "34",
    "startDate": "2026-06-17",
-   "lastUpdated": "2026-09-07",
+   "lastUpdated": "2026-12-02",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-516896-34-00",
    "recruitment": "not_started",
    "recruitingCountries": [],
@@ -16800,12 +16785,12 @@
    "countries": [
     "France"
    ],
-   "statusCode": 2,
+   "statusCode": 4,
    "statusLabel": "Authorised",
    "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "91",
-   "startDate": "",
+   "startDate": "2024-11-08",
    "lastUpdated": "2026-09-25",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514144-85-02",
    "recruitment": "not_started",
