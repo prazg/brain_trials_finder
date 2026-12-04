@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-03T03:48:05+00:00",
+ "generated": "2026-12-04T05:12:28+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -4506,7 +4506,7 @@
    "gender": "Female, Male",
    "enrolled": "464",
    "startDate": "2014-10-01",
-   "lastUpdated": "2026-12-02",
+   "lastUpdated": "2026-12-03",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506027-29-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4941,11 +4941,6 @@
      "country": "Belgium"
     },
     {
-     "facility": "Medical University Of Vienna",
-     "city": "Vienna",
-     "country": "Austria"
-    },
-    {
      "facility": "St. Olavs Hospital HF",
      "city": "Trondheim",
      "country": "Norway"
@@ -4959,6 +4954,11 @@
      "facility": "Oslo Universitetssykehus HF",
      "city": "Oslo",
      "country": "Norway"
+    },
+    {
+     "facility": "Medical University Of Vienna",
+     "city": "Vienna",
+     "country": "Austria"
     }
    ],
    "otherIds": []
@@ -6322,7 +6322,7 @@
    "gender": "Female, Male",
    "enrolled": "32",
    "startDate": "2024-07-04",
-   "lastUpdated": "2025-11-24",
+   "lastUpdated": "2026-12-03",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-515400-40-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -7156,11 +7156,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years, 0-17 years",
+   "ageGroup": "0-17 years, 65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "170",
    "startDate": "2023-04-28",
-   "lastUpdated": "2026-10-19",
+   "lastUpdated": "2026-12-03",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502051-56-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -7174,64 +7174,9 @@
    "criteria": "Inclusion:\n- Able to understand the study procedures and agree to participate in the study by providing written informed consent (by participant or legally authorized representative), and assent when applicable.\n- Body weight ≥ 11 kg at time of randomization.\n- Histologically diagnosed H3 K27M-mutant diffuse glioma (new diagnosis). Detection of a missense K27M mutation in any histone H3-encoding gene detected by testing of tumor tissue (IHC or NGS in a CLIA-certified or equivalent laboratory). [Site to provide (as available): ≥ 11 unstained FFPE slides from tumor tissue.]\n- At least one, high-quality, contrast-enhanced MRI of the brain obtained prior to starting radiotherapy for submission to sponsor’s imaging vendor for central read. For participants who had a surgical resection, this scan must be post-resection; for participants who did not have a resection, this scan may be pre- or post-biopsy.\n- At least one, high-quality, contrast-enhanced MRI of the brain obtained 2 to 6 weeks after completion of frontline radiotherapy. [Site to also provide all available MRIs completed prior to initiating treatment with study intervention.]\n- Received standard frontline radiotherapy within 2 to 6 weeks prior to randomization. Standard frontline radiotherapy is defined as a dose of 54 to 60 Gy at 1.8 to 2.2 Gy/fraction. Radiotherapy must be initiated within 12 weeks from initial diagnosis of H3 K27M-mutant diffuse glioma and within 8 weeks of most recent surgical resection/biopsy.\n- Karnofsky Performance Status or Lansky Performance Status ≥ 70 at time of randomization.\n- Stable or decreasing dose of corticosteroids and anti-seizure medications for 7 days prior to randomization, if applicable. Stable steroid dose is defined as ≤2 mg/day increase (based on dexamethasone dose or equivalent dose of an alternative steroid).\n\nExclusion:\n- 1. Primary spinal tumor\n- 2. Diffuse intrinsic pontine glioma (DIPG), defined as tumors with a pontine epicenter and diffuse involvement of the pons.\n- 3. Evidence of leptomeningeal spread of disease or cerebrospinal fluid dissemination.\n- 4. Any known concurrent malignancy.\n- 5. New lesion(s) outside of the radiation field.\n- 6. Received whole-brain radiotherapy.\n- 7. Received proton therapy for glioma.\n- 8. Use of any of the following treatments within the specified time periods prior to randomization: a. Dordaviprone (ONC201) or ONC206 at any time; b. bevacizumab (includes biosimilars) at any time; c. Temozolomide within past 3 weeks; d. Tumor treating fields at any time; e. DRD2 antagonist within past 2 weeks; f. Any investigational therapy within past 4 weeks; g. Strong CYP3A4/5 inhibitors within 3 days; h. Strong CYP3A4/5 inducers (includes enzyme-inducing antiepileptic drugs) within 2 weeks.\n- 9. Laboratory test results meeting any of the following parameters within 2 weeks prior to randomization: a. Absolute neutrophil count <1.0 × 10^9/L or platelets <75 × 10^9/L; b. Total bilirubin >1.5 × upper limit of normal (ULN) (participants with Gilbert’s syndrome may be included with total bilirubin >1.5 × ULN if direct bilirubin is ≤1.5 × ULN); c. Aspartate aminotransferase (AST) or alanine aminotransferase (ALT) >2.5 × ULN; d. Creatinine clearance ≤60 mL/min as calculated by the Cockcroft Gault equation (or estimated glomerular filtration rate <60 mL/min/1.73 m2).\n- 10. QTc > 480 msec (based on mean from triplicate electrocardiograms) during screening.\n- 11. Known hypersensitivity to any excipients used in the study intervention formulation.\n- 12. Pregnant, breastfeeding, or planning to become pregnant while receiving study intervention or within 3 months after the last dose. Participants of childbearing potential must have a negative serum pregnancy test within 72 hours prior to receiving the first dose of study intervention.\n- 13. Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection requiring systemic therapy or psychiatric illness/social situations that would limit compliance with study requirements.\n- 14. Any other condition (eg, medical, psychiatric, or social) that, in the opinion of the investigator, may interfere with participant safety or the ability to complete the study according to the protocol.",
    "sites": [
     {
-     "facility": "University Medical Center Utrecht",
-     "city": "Utrecht",
-     "country": "Netherlands"
-    },
-    {
-     "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
-     "city": "Rotterdam",
-     "country": "Netherlands"
-    },
-    {
-     "facility": "Hospital Universitario Hm Sanchinarro",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario 12 De Octubre",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario Y Politecnico La Fe",
-     "city": "Valencia",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Clinic De Barcelona",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Sant Joan De Deu Barcelona",
-     "city": "Esplugues De Llobregat",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitari Vall D Hebron",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario De Salamanca",
-     "city": "Salamanca",
-     "country": "Spain"
-    },
-    {
-     "facility": "Clinica Universidad De Navarra",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Infantil Universitario Nino Jesus",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "University Clinic Of Navarra",
-     "city": "Pamplona",
-     "country": "Spain"
+     "facility": "Ospedale San Raffaele S.r.l.",
+     "city": "Milan",
+     "country": "Italy"
     },
     {
      "facility": "The Foundation Of The Carlo Besta Neurological Institute IRCCS",
@@ -7239,18 +7184,8 @@
      "country": "Italy"
     },
     {
-     "facility": "Ospedale San Raffaele S.r.l.",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
      "facility": "Humanitas Research Hospital",
      "city": "Rozzano",
-     "country": "Italy"
-    },
-    {
-     "facility": "Azienda Ospedaliera Universitaria Citta Della Salute E Della Scienza Di Torino",
-     "city": "Turin",
      "country": "Italy"
     },
     {
@@ -7264,6 +7199,16 @@
      "country": "Italy"
     },
     {
+     "facility": "Azienda Ospedaliera Universitaria Citta Della Salute E Della Scienza Di Torino",
+     "city": "Turin",
+     "country": "Italy"
+    },
+    {
+     "facility": "Rigshospitalet",
+     "city": "Copenhagen Oe",
+     "country": "Denmark"
+    },
+    {
      "facility": "Odense University Hospital",
      "city": "Odense C",
      "country": "Denmark"
@@ -7274,9 +7219,54 @@
      "country": "Denmark"
     },
     {
-     "facility": "Rigshospitalet",
-     "city": "Copenhagen Oe",
-     "country": "Denmark"
+     "facility": "University Clinic Of Navarra",
+     "city": "Pamplona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario Y Politecnico La Fe",
+     "city": "Valencia",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario De Salamanca",
+     "city": "Salamanca",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Sant Joan De Deu Barcelona",
+     "city": "Esplugues De Llobregat",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Infantil Universitario Nino Jesus",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Clinica Universidad De Navarra",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario 12 De Octubre",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitari Vall D Hebron",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Clinic De Barcelona",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario Hm Sanchinarro",
+     "city": "Madrid",
+     "country": "Spain"
     },
     {
      "facility": "Medical University of Vienna",
@@ -7284,18 +7274,8 @@
      "country": "Austria"
     },
     {
-     "facility": "Universitaetsklinikum Heidelberg AöR",
-     "city": "Heidelberg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Tuebingen",
-     "city": "Tuebingen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Bonn AöR",
-     "city": "Bonn",
+     "facility": "University Hospital Augsburg",
+     "city": "Augsburg",
      "country": "Germany"
     },
     {
@@ -7304,13 +7284,18 @@
      "country": "Germany"
     },
     {
-     "facility": "Universitaetsklinikum Regensburg",
-     "city": "Regensburg",
+     "facility": "Klinikum Mannheim",
+     "city": "Mannheim",
      "country": "Germany"
     },
     {
-     "facility": "Vivantes - Netzwerk fuer Gesundheit GmbH",
-     "city": "Berlin",
+     "facility": "Universitaetsklinikum Heidelberg AöR",
+     "city": "Heidelberg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Bonn AöR",
+     "city": "Bonn",
      "country": "Germany"
     },
     {
@@ -7319,19 +7304,34 @@
      "country": "Germany"
     },
     {
-     "facility": "Klinikum Mannheim",
-     "city": "Mannheim",
+     "facility": "Vivantes - Netzwerk fuer Gesundheit GmbH",
+     "city": "Berlin",
      "country": "Germany"
     },
     {
-     "facility": "University Hospital Augsburg",
-     "city": "Augsburg",
+     "facility": "Universitaetsklinikum Tuebingen",
+     "city": "Tuebingen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Regensburg",
+     "city": "Regensburg",
      "country": "Germany"
     },
     {
      "facility": "Goethe University Frankfurt",
      "city": "Frankfurt Am Main",
      "country": "Germany"
+    },
+    {
+     "facility": "University Medical Center Utrecht",
+     "city": "Utrecht",
+     "country": "Netherlands"
+    },
+    {
+     "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+     "city": "Rotterdam",
+     "country": "Netherlands"
     }
    ],
    "otherIds": [
@@ -14019,11 +14019,11 @@
    ],
    "statusCode": 5,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
+   "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "482",
    "startDate": "2021-06-10",
-   "lastUpdated": "2026-03-16",
+   "lastUpdated": "2026-12-03",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-510588-53-00",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -14053,41 +14053,6 @@
      "facility": "Hillerod Hospital",
      "city": "Hilleroed",
      "country": "Denmark"
-    },
-    {
-     "facility": "Institut Jules Bordet",
-     "city": "Anderlecht",
-     "country": "Belgium"
-    },
-    {
-     "facility": "Centre hospitalier universitaire de Liege",
-     "city": "Liege",
-     "country": "Belgium"
-    },
-    {
-     "facility": "Ospedale San Raffaele S.r.l.",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
-     "facility": "Humanitas Istituto Clinico Catanese S.p.A.",
-     "city": "Misterbianco",
-     "country": "Italy"
-    },
-    {
-     "facility": "IRCCS Istituto Nazionale Tumori Fondazione Pascale",
-     "city": "Naples",
-     "country": "Italy"
-    },
-    {
-     "facility": "Azienda Socio Sanitaria Territoriale Papa Giovanni Xxiii",
-     "city": "Bergamo",
-     "country": "Italy"
-    },
-    {
-     "facility": "Istituto Oncologico Veneto",
-     "city": "Padova",
-     "country": "Italy"
     },
     {
      "facility": "Medizinische Hochschule Hannover",
@@ -14130,12 +14095,47 @@
      "country": "Poland"
     },
     {
-     "facility": "Champalimaud Clinical Centre",
+     "facility": "IRCCS Istituto Nazionale Tumori Fondazione Pascale",
+     "city": "Naples",
+     "country": "Italy"
+    },
+    {
+     "facility": "Istituto Oncologico Veneto",
+     "city": "Padova",
+     "country": "Italy"
+    },
+    {
+     "facility": "Humanitas Istituto Clinico Catanese S.p.A.",
+     "city": "Misterbianco",
+     "country": "Italy"
+    },
+    {
+     "facility": "Azienda Socio Sanitaria Territoriale Papa Giovanni Xxiii",
+     "city": "Bergamo",
+     "country": "Italy"
+    },
+    {
+     "facility": "Ospedale San Raffaele S.r.l.",
+     "city": "Milan",
+     "country": "Italy"
+    },
+    {
+     "facility": "Centre hospitalier universitaire de Liege",
+     "city": "Liege",
+     "country": "Belgium"
+    },
+    {
+     "facility": "Institut Jules Bordet",
+     "city": "Anderlecht",
+     "country": "Belgium"
+    },
+    {
+     "facility": "Hospital De Santa Maria E.P.E.",
      "city": "Lisbon",
      "country": "Portugal"
     },
     {
-     "facility": "Hospital De Santa Maria E.P.E.",
+     "facility": "Champalimaud Clinical Centre",
      "city": "Lisbon",
      "country": "Portugal"
     }
@@ -14962,7 +14962,7 @@
    "gender": "Female, Male",
    "enrolled": "150",
    "startDate": "",
-   "lastUpdated": "2026-11-23",
+   "lastUpdated": "2026-12-03",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-522985-60-00",
    "recruitment": "not_started",
    "recruitingCountries": [],
@@ -15002,21 +15002,6 @@
      "facility": "Institut Gustave Roussy",
      "city": "Villejuif",
      "country": "France"
-    },
-    {
-     "facility": "Universitaetsklinikum Jena KöR",
-     "city": "Jena",
-     "country": "Germany"
-    },
-    {
-     "facility": "Rostock University Medical Center",
-     "city": "Rostock",
-     "country": "Germany"
-    },
-    {
-     "facility": "Goethe University Frankfurt",
-     "city": "Frankfurt Am Main",
-     "country": "Germany"
     },
     {
      "facility": "Diagnostic & Therapeutic Center Of Athens Hygeia Single Member S.A.",
@@ -15097,6 +15082,21 @@
      "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
      "city": "Rotterdam",
      "country": "Netherlands"
+    },
+    {
+     "facility": "Rostock University Medical Center",
+     "city": "Rostock",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Jena KöR",
+     "city": "Jena",
+     "country": "Germany"
+    },
+    {
+     "facility": "Goethe University Frankfurt",
+     "city": "Frankfurt Am Main",
+     "country": "Germany"
     }
    ],
    "otherIds": [
@@ -16019,7 +16019,7 @@
    "gender": "Female, Male",
    "enrolled": "245",
    "startDate": "2023-04-19",
-   "lastUpdated": "2026-12-02",
+   "lastUpdated": "2026-12-03",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-510742-13-00",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -16036,39 +16036,9 @@
      "country": "Slovenia"
     },
     {
-     "facility": "Medizinische Universitaet Innsbruck",
-     "city": "Innsbruck",
-     "country": "Austria"
-    },
-    {
-     "facility": "Medical University Of Vienna",
-     "city": "Vienna",
-     "country": "Austria"
-    },
-    {
-     "facility": "Semmelweis University",
-     "city": "Budapest",
-     "country": "Hungary"
-    },
-    {
      "facility": "Children's Health Ireland",
      "city": "Dublin 12",
      "country": "Ireland"
-    },
-    {
-     "facility": "UZ Leuven",
-     "city": "Leuven",
-     "country": "Belgium"
-    },
-    {
-     "facility": "Universitair Ziekenhuis Gent",
-     "city": "Gent",
-     "country": "Belgium"
-    },
-    {
-     "facility": "Cliniques Universitaires Saint-Luc",
-     "city": "Sint-Lambrechts-Woluwe",
-     "country": "Belgium"
     },
     {
      "facility": "Azienda Sanitaria Universitaria Friuli Centrale",
@@ -16116,14 +16086,9 @@
      "country": "Italy"
     },
     {
-     "facility": "Fakultni Nemocnice Motol A Homolka",
-     "city": "Prague",
-     "country": "Czechia"
-    },
-    {
-     "facility": "Fakultni Nemocnice Brno",
-     "city": "Brno",
-     "country": "Czechia"
+     "facility": "Semmelweis University",
+     "city": "Budapest",
+     "country": "Hungary"
     },
     {
      "facility": "Region Skane Skanes Universitetssjukhus",
@@ -16149,6 +16114,16 @@
      "facility": "Universitetssykehuset Nord-Norge HF",
      "city": "Tromsoe",
      "country": "Norway"
+    },
+    {
+     "facility": "Fakultni Nemocnice Motol A Homolka",
+     "city": "Prague",
+     "country": "Czechia"
+    },
+    {
+     "facility": "Fakultni Nemocnice Brno",
+     "city": "Brno",
+     "country": "Czechia"
     },
     {
      "facility": "HUS-Yhtymae",
@@ -16294,6 +16269,31 @@
      "facility": "Medical Center - University Of Freiburg",
      "city": "Freiburg Im Breisgau",
      "country": "Germany"
+    },
+    {
+     "facility": "Medical University Of Vienna",
+     "city": "Vienna",
+     "country": "Austria"
+    },
+    {
+     "facility": "Medizinische Universitaet Innsbruck",
+     "city": "Innsbruck",
+     "country": "Austria"
+    },
+    {
+     "facility": "Universitair Ziekenhuis Gent",
+     "city": "Gent",
+     "country": "Belgium"
+    },
+    {
+     "facility": "Cliniques Universitaires Saint-Luc",
+     "city": "Sint-Lambrechts-Woluwe",
+     "country": "Belgium"
+    },
+    {
+     "facility": "UZ Leuven",
+     "city": "Leuven",
+     "country": "Belgium"
     }
    ],
    "otherIds": [
