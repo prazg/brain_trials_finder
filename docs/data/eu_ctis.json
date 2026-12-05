@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-04T05:12:28+00:00",
+ "generated": "2026-12-05T13:18:24+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -4330,7 +4330,7 @@
    "register": "CTIS",
    "id": "2024-520426-11-00",
    "title": "An open-label, non-randomized, single dose, phase II trial of FG001 (an optical imaging agent) for localization of Meningiomas or presumed Low- Grade Gliomas scheduled for neurosurgery.",
-   "conditions": "Glioma, Meningioma",
+   "conditions": "Meningioma, Glioma",
    "sponsor": "Copenhagen University Hospital",
    "sponsorType": "Hospital/Clinic/Other health care facility",
    "phase": "Therapeutic exploratory (Phase II)",
@@ -4339,11 +4339,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
+   "ageGroup": "18-64 years, 65+ years",
    "gender": "Female, Male",
    "enrolled": "40",
    "startDate": "2025-01-29",
-   "lastUpdated": "2026-11-11",
+   "lastUpdated": "2026-12-04",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-520426-11-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4506,7 +4506,7 @@
    "gender": "Female, Male",
    "enrolled": "464",
    "startDate": "2014-10-01",
-   "lastUpdated": "2026-12-03",
+   "lastUpdated": "2026-12-04",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506027-29-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4549,336 +4549,6 @@
      "facility": "Hospital Universitari Vall D Hebron",
      "city": "Barcelona",
      "country": "Spain"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire Amiens Picardie",
-     "city": "Amiens Cedex 1",
-     "country": "France"
-    },
-    {
-     "facility": "Comite Entreprise Paul Papin",
-     "city": "Angers",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire Grenoble Alpes",
-     "city": "La Tronche",
-     "country": "France"
-    },
-    {
-     "facility": "Hospices Civils de LYON - Hôpital Pierre Wertheimer",
-     "city": "Bron",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Bordeaux",
-     "city": "Pessac",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Oscar Lambret",
-     "city": "Lille",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Curie",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Les Hopitaux Universitaires De Strasbourg",
-     "city": "Strasbourg Cedex 2",
-     "country": "France"
-    },
-    {
-     "facility": "Hopital Des Enfants",
-     "city": "Toulouse Cedex 9",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Bordeaux",
-     "city": "Bordeaux Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Poitiers",
-     "city": "Poitiers",
-     "country": "France"
-    },
-    {
-     "facility": "CHU de Nice- Hôpital Pasteur 2",
-     "city": "Nice",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Rennes",
-     "city": "Rennes",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Regional De Marseille",
-     "city": "Marseille",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Toulouse",
-     "city": "Toulouse Cedex 9",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire de la Réunion - Site Sud",
-     "city": "Saint-Pierre Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Regional Et Universitaire De Brest",
-     "city": "Brest",
-     "country": "France"
-    },
-    {
-     "facility": "Centre de radiothérapie de Bobigny",
-     "city": "Bobigny",
-     "country": "France"
-    },
-    {
-     "facility": "CHU Grenoble Alpes - Hôpital Michallon",
-     "city": "La Tronche",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Regional Universitaire De Tours",
-     "city": "Tours",
-     "country": "France"
-    },
-    {
-     "facility": "Hopital Necker Enfants Malades",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire D'Angers",
-     "city": "Angers",
-     "country": "France"
-    },
-    {
-     "facility": "CHU de Lille - Hôpital Roger Salengro",
-     "city": "LILLE",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Jean Perrin",
-     "city": "Clermont-Ferrand",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Gustave Roussy",
-     "city": "Villejuif",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Antoine Lacassagne",
-     "city": "Nice Cedex 2",
-     "country": "France"
-    },
-    {
-     "facility": "Centr Georges Francois Leclerc",
-     "city": "Dijon",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Montpellier",
-     "city": "Montpellier",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire Rouen",
-     "city": "Rouen Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire Reims",
-     "city": "Reims Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "Hôpital l'Archet 1",
-     "city": "Nice",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Leon Berard",
-     "city": "Lyon",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Dijon",
-     "city": "Dijon",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Toulouse",
-     "city": "Toulouse",
-     "country": "France"
-    },
-    {
-     "facility": "CHU Gabriel-Montpied",
-     "city": "Clermont Ferrand",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Saint Etienne",
-     "city": "Saint Priest En Jarez",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospital Region Metz Thionville",
-     "city": "Metz Cedex 03",
-     "country": "France"
-    },
-    {
-     "facility": "CHRU De Nancy",
-     "city": "Nancy",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De La Reunion",
-     "city": "Saint-Pierre",
-     "country": "France"
-    },
-    {
-     "facility": "Hospital Foch",
-     "city": "Suresnes",
-     "country": "France"
-    },
-    {
-     "facility": "Groupe Hospitalier Universitaire Paris Psychiatrie Et Neuroscience",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Bordeaux",
-     "city": "Bordeaux",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Montpellier",
-     "city": "Montpellier Cedex 5",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Paul Strauss",
-     "city": "STRASBOURG, Alsace",
-     "country": "France"
-    },
-    {
-     "facility": "CHRU De Nancy",
-     "city": "Vandoeuvre Les Nancy",
-     "country": "France"
-    },
-    {
-     "facility": "Centre De Lutte Contre Le Cancer Eugene Marquis",
-     "city": "Rennes Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "CHU Besancon",
-     "city": "Besancon",
-     "country": "France"
-    },
-    {
-     "facility": "Centre de Haute Energie",
-     "city": "NICE",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire de la Réunion",
-     "city": "La Réunion.",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Francois Baclesse",
-     "city": "Caen Cedex 5",
-     "country": "France"
-    },
-    {
-     "facility": "Institut De Cancerologie De Lorraine",
-     "city": "Vandouvre Les Nancy",
-     "country": "France"
-    },
-    {
-     "facility": "University Hospital Of Clermont-Ferrand",
-     "city": "Clermont-Ferrand",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Caen Normandie",
-     "city": "Caen",
-     "country": "France"
-    },
-    {
-     "facility": "Bicetre Hospital",
-     "city": "Le Kremlin Bicetre Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "University Hospitals Pitié Salpêtrière-Charles Foix",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire Grenoble Alpes",
-     "city": "Grenoble Cedex 9",
-     "country": "France"
-    },
-    {
-     "facility": "Fondation A De Rothschild",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Institut De Cancerologie De L Ouest",
-     "city": "Saint-Herblain Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Et Universitaire De Limoges",
-     "city": "Limoges",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Regional Du Cancer De Montpellier",
-     "city": "Montpellier",
-     "country": "France"
-    },
-    {
-     "facility": "CHRU Nancy",
-     "city": "Nancy",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De La Reunion",
-     "city": "Saint-Denis",
-     "country": "France"
-    },
-    {
-     "facility": "Fondation Lenval Nice",
-     "city": "Nice",
-     "country": "France"
-    },
-    {
-     "facility": "Hopital Saint Louis",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Hopital Beaujon",
-     "city": "Clichy",
-     "country": "France"
-    },
-    {
-     "facility": "Karolinska University Hospital",
-     "city": "Solna",
-     "country": "Sweden"
     },
     {
      "facility": "Pohjois-Pohjanmaan hyvinvointialue",
@@ -4939,6 +4609,336 @@
      "facility": "Cliniques Universitaires Saint-Luc (CUSL)",
      "city": "Brussels",
      "country": "Belgium"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire D'Angers",
+     "city": "Angers",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Regional De Marseille",
+     "city": "Marseille",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire Grenoble Alpes",
+     "city": "La Tronche",
+     "country": "France"
+    },
+    {
+     "facility": "Bicetre Hospital",
+     "city": "Le Kremlin Bicetre Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Centre De Lutte Contre Le Cancer Eugene Marquis",
+     "city": "Rennes Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Rennes",
+     "city": "Rennes",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Paul Strauss",
+     "city": "STRASBOURG, Alsace",
+     "country": "France"
+    },
+    {
+     "facility": "Centre de Haute Energie",
+     "city": "NICE",
+     "country": "France"
+    },
+    {
+     "facility": "Institut Gustave Roussy",
+     "city": "Villejuif",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Antoine Lacassagne",
+     "city": "Nice Cedex 2",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Bordeaux",
+     "city": "Bordeaux Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire Reims",
+     "city": "Reims Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Caen Normandie",
+     "city": "Caen",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Montpellier",
+     "city": "Montpellier Cedex 5",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de la Réunion - Site Sud",
+     "city": "Saint-Pierre Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Toulouse",
+     "city": "Toulouse",
+     "country": "France"
+    },
+    {
+     "facility": "Institut Curie",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "CHU de Nice- Hôpital Pasteur 2",
+     "city": "Nice",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Regional Universitaire De Tours",
+     "city": "Tours",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Leon Berard",
+     "city": "Lyon",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Poitiers",
+     "city": "Poitiers",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Saint Etienne",
+     "city": "Saint Priest En Jarez",
+     "country": "France"
+    },
+    {
+     "facility": "CHU Besancon",
+     "city": "Besancon",
+     "country": "France"
+    },
+    {
+     "facility": "CHU Gabriel-Montpied",
+     "city": "Clermont Ferrand",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Montpellier",
+     "city": "Montpellier",
+     "country": "France"
+    },
+    {
+     "facility": "Hopital Des Enfants",
+     "city": "Toulouse Cedex 9",
+     "country": "France"
+    },
+    {
+     "facility": "CHU Grenoble Alpes - Hôpital Michallon",
+     "city": "La Tronche",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Francois Baclesse",
+     "city": "Caen Cedex 5",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire Grenoble Alpes",
+     "city": "Grenoble Cedex 9",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De La Reunion",
+     "city": "Saint-Denis",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Jean Perrin",
+     "city": "Clermont-Ferrand",
+     "country": "France"
+    },
+    {
+     "facility": "University Hospitals Pitié Salpêtrière-Charles Foix",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "Hospital Foch",
+     "city": "Suresnes",
+     "country": "France"
+    },
+    {
+     "facility": "Centre de radiothérapie de Bobigny",
+     "city": "Bobigny",
+     "country": "France"
+    },
+    {
+     "facility": "Hopital Beaujon",
+     "city": "Clichy",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospital Region Metz Thionville",
+     "city": "Metz Cedex 03",
+     "country": "France"
+    },
+    {
+     "facility": "Centr Georges Francois Leclerc",
+     "city": "Dijon",
+     "country": "France"
+    },
+    {
+     "facility": "Les Hopitaux Universitaires De Strasbourg",
+     "city": "Strasbourg Cedex 2",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Bordeaux",
+     "city": "Bordeaux",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Oscar Lambret",
+     "city": "Lille",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Toulouse",
+     "city": "Toulouse Cedex 9",
+     "country": "France"
+    },
+    {
+     "facility": "Hospices Civils de LYON - Hôpital Pierre Wertheimer",
+     "city": "Bron",
+     "country": "France"
+    },
+    {
+     "facility": "CHU de Lille - Hôpital Roger Salengro",
+     "city": "LILLE",
+     "country": "France"
+    },
+    {
+     "facility": "CHRU De Nancy",
+     "city": "Nancy",
+     "country": "France"
+    },
+    {
+     "facility": "Fondation A De Rothschild",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "University Hospital Of Clermont-Ferrand",
+     "city": "Clermont-Ferrand",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Dijon",
+     "city": "Dijon",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire Amiens Picardie",
+     "city": "Amiens Cedex 1",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Regional Et Universitaire De Brest",
+     "city": "Brest",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire Rouen",
+     "city": "Rouen Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Institut Regional Du Cancer De Montpellier",
+     "city": "Montpellier",
+     "country": "France"
+    },
+    {
+     "facility": "Institut De Cancerologie De Lorraine",
+     "city": "Vandouvre Les Nancy",
+     "country": "France"
+    },
+    {
+     "facility": "Hopital Necker Enfants Malades",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de la Réunion",
+     "city": "La Réunion.",
+     "country": "France"
+    },
+    {
+     "facility": "Institut De Cancerologie De L Ouest",
+     "city": "Saint-Herblain Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Et Universitaire De Limoges",
+     "city": "Limoges",
+     "country": "France"
+    },
+    {
+     "facility": "CHRU De Nancy",
+     "city": "Vandoeuvre Les Nancy",
+     "country": "France"
+    },
+    {
+     "facility": "Groupe Hospitalier Universitaire Paris Psychiatrie Et Neuroscience",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Bordeaux",
+     "city": "Pessac",
+     "country": "France"
+    },
+    {
+     "facility": "Fondation Lenval Nice",
+     "city": "Nice",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De La Reunion",
+     "city": "Saint-Pierre",
+     "country": "France"
+    },
+    {
+     "facility": "Hôpital l'Archet 1",
+     "city": "Nice",
+     "country": "France"
+    },
+    {
+     "facility": "Comite Entreprise Paul Papin",
+     "city": "Angers",
+     "country": "France"
+    },
+    {
+     "facility": "Hopital Saint Louis",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "CHRU Nancy",
+     "city": "Nancy",
+     "country": "France"
+    },
+    {
+     "facility": "Karolinska University Hospital",
+     "city": "Solna",
+     "country": "Sweden"
     },
     {
      "facility": "St. Olavs Hospital HF",
@@ -13120,11 +13120,11 @@
    ],
    "statusCode": 5,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
+   "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
-   "enrolled": "14",
+   "enrolled": "18",
    "startDate": "2024-04-23",
-   "lastUpdated": "2026-03-02",
+   "lastUpdated": "2026-12-04",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-501766-22-01",
    "recruitment": "closed",
    "recruitingCountries": [],
