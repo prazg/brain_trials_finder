@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-07T15:11:36+00:00",
+ "generated": "2026-12-08T15:29:56+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -25,8 +25,8 @@
  ],
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
- "count": 166,
- "recruitingCount": 84,
+ "count": 165,
+ "recruitingCount": 85,
  "detailCarriedForward": 0,
  "trials": [
   {
@@ -6022,6 +6022,39 @@
   },
   {
    "register": "CTIS",
+   "id": "2025-524299-44-00",
+   "title": "First study evaluating the safety and dosage of YG-01 in patients with a malignant brain tumor",
+   "conditions": "Glioblastoma",
+   "sponsor": "Ygion Biomedical GmbH",
+   "sponsorType": "Pharmaceutical company",
+   "phase": "Human Pharmacology (Phase I)- First administration to humans",
+   "countries": [
+    "Austria"
+   ],
+   "statusCode": 4,
+   "statusLabel": "Authorised",
+   "ageGroup": "18-64 years, 65+ years",
+   "gender": "Female, Male",
+   "enrolled": "15",
+   "startDate": "2026-11-09",
+   "lastUpdated": "2026-06-29",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524299-44-00",
+   "recruitment": "recruiting",
+   "recruitingCountries": [
+    "Austria"
+   ],
+   "criteria": "",
+   "sites": [
+    {
+     "facility": "Medical University Of Vienna",
+     "city": "Vienna",
+     "country": "Austria"
+    }
+   ],
+   "otherIds": []
+  },
+  {
+   "register": "CTIS",
    "id": "2024-511862-35-00",
    "title": "First-line Chemotherapy With Temozolomide Alone for Non-enhancing Adult Brainstem Gliomas, With a Diffuse Subtype and Showing Clinical and/or Radiological Infiltrative Pattern of Progression (TEMOTRAD01)",
    "conditions": "Adults with non-contrast-enhancing diffuse brainstem gliomas with non-threatening infiltrative clinical and/or radiological progression, Adult brain stem gliomas",
@@ -6655,11 +6688,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 0-17 years",
+   "ageGroup": "0-17 years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "114",
    "startDate": "2023-11-07",
-   "lastUpdated": "2026-05-20",
+   "lastUpdated": "2026-12-07",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-504071-24-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -6668,26 +6701,6 @@
    ],
    "criteria": "Inclusion:\n- Age equal or above 5 years.\n- Age less than 18 years at time of radiotherapy\n- Has received cranial/craniospinal radiation treatment of brain tumor within the last 4 years.\n- Adequate contraception to prevent pregnancy during the entire lithium treatment period and six months thereafter.\n- Negative pregnancy test at screening, at start of study treatment, and monthly therafter.\n- Written informed consent from participant and/or legal guardians.\n\nExclusion:\n- Allergy/hypersensitivity to lithium or any of the excipients\n- Renal failure (Cystatin C derived GFR < 60)\n- Cardiac failure or heart disease, including Brugada syndrome (or family history thereof)\n- Uncontrolled hypothyroidism\n- Pregnancy or breast feeding\n- Severe fluid or electrolyte imbalance\n- Karnofsky-Lansky score < 60\n- Other conditions deemed incompatible with inclusion in this study (should be discussed with PI). This can include, but is not restricted to: o Estimated 2-year survival prognosis less than 25 %. o Serious psychiatric condition and/or suicidal thoughts. o Expected poor protocol compliance. o Language difficulties.\n- Ongoing antitumoral therapy.\n- Inclusion in another study protocol precluding inclusion in this study.",
    "sites": [
-    {
-     "facility": "Aarhus Universitetshospital",
-     "city": "Aarhus N",
-     "country": "Denmark"
-    },
-    {
-     "facility": "Rigshospitalet",
-     "city": "Copenhagen Oe",
-     "country": "Denmark"
-    },
-    {
-     "facility": "Aalborg University Hospital",
-     "city": "Aalborg",
-     "country": "Denmark"
-    },
-    {
-     "facility": "Odense University Hospital",
-     "city": "Odense C",
-     "country": "Denmark"
-    },
     {
      "facility": "Uppsala University Hospital",
      "city": "Uppsala",
@@ -6717,6 +6730,26 @@
      "facility": "Queen Silvia Childrens Hospital - Sahlgrenska University Hospital - Vaestra Goetalandsregionen",
      "city": "Gothenburg",
      "country": "Sweden"
+    },
+    {
+     "facility": "Rigshospitalet",
+     "city": "Copenhagen Oe",
+     "country": "Denmark"
+    },
+    {
+     "facility": "Aarhus Universitetshospital",
+     "city": "Aarhus N",
+     "country": "Denmark"
+    },
+    {
+     "facility": "Odense University Hospital",
+     "city": "Odense C",
+     "country": "Denmark"
+    },
+    {
+     "facility": "Aalborg University Hospital",
+     "city": "Aalborg",
+     "country": "Denmark"
     }
    ],
    "otherIds": []
@@ -13124,7 +13157,7 @@
    "gender": "Female, Male",
    "enrolled": "18",
    "startDate": "2024-04-23",
-   "lastUpdated": "2026-12-04",
+   "lastUpdated": "2026-12-07",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-501766-22-01",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -13146,13 +13179,13 @@
      "country": "Austria"
     },
     {
-     "facility": "Klinikum der Universitaet Muenchen AöR",
-     "city": "Munich",
+     "facility": "Goethe University Frankfurt",
+     "city": "Frankfurt Am Main",
      "country": "Germany"
     },
     {
-     "facility": "Goethe University Frankfurt",
-     "city": "Frankfurt Am Main",
+     "facility": "Klinikum der Universitaet Muenchen AöR",
+     "city": "Munich",
      "country": "Germany"
     },
     {
@@ -13854,39 +13887,6 @@
     }
    ],
    "otherIds": []
-  },
-  {
-   "register": "CTIS",
-   "id": "2025-520563-41-00",
-   "title": "An interventional, multicenter, and international phase 1/2, light-dose-escalation study to investigate the safety and feasibility of intraoperative photodynamic therapy (PDT) with Pentalafen® drug and Heliance® Solution device in male and female patients 18 to 75 years of age with grade IV glioblastoma.",
-   "conditions": "High-grade glioma\nGlioblastoma",
-   "sponsor": "Hemerion Therapeutics",
-   "sponsorType": "Pharmaceutical company",
-   "phase": "Phase I and Phase II (Integrated)- First administration to humans",
-   "countries": [
-    "France"
-   ],
-   "statusCode": 5,
-   "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
-   "gender": "Female, Male",
-   "enrolled": "6",
-   "startDate": "2025-09-29",
-   "lastUpdated": "2025-06-16",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2025-520563-41-00",
-   "recruitment": "closed",
-   "recruitingCountries": [],
-   "criteria": "Inclusion:\n- Males or females must be between 18, or legal age of consent, and 75 years of age (both included) at the time of signing informed consent.\n- Signed informed consent which includes compliance with requirements and restrictions listed in the informed consent.\n- Newly diagnosed GBM, presumed on the basis of clinical and MRI criteria (intra-axial brain tumor with peripheral rim contrast enhancement).\n- Karnofsky Performance Score ≥70\n- Eligible for surgery\n- Amenable to maximal tumor resection based on MRI\n- Planned to receive SOC (i.e., Stupp Protocol) treatment after surgery\n- Ability to take oral medications\n- Tumor eligible to PDT procedure as validated by both investigator and sponsor based on pre-operative MRI data\n\nExclusion:\n- a. Patient with bifocal or multifocal disease, assessed on MR1I T1Gd enhanced. b. Patient with tumor of deep location such as tumor involving the corpus callosum, the basal ganglia, the brain stem, or tumor involving the midline as assessed on MRI. c. Patient with prior brain surgery other than stereotactic biopsy\n- Patient with Lynch syndrome\n- Patient with Li-Fraumeni syndrome\n- Debilitating cardiopulmonary disease, unstable Type 1 or Type 2 diabetes (treated or not)\n- History or current condition of another malignancy (excluding basal cell carcinoma, or carcinoma in-situ) unless treated and off all active therapy for more than 5 years.\n- Clinically significant abnormal ECG results, including a corrected QT interval QTc > 480 ms.\n- Creatinine clearance < 60 mL/min\n- Severe hepatic impairment (bilirubin > 1.5 x the upper limit of normal [ULN] or alkaline phosphatase or transaminases (AST, ALT) > 2.5 x ULN)\n- Known allergic reactions to silicone.\n- Known allergic reactions or hypersensitivity to egg, soya, or peanut proteins.\n- Febrile illness\n- Contraindication to 5-ALA HCl administration, including: a) Porphyria b) Taking photosensitizing drugs 24 hours before and 14 days after the administration of Pentalafen® including but not limited to: St. John’s wort, griseofulvin, thiazide diuretics, sulfonylureas, phenothiazines, sulphonamides, quinolones, tetracyclines, and topical preparations containing ALA c) Inability to suspend a long-term hepatotoxic treatment (such as, but not limited to diclofenac, fenofibrate, carbamazepine for 24 hours after 5-ALA HCl intake.\n- Contraindication to MRI examination (e.g., MRI-incompatible pacemaker)\n- Treatment with another investigational drug or intervention within 30 days prior to or during the entire study\n- Predictable non-compliance with the rules for preventing the transient risk of skin photosensitization.\n- Clinical follow up not possible for psychological, family, social, or geographic reasons.\n- Legal incapacity\n- Pregnancy or lactation\n- Women of childbearing potential (WOCBP) and males with WOCBP partners not willing to use an effective contraceptive method from inclusion until end of study",
-   "sites": [
-    {
-     "facility": "Centre Hospitalier Universitaire De Lille",
-     "city": "Lille Cedex",
-     "country": "France"
-    }
-   ],
-   "otherIds": [
-    "NCT05736406"
-   ]
   },
   {
    "register": "CTIS",
@@ -15141,37 +15141,6 @@
   },
   {
    "register": "CTIS",
-   "id": "2025-524299-44-00",
-   "title": "First study evaluating the safety and dosage of YG-01 in patients with a malignant brain tumor",
-   "conditions": "Glioblastoma",
-   "sponsor": "Ygion Biomedical GmbH",
-   "sponsorType": "Pharmaceutical company",
-   "phase": "Human Pharmacology (Phase I)- First administration to humans",
-   "countries": [
-    "Austria"
-   ],
-   "statusCode": 3,
-   "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
-   "gender": "Female, Male",
-   "enrolled": "15",
-   "startDate": "2026-11-09",
-   "lastUpdated": "2026-06-29",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524299-44-00",
-   "recruitment": "not_started",
-   "recruitingCountries": [],
-   "criteria": "",
-   "sites": [
-    {
-     "facility": "Medical University Of Vienna",
-     "city": "Vienna",
-     "country": "Austria"
-    }
-   ],
-   "otherIds": []
-  },
-  {
-   "register": "CTIS",
    "id": "2024-511452-40-00",
    "title": "GBM AGILE Global Adaptive Trial Master Protocol: An International, Seamless Phase II/III Response Adaptive Randomization Platform Trial Designed To Evaluate Multiple Regimens In Newly Diagnosed and Recurrent Glioblastoma (GBM)",
    "conditions": "Oncology - Glioblastoma (GBM)",
@@ -16019,71 +15988,16 @@
    "gender": "Female, Male",
    "enrolled": "245",
    "startDate": "2023-04-19",
-   "lastUpdated": "2026-12-03",
+   "lastUpdated": "2026-12-07",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-510742-13-00",
    "recruitment": "closed",
    "recruitingCountries": [],
    "criteria": "Inclusion:\n- Less than 25 years of age with LGG with known activating RAF alteration\n- Histopathologic diagnosis of glioma or glioneuronal tumor\n- At least one measurable lesion\n- Meet indication for first-line systemic therapy\n\nExclusion:\n- Patient has any of the following tumor-histological findings: a. Schwannoma b. Subependymal giant cell astrocytoma (Tuberous Sclerosis) c. Diffuse intrinsic pontine glioma, even if histologically diagnosed as WHO Grade I-II\n- Patient's tumor has additional pathogenic molecular alterations\n- Known or suspected diagnosis of neurofibromatosis Type 1 or 2 (NF1/NF-2)\n- Prior or ongoing nonsurgical anticancer therapy for this indication (eg, chemotherapy, oral/IV targeted therapy) including radiation.",
    "sites": [
     {
-     "facility": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
-     "city": "Utrecht",
-     "country": "Netherlands"
-    },
-    {
      "facility": "University Medical Center Ljubljana",
      "city": "Ljubljana",
      "country": "Slovenia"
-    },
-    {
-     "facility": "Children's Health Ireland",
-     "city": "Dublin 12",
-     "country": "Ireland"
-    },
-    {
-     "facility": "Azienda Sanitaria Universitaria Friuli Centrale",
-     "city": "Udine",
-     "country": "Italy"
-    },
-    {
-     "facility": "Azienda Ospedaliera Universitaria Meyer IRCCS",
-     "city": "Florence",
-     "country": "Italy"
-    },
-    {
-     "facility": "Ospedale Pediatrico Bambino Gesu",
-     "city": "Rome",
-     "country": "Italy"
-    },
-    {
-     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
-     "facility": "University Hospital Consorziale Policlinico",
-     "city": "Bari",
-     "country": "Italy"
-    },
-    {
-     "facility": "Azienda Ospedaliera di Padova",
-     "city": "Padova",
-     "country": "Italy"
-    },
-    {
-     "facility": "Azienda Ospedaliera Santobono Pausilipon",
-     "city": "Naples",
-     "country": "Italy"
-    },
-    {
-     "facility": "IRCCS Istituto Giannina Gaslini",
-     "city": "Genoa",
-     "country": "Italy"
-    },
-    {
-     "facility": "Azienda Ospedaliera Universitaria Citta Della Salute E Della Scienza Di Torino",
-     "city": "Turin",
-     "country": "Italy"
     },
     {
      "facility": "Semmelweis University",
@@ -16106,6 +16020,11 @@
      "country": "Sweden"
     },
     {
+     "facility": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
+     "city": "Utrecht",
+     "country": "Netherlands"
+    },
+    {
      "facility": "Oslo University Hospital HF",
      "city": "Oslo",
      "country": "Norway"
@@ -16114,6 +16033,51 @@
      "facility": "Universitetssykehuset Nord-Norge HF",
      "city": "Tromsoe",
      "country": "Norway"
+    },
+    {
+     "facility": "University Hospital Consorziale Policlinico",
+     "city": "Bari",
+     "country": "Italy"
+    },
+    {
+     "facility": "Azienda Ospedaliera di Padova",
+     "city": "Padova",
+     "country": "Italy"
+    },
+    {
+     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
+     "city": "Milan",
+     "country": "Italy"
+    },
+    {
+     "facility": "Azienda Sanitaria Universitaria Friuli Centrale",
+     "city": "Udine",
+     "country": "Italy"
+    },
+    {
+     "facility": "Ospedale Pediatrico Bambino Gesu",
+     "city": "Rome",
+     "country": "Italy"
+    },
+    {
+     "facility": "Azienda Ospedaliera Santobono Pausilipon",
+     "city": "Naples",
+     "country": "Italy"
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Citta Della Salute E Della Scienza Di Torino",
+     "city": "Turin",
+     "country": "Italy"
+    },
+    {
+     "facility": "IRCCS Istituto Giannina Gaslini",
+     "city": "Genoa",
+     "country": "Italy"
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Meyer IRCCS",
+     "city": "Florence",
+     "country": "Italy"
     },
     {
      "facility": "Fakultni Nemocnice Motol A Homolka",
@@ -16169,6 +16133,11 @@
      "facility": "Athens General Children's Hospital Panagioti And Aglaia Kyriakou",
      "city": "Athens",
      "country": "Greece"
+    },
+    {
+     "facility": "Children's Health Ireland",
+     "city": "Dublin 12",
+     "country": "Ireland"
     },
     {
      "facility": "University Hospital Virgen Del Rocio S.L.",
