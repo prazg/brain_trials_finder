@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-08T15:29:56+00:00",
+ "generated": "2026-12-09T17:56:54+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -46,7 +46,7 @@
    "gender": "Female",
    "enrolled": "66",
    "startDate": "2023-12-19",
-   "lastUpdated": "2025-02-27",
+   "lastUpdated": "2026-12-08",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-500743-20-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -55,13 +55,8 @@
    "criteria": "Inclusion:\n- Disease progression under tucatinib-capecitabine-trastuzumab /OR / Medical contra-indication to initiate or continue capecitabine in association with tucatinib-trastuzumab (investigator’s decision based on patient medical history, DPD deficiency and/or capecitabine grade 2 toxicity or higher).\n- Age > 18 years,\n- Histologically confirmed HER2+ breast carcinoma (ASCO/CAP guidelines) with archived tumor tissue available\n- Have a life expectancy of at least 3 months\n- Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n- Participants must be able to swallow capsules\n- Participants must be able and willing to be available for the duration of the study and are willing to follow study procedures\n- Measurable disease, assessed by RECIST version 1\n- Patients with brain metastases are eligible: o Unless urgent treatment is required o If time since WBRT is ≥ 21 days prior to first dose of treatment, time since SRS is ≥ 7 days prior to first dose of treatment, or time since surgical resection is ≥ 28 days\n- Relevant records of any CNS treatment must be available to allow for classification of target and non-target lesions\n- Left ventricular ejection fraction (LVEF) ≥ 50% (within 4 weeks before inclusion)\n- Adequate organ function (obtained within 14 days prior to treatment start) as evidenced by: o Absolute neutrophil count (ANC) ≥ 1.5 X 10^9/L o Hemoglobin (Hgb) ≥ 9 g/dL o Platelet count ≥ 100 X 10^9/L o Bilirubin ≤ 1.5 X upper limit of normal (ULN), except for patients with a documented history of Gilbert’s disease (≤ 2 X ULN) o Alanine aminotransferase (ALT), and aspartate aminotransferase (AST) ≤ 2.5 X ULN (for patients with liver metastases ≤ 5 X ULN); o Alkaline phosphatase (AP) ≤ 3 X ULN (for patients with liver metastases, ≤ 5 X ULN);o Serum creatinine ≤ 1.5 mg/dL (133 μmol/L) or calculated creatinine clearance ≥ 50 mL/min (using Cockcroft-Gault formula)\n- If the patient is female: Women of childbearing potential (WCBP): negative serum pregnancy test. The patient must be willing to use effective methods of contraception. Patients must be postmenopausal, surgically infertile, or willing to use a physical barrier method of contraception in addition to an intrauterine device or hormonal contraception until at least 6 months after completion of study treatment, If the patient is male: Male patients must agree to use an acceptable method of contraception (e.g., condom) during the study and for 3 months after completion of investigational treatment,\n- Patients must be covered by a health insurance plan.\n- Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and in this protocol.\n\nExclusion:\n- Have previously been treated with: a. lapatinib within 12 months of starting study treatment (except in cases where lapatinib was given for ≤ 21 days and was discontinued for reasons other than disease progression or severe toxicity) b. neratinib, afatinib, or other investigational HER2/ EGFR or HER2 TKI at any time previously (excepted for patients already under tucatinib who continue without interruption)\n- Patients who are pre-treated with tucatinib and who received a decreased dose of tucatinib (<300mg twice daily) are not eligible in the safety run-in phase\n- Have used a strong CYP3A4 or CYP2C8 inhibitor within 5 half-lives of the inhibitor, or have used a strong CYP3A4 or CYP2C8 inducer within 5 days prior to first dose of study treatment\n- Patients unable for any reason to undergo MRI of the brain\n- Leptomeningeal metastases or brain metastases requiring immediate symptomatic treatment or a high dose of corticosteroid therapy (≥2mg/day dexamethasone or equivalent)\n- Have poorly controlled (> 1/week) generalized or complex partial seizures, or manifest neurologic progression due to brain metastases notwithstanding CNS-directed therapy\n- Any toxicity related to prior cancer therapies that has not resolved to ≤ Grade 1 at time of treatment start, with the following exceptions: a. Alopecia and neuropathy (must have resolved to ≤ Grade 2); b.Congestive Heart Failure (must have been ≤ Grade 1 in severity at the time of occurrence and must have resolved completely); c. Anemia (must have resolved to ≤ Grade 2)\n- Patients who have had a last dose of IV chemotherapy within 21 days, last dose of oral cytotoxic chemotherapy, radiotherapy, biological therapy, or investigational therapy within 14 days prior to treatment start. This does not apply to patients already under tucatinib who continue without interruption.\n- Patients who have had any major surgery within 28 days prior to inclusion\n- Have evidence within 2 years of the start of study treatment of another malignancy that required systemic treatment. This does not apply to patients already under tucatinib who continue without interruption\n- Concomitant use of other agents for the treatment of cancer or any investigational agent(s)\n- Women who are either pregnant, lactating, planning to get pregnant\n- Have a serious concomitant systemic disorder (eg, active infection or a gastrointestinal disorder causing clinically significant symptoms such as nausea, vomiting, diarrhea, or profound immune suppression) that, in the opinion of the investigator, would compromise the patient’s ability to adhere to the protocol, including but not limited to the following: (a) Have known human immunodeficiency virus (HIV) infection; (b) Active hepatitis B or C virus infection (screening required) or have other known chronic liver disease; (c) Severe renal impairment, interstitial lung disease (ILD), severe dyspnea at rest or requiring oxygen therapy, liver disease diagnosed with Child-Pugh A or higher cirrhosis or history of major surgical resection involving the stomach or small bowel, or preexisting Crohn’s disease or ulcerative colitis or a preexisting chronic condition resulting in clinically significant diarrhea\n- Have clinically significant cardiop",
    "sites": [
     {
-     "facility": "Centre Armoricain de Radiothérapie, Imagerie médicale et d'Oncologie",
-     "city": "Plerin",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Sainte Catherine",
-     "city": "Avignon",
+     "facility": "Institut Curie",
+     "city": "Paris",
      "country": "France"
     },
     {
@@ -70,23 +65,23 @@
      "country": "France"
     },
     {
-     "facility": "Hopital Saint Louis",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Centr Georges Francois Leclerc",
-     "city": "Dijon",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Regional Du Cancer De Montpellier",
-     "city": "Montpellier Cedex 5",
-     "country": "France"
-    },
-    {
      "facility": "Centre Oscar Lambret",
      "city": "Lille",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire Amiens Picardie",
+     "city": "Amiens Cedex 1",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Armoricain de Radiothérapie, Imagerie médicale et d'Oncologie",
+     "city": "Plerin",
+     "country": "France"
+    },
+    {
+     "facility": "L'Hopital Prive Du Confluent",
+     "city": "Nantes Cedex 2",
      "country": "France"
     },
     {
@@ -95,13 +90,18 @@
      "country": "France"
     },
     {
-     "facility": "Institut Curie",
+     "facility": "Hopital Saint Louis",
      "city": "Paris",
      "country": "France"
     },
     {
-     "facility": "L'Hopital Prive Du Confluent",
-     "city": "Nantes Cedex 2",
+     "facility": "Institut Sainte Catherine",
+     "city": "Avignon",
+     "country": "France"
+    },
+    {
+     "facility": "Centr Georges Francois Leclerc",
+     "city": "Dijon",
      "country": "France"
     }
    ],
