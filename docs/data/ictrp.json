@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "WHO International Clinical Trials Registry Platform (ICTRP)",
  "sourceUrl": "https://trialsearch.who.int/",
- "generated": "2026-12-09T18:11:04+00:00",
+ "generated": "2026-12-10T19:44:24+00:00",
  "oldestRecord": "2026-12-07",
  "terms": [
   "glioblastoma",
@@ -21,11 +21,11 @@
   "brain neoplasms"
  ],
  "note": "National registries that feed WHO ICTRP. ClinicalTrials.gov and ISRCTN records are excluded because the page queries those live; EUCTR is excluded as the retired EU register superseded by CTIS. ICTRP mirrors national registries on their own schedule, so a very new CTRI or ChiCTR entry may appear on the national site first.",
- "count": 163,
- "recruitingCount": 112,
+ "count": 165,
+ "recruitingCount": 114,
  "byRegistry": {
+  "CTRI (India)": 39,
   "JPRN (Japan)": 39,
-  "CTRI (India)": 37,
   "ChiCTR (China)": 26,
   "NTR/OMON (Netherlands)": 26,
   "ANZCTR (Australia/NZ)": 13,
@@ -2720,6 +2720,32 @@
   },
   {
    "register": "ICTRP",
+   "registry": "CTRI",
+   "registryName": "CTRI (India)",
+   "id": "CTRI/2026/11/121502",
+   "title": "Study on children with medulloblastoma- Type of brain tumor to document the type, response to treatment and its outcomes from various centres across India",
+   "scientificTitle": "Molecular Epidemiology, Response, Integrated Treatment and Outcomes of Children with Medulloblastoma-An Ambispective Multicentric Study - MERIT MB",
+   "conditions": "Health Condition 1: C719- Malignant neoplasm of brain, unspecified",
+   "interventions": "Intervention1: Nil: Nil",
+   "sponsor": "Manipal Foundation",
+   "phase": "N/A",
+   "studyType": "Observational",
+   "status": "Not Yet Recruiting",
+   "recruiting": true,
+   "countries": [
+    "India"
+   ],
+   "criteria": "Inclusion criteria: Pediatric patients aged 0 to less than 18 years with a diagnosis of medulloblastoma since 1 January 2016 Diagnosis of medulloblastoma confirmed by histopathological assessment\n\nExclusion criteria: Patients with primary brain tumors with pathology other than medulloblastoma are excluded",
+   "enrolled": 800,
+   "enrolledRaw": "800",
+   "registered": "2026-11-20",
+   "firstEnrolment": "2026-12-15",
+   "lastUpdated": "2026-12-07",
+   "otherIds": [],
+   "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTRI%2F2026%2F11%2F121502"
+  },
+  {
+   "register": "ICTRP",
    "registry": "REBEC",
    "registryName": "ReBec (Brazil)",
    "id": "RBR-863mw5z",
@@ -2899,6 +2925,32 @@
    "lastUpdated": "2026-10-05",
    "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTRI%2F2025%2F07%2F091833"
+  },
+  {
+   "register": "ICTRP",
+   "registry": "CTRI",
+   "registryName": "CTRI (India)",
+   "id": "CTRI/2026/11/121532",
+   "title": "Understanding the effects of different radiation treatment doses on memory, concentration and thinking abilities in people with low grade brain tumours.",
+   "scientificTitle": "Comparison of Reduced Dose Radiotherapy 45Gy Versus Standard Dose Radiotherapy 54Gy in patients of Low Grade Glioma with Favourable Molecular and Radiological Profile A Randomised Controlled Study - ReDo LGG",
+   "conditions": "Health Condition 1: D- Radiation Therapy",
+   "interventions": "Intervention1: Arm A, De escalation arm : Adjuvant Radiotherapy 45 Gy in 25 fractions, 1.8 Gy per fraction Control Intervention1: Arm B, Standard arm: Adjuvant Radiotherapy 54 Gy in 30 fractions, 1.8 Gy per fraction",
+   "sponsor": "AIIMS Nagpur",
+   "phase": "Phase 2/ Phase 3",
+   "studyType": "Interventional",
+   "status": "Not Yet Recruiting",
+   "recruiting": true,
+   "countries": [
+    "India"
+   ],
+   "criteria": "Inclusion criteria: Age 18 to 70 years Histologically confirmed WHO Grade 2 glioma Molecular profile IDH mutant Gliomas ECOG PS 0 to 2 Post surgery, biopsy, resection Indication for RT\n\nExclusion criteria: IDH wild type gliomas Prior cranial radiotherapy Multifocal disease Rapid progression requiring urgent high dose therapy Patients with pregnancy or gross hepatic, renal, or cardiovascular diseases Severe psychiatric illness Pre existing dementia",
+   "enrolled": 40,
+   "enrolledRaw": "40",
+   "registered": "2026-11-20",
+   "firstEnrolment": "2026-12-08",
+   "lastUpdated": "2026-12-07",
+   "otherIds": [],
+   "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTRI%2F2026%2F11%2F121532"
   },
   {
    "register": "ICTRP",

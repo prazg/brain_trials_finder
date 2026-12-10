@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-09T17:56:54+00:00",
+ "generated": "2026-12-10T19:37:04+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -1633,7 +1633,7 @@
    "gender": "Female, Male",
    "enrolled": "5",
    "startDate": "2024-10-25",
-   "lastUpdated": "2026-04-09",
+   "lastUpdated": "2026-12-09",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508953-16-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4502,11 +4502,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 0-17 years, 18-64 years",
+   "ageGroup": "0-17 years, 65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "464",
    "startDate": "2014-10-01",
-   "lastUpdated": "2026-12-04",
+   "lastUpdated": "2026-12-09",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506027-29-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4589,11 +4589,6 @@
      "facility": "Mitera S.A.",
      "city": "Marousi",
      "country": "Greece"
-    },
-    {
-     "facility": "Children's Health Ireland",
-     "city": "Dublin 12",
-     "country": "Ireland"
     },
     {
      "facility": "Fakultni Nemocnice Motol A Homolka",
@@ -4959,6 +4954,11 @@
      "facility": "Medical University Of Vienna",
      "city": "Vienna",
      "country": "Austria"
+    },
+    {
+     "facility": "Children's Health Ireland",
+     "city": "Dublin 12",
+     "country": "Ireland"
     }
    ],
    "otherIds": []
@@ -15240,11 +15240,11 @@
    ],
    "statusCode": 5,
    "statusLabel": "Authorised",
-   "ageGroup": "0-17 years, 18-64 years",
+   "ageGroup": "18-64 years, 0-17 years",
    "gender": "Female, Male",
    "enrolled": "30",
    "startDate": "2024-09-24",
-   "lastUpdated": "2026-05-15",
+   "lastUpdated": "2026-12-09",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502269-13-00",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -15366,8 +15366,8 @@
      "country": "France"
     },
     {
-     "facility": "University Clinical Hospital Virgen De La Arrixaca",
-     "city": "Murcia",
+     "facility": "Hospital Universitario Y Politecnico La Fe",
+     "city": "Valencia",
      "country": "Spain"
     },
     {
@@ -15376,38 +15376,18 @@
      "country": "Spain"
     },
     {
-     "facility": "Hospital Infantil Universitario Nino Jesus",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario La Paz",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Sant Joan De Deu Barcelona Hospital",
-     "city": "Esplugues De Llobregat",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario Y Politecnico La Fe",
-     "city": "Valencia",
-     "country": "Spain"
-    },
-    {
-     "facility": "University Hospital Virgen Del Rocio S.L.",
-     "city": "Sevilla",
-     "country": "Spain"
-    },
-    {
      "facility": "Hospital Universitari Vall D Hebron",
      "city": "Barcelona",
      "country": "Spain"
     },
     {
-     "facility": "Hospital Universitario Hm Monteprincipe",
-     "city": "Boadilla Del Monte",
+     "facility": "Hospital Infantil Universitario Nino Jesus",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "University Hospital Virgen Del Rocio S.L.",
+     "city": "Sevilla",
      "country": "Spain"
     }
    ],
