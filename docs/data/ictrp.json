@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "WHO International Clinical Trials Registry Platform (ICTRP)",
  "sourceUrl": "https://trialsearch.who.int/",
- "generated": "2026-12-10T19:44:24+00:00",
+ "generated": "2026-12-11T20:55:54+00:00",
  "oldestRecord": "2026-12-07",
  "terms": [
   "glioblastoma",
@@ -21,12 +21,12 @@
   "brain neoplasms"
  ],
  "note": "National registries that feed WHO ICTRP. ClinicalTrials.gov and ISRCTN records are excluded because the page queries those live; EUCTR is excluded as the retired EU register superseded by CTIS. ICTRP mirrors national registries on their own schedule, so a very new CTRI or ChiCTR entry may appear on the national site first.",
- "count": 165,
+ "count": 167,
  "recruitingCount": 114,
  "byRegistry": {
+  "JPRN (Japan)": 40,
   "CTRI (India)": 39,
-  "JPRN (Japan)": 39,
-  "ChiCTR (China)": 26,
+  "ChiCTR (China)": 27,
   "NTR/OMON (Netherlands)": 26,
   "ANZCTR (Australia/NZ)": 13,
   "DRKS (Germany)": 10,
@@ -3477,6 +3477,40 @@
   },
   {
    "register": "ICTRP",
+   "registry": "JPRN",
+   "registryName": "JPRN (Japan)",
+   "id": "JPRN-jRCT2031250746",
+   "title": "A Study to Learn About the Study Medicine Called PF-07799544 in People With Advanced Solid Tumors",
+   "scientificTitle": "A PHASE 1A/B OPEN-LABEL MASTER STUDY OF PF-07799544 AS A SINGLE-AGENT AND IN COMBINATION WITH OTHER TARGETED AGENTS IN PARTICIPANTS WITH ADVANCED SOLID TUMORS",
+   "conditions": "BRAF mutation positive solid tumors",
+   "interventions": "*Drug: PF-07799544 -Tablet -Other Names: #ARRY-134 *Drug: PF-07799933 -Tablet -Other Names: #ARRY-440",
+   "sponsor": "Kawai Norisuke",
+   "phase": "1",
+   "studyType": "Interventional",
+   "status": "Not Recruiting",
+   "recruiting": false,
+   "countries": [
+    "Australia",
+    "Brazil",
+    "Canada",
+    "China",
+    "Israel",
+    "Japan",
+    "United States"
+   ],
+   "criteria": "Inclusion criteria: Phase 1b Inclusion Criteria: *Diagnosis of advanced/metastatic solid tumor (excluding colorectal cancer) *Measurable disease by RECIST version 1.1 *Evidence of a BRAF V600 mutation *Prior therapy per tumor cohort *Adequate organ function per protocol\n\nExclusion criteria: Phase 1b Exclusion Criteria: *Other active malignancy within 3 years *Presence of leptomeningeal disease *History or current evidence of retinal vein occlusion (RVO) or history of retinal degenerative disease *Concurrent neuromuscular disorder associated with elevated creatine kinase (CK) *Active gastrointestinal disease as defined per protocol *History of interstitial lung disease as defined per protocol",
+   "enrolled": 124,
+   "enrolledRaw": "124",
+   "registered": "2026-02-20",
+   "firstEnrolment": "2026-04-28",
+   "lastUpdated": "2026-12-07",
+   "otherIds": [
+    "NCT05538130"
+   ],
+   "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=JPRN-jRCT2031250746"
+  },
+  {
+   "register": "ICTRP",
    "registry": "OMON",
    "registryName": "NTR/OMON (Netherlands)",
    "id": "NL-OMON35496",
@@ -3862,6 +3896,32 @@
    "lastUpdated": "2026-06-29",
    "otherIds": [],
    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=JPRN-jRCTs031180201"
+  },
+  {
+   "register": "ICTRP",
+   "registry": "ChiCTR",
+   "registryName": "ChiCTR (China)",
+   "id": "ChiCTR2600138012",
+   "title": "MRI Radiomics-Based Prediction of World Health Organization Grade in Meningiomas",
+   "scientificTitle": "MRI Radiomics-Based Prediction of World Health Organization Grade in Meningiomas",
+   "conditions": "Meningioma",
+   "interventions": "High-level (WHO level 3) and low-level (WHO level 1/2):None;",
+   "sponsor": "Shanghai East Hospital",
+   "phase": "N/A",
+   "studyType": "Observational study",
+   "status": "Completed",
+   "recruiting": false,
+   "countries": [
+    "China"
+   ],
+   "criteria": "Inclusion criteria: 1. Patients whose brain meningioma was confirmed by postoperative pathology. 2. With complete preoperative imaging data, including multi-parameter MRI (at least including T1WI, T2WI, FLAIR and CE-T1WI sequences) and clinical related information. 3. The image data quality is good, with no obvious artifacts, and can meet the requirements for subsequent analysis. 4. The clinical data are complete, including the patient's age, gender, symptoms, surgical records and pathological reports, etc.\n\nExclusion criteria: 1. Patients who have received radiotherapy, chemotherapy or other anti-tumor treatments before the surgery. 2. The imaging data is incomplete or of poor quality, making it impossible to perform accurate segmentation and feature extraction. 3. They have other intracranial tumors or severe brain diseases. 4. The pathological diagnosis is unclear or controversial.",
+   "enrolled": 150,
+   "enrolledRaw": "High-level (WHO level 3) and low-level (WHO level 1/2):150;",
+   "registered": "2026-11-30",
+   "firstEnrolment": "2026-05-07",
+   "lastUpdated": "2026-12-07",
+   "otherIds": [],
+   "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2600138012"
   },
   {
    "register": "ICTRP",

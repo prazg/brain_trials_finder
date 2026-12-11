@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-10T19:37:04+00:00",
+ "generated": "2026-12-11T20:49:35+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -26,7 +26,7 @@
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
  "count": 165,
- "recruitingCount": 85,
+ "recruitingCount": 84,
  "detailCarriedForward": 0,
  "trials": [
   {
@@ -3076,179 +3076,6 @@
   },
   {
    "register": "CTIS",
-   "id": "2023-510541-25-00",
-   "title": "A Study of NX-5948 in Adults With Relapsed/Refractory B-cell Malignancies",
-   "conditions": "Relapsed/Refractory B-cell Malignancies",
-   "sponsor": "Nurix Therapeutics Inc.",
-   "sponsorType": "Pharmaceutical company",
-   "phase": "Human Pharmacology (Phase I)- First administration to humans",
-   "countries": [
-    "France",
-    "Italy",
-    "Netherlands",
-    "Poland",
-    "Spain"
-   ],
-   "statusCode": 4,
-   "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
-   "gender": "Female, Male",
-   "enrolled": "250",
-   "startDate": "2023-10-09",
-   "lastUpdated": "2026-09-30",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-510541-25-00",
-   "recruitment": "recruiting",
-   "recruitingCountries": [
-    "France",
-    "Italy",
-    "Netherlands",
-    "Poland",
-    "Spain"
-   ],
-   "criteria": "",
-   "sites": [
-    {
-     "facility": "Hospital Universitario Ramón y Cajal",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario Fundación Jiménez Díaz",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitari Vall D Hebron",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Clínic Barcelona",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Universitario De Cabueñes",
-     "city": "Gijón",
-     "country": "Spain"
-    },
-    {
-     "facility": "ASST Spedali Civili di Brescia",
-     "city": "Brescia",
-     "country": "Italy"
-    },
-    {
-     "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
-     "city": "Rome",
-     "country": "Italy"
-    },
-    {
-     "facility": "IRCCS San Raffaele Scientific Institute",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
-     "facility": "San Raffaele Hospital",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
-     "facility": "IRCCS Azienda Ospedaliero Universitaria - Policlinico di Sant'Orsola",
-     "city": "Bologna",
-     "country": "Italy"
-    },
-    {
-     "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
-     "city": "Rotterdam",
-     "country": "Netherlands"
-    },
-    {
-     "facility": "Radboud universitair medisch centrum / RADBOUDUMC",
-     "city": "Nijmegen",
-     "country": "Netherlands"
-    },
-    {
-     "facility": "Universitair Medisch Centrum Utrecht",
-     "city": "Utrecht",
-     "country": "Netherlands"
-    },
-    {
-     "facility": "Aidport Sp. z o.o.",
-     "city": "Skorzewo",
-     "country": "Poland"
-    },
-    {
-     "facility": "Narodowy Instytut Onkologii Im. Marii Sklodowskiej-Curie Panstwowy Instytut Badawczy",
-     "city": "Warsaw",
-     "country": "Poland"
-    },
-    {
-     "facility": "Mtz Clinical Research Powered By Pratia",
-     "city": "Warsaw",
-     "country": "Poland"
-    },
-    {
-     "facility": "Wroclaw Medical University",
-     "city": "Wroclaw",
-     "country": "Poland"
-    },
-    {
-     "facility": "Uniwersytecki Szpital Kliniczny Nr 4 W Lublinie",
-     "city": "Lublin",
-     "country": "Poland"
-    },
-    {
-     "facility": "Pratia MCM Krakow",
-     "city": "Krakow",
-     "country": "Poland"
-    },
-    {
-     "facility": "Pratia Onkologia Katowice",
-     "city": "Katowice",
-     "country": "Poland"
-    },
-    {
-     "facility": "Institut Curie",
-     "city": "Saint-Cloud",
-     "country": "France"
-    },
-    {
-     "facility": "CHRU De Nancy",
-     "city": "Vandoeuvre Les Nancy Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "Hôpital Avicenne",
-     "city": "Bobigny",
-     "country": "France"
-    },
-    {
-     "facility": "Hôpital Haut-Lévêque",
-     "city": "Pessac",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Poitiers",
-     "city": "Poitiers",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Nantes",
-     "city": "Nantes",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire D Angers",
-     "city": "Angers Cedex 9",
-     "country": "France"
-    }
-   ],
-   "otherIds": [
-    "NCT05131022"
-   ]
-  },
-  {
-   "register": "CTIS",
    "id": "2024-513724-42-00",
    "title": "An International Prospective Study in Children Older than 3 to 5 Years with Clinically Standard-Risk Medulloblastoma with Low-Risk Biological Profile (PNET 5 MB – LR and PNET 5 MB – WNT-HR), average-risk biological profile (PNET 5 MB -SR), or TP53 mutation, and registry for MB ocurring in the context of genetic predisposition",
    "conditions": "Medulloblastoma",
@@ -6037,7 +5864,7 @@
    "gender": "Female, Male",
    "enrolled": "15",
    "startDate": "2026-11-09",
-   "lastUpdated": "2026-06-29",
+   "lastUpdated": "2026-12-10",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524299-44-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -6048,6 +5875,11 @@
     {
      "facility": "Medical University Of Vienna",
      "city": "Vienna",
+     "country": "Austria"
+    },
+    {
+     "facility": "Kepler Universitaetsklinikum GmbH",
+     "city": "Linz",
      "country": "Austria"
     }
    ],
@@ -13069,6 +12901,173 @@
   },
   {
    "register": "CTIS",
+   "id": "2023-510541-25-00",
+   "title": "A Study of NX-5948 in Adults With Relapsed/Refractory B-cell Malignancies",
+   "conditions": "Relapsed/Refractory B-cell Malignancies",
+   "sponsor": "Nurix Therapeutics Inc.",
+   "sponsorType": "Pharmaceutical company",
+   "phase": "Human Pharmacology (Phase I)- First administration to humans",
+   "countries": [
+    "France",
+    "Italy",
+    "Netherlands",
+    "Poland",
+    "Spain"
+   ],
+   "statusCode": 5,
+   "statusLabel": "Authorised",
+   "ageGroup": "65+ years, 18-64 years",
+   "gender": "Female, Male",
+   "enrolled": "250",
+   "startDate": "2023-10-09",
+   "lastUpdated": "2026-09-30",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-510541-25-00",
+   "recruitment": "closed",
+   "recruitingCountries": [],
+   "criteria": "",
+   "sites": [
+    {
+     "facility": "Hospital Universitario Ramón y Cajal",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario Fundación Jiménez Díaz",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitari Vall D Hebron",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Clínic Barcelona",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario De Cabueñes",
+     "city": "Gijón",
+     "country": "Spain"
+    },
+    {
+     "facility": "ASST Spedali Civili di Brescia",
+     "city": "Brescia",
+     "country": "Italy"
+    },
+    {
+     "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+     "city": "Rome",
+     "country": "Italy"
+    },
+    {
+     "facility": "IRCCS San Raffaele Scientific Institute",
+     "city": "Milan",
+     "country": "Italy"
+    },
+    {
+     "facility": "San Raffaele Hospital",
+     "city": "Milan",
+     "country": "Italy"
+    },
+    {
+     "facility": "IRCCS Azienda Ospedaliero Universitaria - Policlinico di Sant'Orsola",
+     "city": "Bologna",
+     "country": "Italy"
+    },
+    {
+     "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
+     "city": "Rotterdam",
+     "country": "Netherlands"
+    },
+    {
+     "facility": "Radboud universitair medisch centrum / RADBOUDUMC",
+     "city": "Nijmegen",
+     "country": "Netherlands"
+    },
+    {
+     "facility": "Universitair Medisch Centrum Utrecht",
+     "city": "Utrecht",
+     "country": "Netherlands"
+    },
+    {
+     "facility": "Aidport Sp. z o.o.",
+     "city": "Skorzewo",
+     "country": "Poland"
+    },
+    {
+     "facility": "Narodowy Instytut Onkologii Im. Marii Sklodowskiej-Curie Panstwowy Instytut Badawczy",
+     "city": "Warsaw",
+     "country": "Poland"
+    },
+    {
+     "facility": "Mtz Clinical Research Powered By Pratia",
+     "city": "Warsaw",
+     "country": "Poland"
+    },
+    {
+     "facility": "Wroclaw Medical University",
+     "city": "Wroclaw",
+     "country": "Poland"
+    },
+    {
+     "facility": "Uniwersytecki Szpital Kliniczny Nr 4 W Lublinie",
+     "city": "Lublin",
+     "country": "Poland"
+    },
+    {
+     "facility": "Pratia MCM Krakow",
+     "city": "Krakow",
+     "country": "Poland"
+    },
+    {
+     "facility": "Pratia Onkologia Katowice",
+     "city": "Katowice",
+     "country": "Poland"
+    },
+    {
+     "facility": "Institut Curie",
+     "city": "Saint-Cloud",
+     "country": "France"
+    },
+    {
+     "facility": "CHRU De Nancy",
+     "city": "Vandoeuvre Les Nancy Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Hôpital Avicenne",
+     "city": "Bobigny",
+     "country": "France"
+    },
+    {
+     "facility": "Hôpital Haut-Lévêque",
+     "city": "Pessac",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Poitiers",
+     "city": "Poitiers",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Nantes",
+     "city": "Nantes",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire D Angers",
+     "city": "Angers Cedex 9",
+     "country": "France"
+    }
+   ],
+   "otherIds": [
+    "NCT05131022"
+   ]
+  },
+  {
+   "register": "CTIS",
    "id": "2024-516357-46-00",
    "title": "A study to evaluate the safety and efficacy of the tumor-targeting human antibody-cytokine fusion protein L19TNF plus standard temozolomide chemoradiotherapy in patients with newly diagnosed glioblastoma.",
    "conditions": "Glioblastoma",
@@ -13157,7 +13156,7 @@
    "gender": "Female, Male",
    "enrolled": "18",
    "startDate": "2024-04-23",
-   "lastUpdated": "2026-12-07",
+   "lastUpdated": "2026-12-10",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-501766-22-01",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -13172,11 +13171,6 @@
      "facility": "Hospital Del Mar",
      "city": "Barcelona",
      "country": "Spain"
-    },
-    {
-     "facility": "SCRI CCCIT Ges.m.b.H.",
-     "city": "Salzburg",
-     "country": "Austria"
     },
     {
      "facility": "Goethe University Frankfurt",
@@ -13197,6 +13191,11 @@
      "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
      "city": "Rotterdam",
      "country": "Netherlands"
+    },
+    {
+     "facility": "SCRI CCCIT Ges.m.b.H.",
+     "city": "Salzburg",
+     "country": "Austria"
     }
    ],
    "otherIds": []
@@ -14720,11 +14719,11 @@
    ],
    "statusCode": 2,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
+   "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "426",
    "startDate": "",
-   "lastUpdated": "2026-08-24",
+   "lastUpdated": "2026-12-10",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525513-31-00",
    "recruitment": "not_started",
    "recruitingCountries": [],
@@ -14871,43 +14870,13 @@
      "country": "Netherlands"
     },
     {
-     "facility": "Vestre Viken HF",
-     "city": "Drammen",
-     "country": "Norway"
+     "facility": "Viesosios istaigos Vilniaus universiteto ligonines Santaros kliniku filialas Nacionalinis vezio centras",
+     "city": "Vilnius",
+     "country": "Lithuania"
     },
     {
-     "facility": "Universitetssykehuset Nord-Norge HF",
-     "city": "Tromsoe",
-     "country": "Norway"
-    },
-    {
-     "facility": "Nordlandssykehuset HF",
-     "city": "Bodo",
-     "country": "Norway"
-    },
-    {
-     "facility": "Helse Bergen HF",
-     "city": "Bergen",
-     "country": "Norway"
-    },
-    {
-     "facility": "Akershus University Hospital",
-     "city": "Lorenskog",
-     "country": "Norway"
-    },
-    {
-     "facility": "Helse Moere Og Romsdal HF",
-     "city": "Aalesund",
-     "country": "Norway"
-    },
-    {
-     "facility": "Helse Stavanger HF",
-     "city": "Stavanger",
-     "country": "Norway"
-    },
-    {
-     "facility": "St. Olavs Hospital HF",
-     "city": "Trondheim",
+     "facility": "Sykehuset I Vestfold HF",
+     "city": "Toensberg",
      "country": "Norway"
     },
     {
@@ -14916,13 +14885,23 @@
      "country": "Norway"
     },
     {
-     "facility": "Sorlandet Sykehus HF",
-     "city": "Kristiansand S",
+     "facility": "Helse Bergen HF",
+     "city": "Bergen",
      "country": "Norway"
     },
     {
-     "facility": "Helse Nord-Trondelag HF",
-     "city": "Levanger",
+     "facility": "Vestre Viken HF",
+     "city": "Drammen",
+     "country": "Norway"
+    },
+    {
+     "facility": "Helse Moere Og Romsdal HF",
+     "city": "Aalesund",
+     "country": "Norway"
+    },
+    {
+     "facility": "Universitetssykehuset Nord-Norge HF",
+     "city": "Tromsoe",
      "country": "Norway"
     },
     {
@@ -14931,9 +14910,34 @@
      "country": "Norway"
     },
     {
-     "facility": "Viesosios istaigos Vilniaus universiteto ligonines Santaros kliniku filialas Nacionalinis vezio centras",
-     "city": "Vilnius",
-     "country": "Lithuania"
+     "facility": "St. Olavs Hospital HF",
+     "city": "Trondheim",
+     "country": "Norway"
+    },
+    {
+     "facility": "Helse Nord-Trondelag HF",
+     "city": "Levanger",
+     "country": "Norway"
+    },
+    {
+     "facility": "Sorlandet Sykehus HF",
+     "city": "Kristiansand S",
+     "country": "Norway"
+    },
+    {
+     "facility": "Nordlandssykehuset HF",
+     "city": "Bodo",
+     "country": "Norway"
+    },
+    {
+     "facility": "Helse Stavanger HF",
+     "city": "Stavanger",
+     "country": "Norway"
+    },
+    {
+     "facility": "Akershus University Hospital",
+     "city": "Lorenskog",
+     "country": "Norway"
     }
    ],
    "otherIds": []
@@ -15244,7 +15248,7 @@
    "gender": "Female, Male",
    "enrolled": "30",
    "startDate": "2024-09-24",
-   "lastUpdated": "2026-12-09",
+   "lastUpdated": "2026-12-10",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502269-13-00",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -15306,26 +15310,6 @@
      "country": "Italy"
     },
     {
-     "facility": "Cliniques Universitaires Saint-Luc",
-     "city": "Sint-Lambrechts-Woluwe",
-     "country": "Belgium"
-    },
-    {
-     "facility": "Universitair Ziekenhuis Gent",
-     "city": "Gent",
-     "country": "Belgium"
-    },
-    {
-     "facility": "Centre Hospitalier Regional De La Citadelle",
-     "city": "Liege",
-     "country": "Belgium"
-    },
-    {
-     "facility": "UZ Leuven",
-     "city": "Leuven",
-     "country": "Belgium"
-    },
-    {
      "facility": "Centre Hospitalier Regional De Marseille",
      "city": "Marseille",
      "country": "France"
@@ -15364,6 +15348,21 @@
      "facility": "Institut Gustave Roussy",
      "city": "Villejuif",
      "country": "France"
+    },
+    {
+     "facility": "UZ Leuven",
+     "city": "Leuven",
+     "country": "Belgium"
+    },
+    {
+     "facility": "Universitair Ziekenhuis Gent",
+     "city": "Gent",
+     "country": "Belgium"
+    },
+    {
+     "facility": "Cliniques Universitaires Saint-Luc",
+     "city": "Sint-Lambrechts-Woluwe",
+     "country": "Belgium"
     },
     {
      "facility": "Hospital Universitario Y Politecnico La Fe",
