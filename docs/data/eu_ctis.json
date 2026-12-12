@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-11T20:49:35+00:00",
+ "generated": "2026-12-12T19:37:18+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -25,8 +25,8 @@
  ],
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
- "count": 165,
- "recruitingCount": 84,
+ "count": 164,
+ "recruitingCount": 83,
  "detailCarriedForward": 0,
  "trials": [
   {
@@ -740,13 +740,13 @@
    "gender": "Female, Male",
    "enrolled": "50",
    "startDate": "2026-04-22",
-   "lastUpdated": "2026-09-04",
+   "lastUpdated": "2026-12-11",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509067-24-01",
    "recruitment": "recruiting",
    "recruitingCountries": [
     "Spain"
    ],
-   "criteria": "Inclusion:\n- 1. Male or female, 18 years of age or older. 2. ECOG performance status of 0 or 1. 3. Histologically or cytologically confirmed SCLC or advanced (not amenable to curativesurgery) non - small cell lung cancer (NSCLC), or advanced /metastatic renal cellcarcinoma (RCC, histopathological confirmed clear cell renal cell cancer or with acomponent of clear cell), which has received at least first - line standard care therapy andnow requires second, third, or fourth - line therapy). 4. Have at least 1 lesion that meets the criteria for being measurable, as defined by RECIST 1.1. 5. Have a life expectancy of at least 3 months (for SCLC and NSCLC); have a lifeexpectancy of ≥6 months (for RCC).\n\nExclusion:\n- Serious, non-healing wound, ulcer or bone fracture Major surgical procedure within 28 days or minor surgical procedure performed within 7 days prior to treatment Active bleeding or pathologic conditions that carry high risk of bleeding, such as known bleeding disorder, coagulopathy, or tumor involving major vessels Clinically significant cardiovascular disease including uncontrolled hypertension; myocardial infarction or unstable angina within 6 months prior to enrollment; New York Heart Association (NYHA) Grade II or greater congestive heart failure serious cardiac arrhythmia requiring medication; and Grade II or greater peripheral vascular disease Hemoptysis within 3 months prior to enrollment Concomitant treatment with strong inhibitors or inducers of CYP3A4, CYP2C9 and CYP2C19 within 14 days prior to enrollment and during the study unless there is an emergent or life-threatening medical condition that required it.",
+   "criteria": "Inclusion:\n- 1. Male or female, 18 years of age or older. 2. ECOG performance status of 0 or 1. 3. 3. Histologically or cytologically confirmed SCLC or advanced (not amenable to curative surgery) non - small cell lung cancer (NSCLC), or advanced /metastatic renal cell carcinoma (RCC, histopathological confirmed clear cell renal cell cancer or with a component of clear cell), which has received at least first (RCC) and second (NSCLC/60 mg)- - line standard care therapies and now requires second, third, or fourth - line therapy). 4. Have at least 1 lesion that meets the criteria for being measurable, as defined by RECIST 1.1. 5. Have a life expectancy of at least 3 months (for SCLC and NSCLC); have a lifeexpectancy of ≥6 months (for RCC).\n\nExclusion:\n- Serious, non-healing wound, ulcer or bone fracture Major surgical procedure within 28 days or minor surgical procedure performed within 7 days prior to treatment Active bleeding or pathologic conditions that carry high risk of bleeding, such as known bleeding disorder, coagulopathy, or tumor involving major vessels Clinically significant cardiovascular disease including uncontrolled hypertension; myocardial infarction or unstable angina within 6 months prior to enrollment; New York Heart Association (NYHA) Grade II or greater congestive heart failure serious cardiac arrhythmia requiring medication; and Grade II or greater peripheral vascular disease Hemoptysis within 3 months prior to enrollment Concomitant treatment with strong inhibitors or inducers of CYP3A4, CYP2C9 and CYP2C19 within 14 days prior to enrollment and during the study unless there is an emergent or life-threatening medical condition that required it.",
    "sites": [
     {
      "facility": "Hospital Universitario Ramon Y Cajal",
@@ -774,8 +774,13 @@
      "country": "Spain"
     },
     {
-     "facility": "Fondazione Policlinico Universitario Campus Bio-Medico",
-     "city": "Rome",
+     "facility": "European Institute Of Oncology S.r.l.",
+     "city": "Milan",
+     "country": "Italy"
+    },
+    {
+     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
+     "city": "Milan",
      "country": "Italy"
     },
     {
@@ -784,13 +789,33 @@
      "country": "Italy"
     },
     {
-     "facility": "European Institute Of Oncology S.r.l.",
-     "city": "Milan",
+     "facility": "Fondazione Policlinico Universitario Campus Bio-Medico",
+     "city": "Rome",
      "country": "Italy"
     },
     {
-     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
-     "city": "Milan",
+     "facility": "Azienda Ospedaliero-Universitaria Di Bologna IRCCS Istituto Di Ricerca E Di Cura A Carattere Scientifico",
+     "city": "Bologna",
+     "country": "Italy"
+    },
+    {
+     "facility": "Centro Di Riferimento Oncologico Di Aviano",
+     "city": "Aviano",
+     "country": "Italy"
+    },
+    {
+     "facility": "Fondazione IRCCS San Gerardo Dei Tintori",
+     "city": "Monza",
+     "country": "Italy"
+    },
+    {
+     "facility": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+     "city": "Rome",
+     "country": "Italy"
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria Universita' Degli Studi Della Campania Luigi Vanvitelli",
+     "city": "Naples",
      "country": "Italy"
     }
    ],
@@ -1392,7 +1417,7 @@
    "register": "CTIS",
    "id": "2024-517842-33-01",
    "title": "A phase IB clinical trial on neoadjuvant and intraoperative intracranial \nadministration of triple immune checkpoint blockade plus myeloid dendritic \ncells in patients with recurrent high-grade glioma",
-   "conditions": "glioblastoma, astrocytoma",
+   "conditions": "astrocytoma, glioblastoma",
    "sponsor": "UZ Brussel",
    "sponsorType": "Hospital/Clinic/Other health care facility",
    "phase": "Human Pharmacology (Phase I)-  Other",
@@ -1401,11 +1426,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
+   "ageGroup": "18-64 years, 65+ years",
    "gender": "Female, Male",
    "enrolled": "113",
    "startDate": "2024-11-20",
-   "lastUpdated": "2026-03-03",
+   "lastUpdated": "2026-12-11",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-517842-33-01",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4185,63 +4210,6 @@
     }
    ],
    "otherIds": []
-  },
-  {
-   "register": "CTIS",
-   "id": "2024-513687-26-00",
-   "title": "Anti-GD2 ADC M3554 in Advanced Solid Tumors",
-   "conditions": "Advanced Solid Tumors",
-   "sponsor": "Merck Healthcare KGaA",
-   "sponsorType": "Pharmaceutical company",
-   "phase": "Human Pharmacology (Phase I)- First administration to humans",
-   "countries": [
-    "Belgium",
-    "France"
-   ],
-   "statusCode": 4,
-   "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
-   "gender": "Female, Male",
-   "enrolled": "26",
-   "startDate": "2025-02-25",
-   "lastUpdated": "2026-03-31",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-513687-26-00",
-   "recruitment": "recruiting",
-   "recruitingCountries": [
-    "Belgium",
-    "France"
-   ],
-   "criteria": "",
-   "sites": [
-    {
-     "facility": "UZ Leuven",
-     "city": "Leuven",
-     "country": "Belgium"
-    },
-    {
-     "facility": "Centre Antoine Lacassagne",
-     "city": "Nice Cedex 2",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Oscar Lambret",
-     "city": "Lille",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Leon Berard",
-     "city": "Lyon",
-     "country": "France"
-    },
-    {
-     "facility": "Institut Bergonie",
-     "city": "Bordeaux",
-     "country": "France"
-    }
-   ],
-   "otherIds": [
-    "NCT06641908"
-   ]
   },
   {
    "register": "CTIS",
@@ -7741,11 +7709,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
+   "ageGroup": "18-64 years, 65+ years",
    "gender": "Female, Male",
    "enrolled": "33",
    "startDate": "2025-05-16",
-   "lastUpdated": "2026-12-01",
+   "lastUpdated": "2026-12-11",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-513375-40-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -13889,37 +13857,6 @@
   },
   {
    "register": "CTIS",
-   "id": "2024-518964-11-01",
-   "title": "An interventional, open-label, Phase II study, to evaluate safety and efficacy of standard and high-dose chemotherapy associated with craniospinal irradiation in patients with metastatic medulloblastoma and other embryonal tumours",
-   "conditions": "Metastatic medulloblastoma and other embryonal tumours",
-   "sponsor": "Azienda Ospedaliera Universitaria Meyer IRCCS",
-   "sponsorType": "Hospital/Clinic/Other health care facility",
-   "phase": "Therapeutic exploratory (Phase II)",
-   "countries": [
-    "Italy"
-   ],
-   "statusCode": 5,
-   "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 0-17 years",
-   "gender": "Female, Male",
-   "enrolled": "18",
-   "startDate": "2025-01-27",
-   "lastUpdated": "2025-01-27",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518964-11-01",
-   "recruitment": "closed",
-   "recruitingCountries": [],
-   "criteria": "Inclusion:\n- First diagnosed, previously untreated, patients with high-risk medulloblastoma (according to WHO 2016 classification): metastatic; anaplastic or large cell; partially resected (residual volume on two floors> 1.5cm2) according to WHO classification (2016); N-MYC C-MYC amplified\n- Patients with other embryonic tumors (WHO classification 2016) - embryonic tumor with C19MC-altered multilayer rosettes; embryonic tumor with multilayer rosettes not otherwise specified, medulloepithelioma, CNS neuroblastoma, CNS ganglioneuroblastoma, CNS embryonic tumor not otherwise specified, CNS embryonic tumor with rhabdoid features - of first diagnosis, previously untreated (with chemo and radiotherapy) and treated only surgically\n- First diagnosed Pinealoblastomas (WHO 2016), previously untreated (with chemo and radiotherapy) and treated only surgically\n- Males and females aged >3 years and <21 years at time of the diagnosis\n- Life expectancy > or = 12 months\n- Karnofsky/Lansky > or = 40 %\n- Adequate hematological function (leucocyte > or = 2.0 x 10^9/l - Hemoglobin > or = 10 g/dl - platelet > or = 50 x 10^9/l)\n- Adequate liver function (total bilirubin < or = 2.5 x ULN - ALT/AST < or = 5.0 x ULN)\n- Adequate renal function (serum creatinine < or = 1.5 x ULN)\n- Written informed consent obtained from the patient/parents or legal representative\n- Availability for treatment and ability to be compliant with the protocol\n\nExclusion:\n- Any disease or condition that contraindicates the use of the study treatment (es. serious mental retardation, brain palsy, congenital syndrome, cardiomyopathy, psychosocial problems)\n- Administration of a first-line chemotherapy cycle at the same time as the start of the study\n- Concomitant partecipation to other clinical trial\n- Pregnancy or breastfeeding\n- Inadequate contraception by patients of both sexes\n- Hypersensibility to active principles or excipients\n- Severe bone-marrow depression\n- Concomitant administration of live attenuated vaccines\n- Inability to comply for study follow-up\n- Other contraindications reported in the SmPC",
-   "sites": [
-    {
-     "facility": "Azienda Ospedaliera Universitaria Meyer IRCCS",
-     "city": "Florence",
-     "country": "Italy"
-    }
-   ],
-   "otherIds": []
-  },
-  {
-   "register": "CTIS",
    "id": "2025-524267-20-00",
    "title": "An open label, balanced, randomized, two-treatment, two-period, two-sequence, single-dose, crossover bioequivalence study comparing Trametinib tablets 2 mg, Manufactured by Sun Pharmaceutical Industries Limited, India with MEKINIST® (Trametinib) tablets 2 mg, Distributed by: Novartis Pharmaceuticals Corporation, East Hanover, New Jersey 07936, USA in healthy, adult, human subjects under fasting condition.",
    "conditions": "Adjuvant treatment of BRAF V600E or V600K mutation-positive melanoma (in combination with dabrafenib);, BRAF V600E mutation-positive unresectable or metastatic solid tumors;, BRAF V600E mutation-positive metastatic non-small cell lung cancer (NSCLC), in combination with dabrafenib;, BRAF V600E mutation-positive low-grade glioma (LGG)., BRAF V600E mutation-positive locally advanced or metastatic anaplastic thyroid cancer (ATC);, BRAF V600E or V600K mutation-positive unresectable or metastatic melanoma, as a single agent in BRAF-inhibitor treatment-naïve patients or in combination with dabrafenib;",
@@ -14141,6 +14078,60 @@
    ],
    "otherIds": [
     "NCT04739761"
+   ]
+  },
+  {
+   "register": "CTIS",
+   "id": "2024-513687-26-00",
+   "title": "Anti-GD2 ADC M3554 in Advanced Solid Tumors",
+   "conditions": "Advanced Solid Tumors",
+   "sponsor": "Merck Healthcare KGaA",
+   "sponsorType": "Pharmaceutical company",
+   "phase": "Human Pharmacology (Phase I)- First administration to humans",
+   "countries": [
+    "Belgium",
+    "France"
+   ],
+   "statusCode": 5,
+   "statusLabel": "Authorised",
+   "ageGroup": "65+ years, 18-64 years",
+   "gender": "Female, Male",
+   "enrolled": "26",
+   "startDate": "2025-02-25",
+   "lastUpdated": "2026-03-31",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-513687-26-00",
+   "recruitment": "closed",
+   "recruitingCountries": [],
+   "criteria": "",
+   "sites": [
+    {
+     "facility": "UZ Leuven",
+     "city": "Leuven",
+     "country": "Belgium"
+    },
+    {
+     "facility": "Centre Antoine Lacassagne",
+     "city": "Nice Cedex 2",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Oscar Lambret",
+     "city": "Lille",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Leon Berard",
+     "city": "Lyon",
+     "country": "France"
+    },
+    {
+     "facility": "Institut Bergonie",
+     "city": "Bordeaux",
+     "country": "France"
+    }
+   ],
+   "otherIds": [
+    "NCT06641908"
    ]
   },
   {
