@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-12T19:37:18+00:00",
+ "generated": "2026-12-14T20:48:49+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -25,7 +25,7 @@
  ],
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
- "count": 164,
+ "count": 163,
  "recruitingCount": 83,
  "detailCarriedForward": 0,
  "trials": [
@@ -10675,54 +10675,6 @@
    "otherIds": [
     "NCT06478212"
    ]
-  },
-  {
-   "register": "CTIS",
-   "id": "2023-506813-23-00",
-   "title": "A Phase 2, double-blind, placebo-controlled, randomized, proof-of-concept study evaluating LSTA1 when added to standard of care (temozolomide) versus temozolomide and matching LSTA1 placebo in subjects with newly diagnosed Glioblastoma Multiforme (GBM)",
-   "conditions": "Glioblastoma Multiforme",
-   "sponsor": "Tartu University Hospital",
-   "sponsorType": "Hospital/Clinic/Other health care facility",
-   "phase": "Therapeutic exploratory (Phase II)",
-   "countries": [
-    "Estonia",
-    "Latvia",
-    "Lithuania"
-   ],
-   "statusCode": 5,
-   "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
-   "gender": "Female, Male",
-   "enrolled": "40",
-   "startDate": "2023-12-18",
-   "lastUpdated": "2025-10-21",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506813-23-00",
-   "recruitment": "closed",
-   "recruitingCountries": [],
-   "criteria": "Inclusion:\n- Subjects must be ≥ 18 <76 years of age at time of screening and provide a written informed consent\n- Subjects must have newly diagnosed and histologically confirmed intracranial glioblastoma multiforme (GBM) according to the 2021 World Health Organization (WHO) Classification\n- Subjects must have undergone primary surgical resection for GBM followed by initial standard radiotherapy regimen (60Gy/30 fractions) in combination with temozolomide for 6 weeks\n- Subjects must have sufficient time for recovery from prior surgery (at least 4 weeks)\n- Subjects must be able to undergo serial MRIs (computerized tomography may not be a substitute for magnetic resonance imaging [MRI]).\n- Eastern Cooperative Oncology Group (ECOG) Performance Status of 0, 1 or 2.\n- Life expectancy ≥ 3 months, as determined by the investigator\n- Patient may have- or continue to receive corticosteroids, by s/he must be on a stable or decreasing dose for at least 14 days prior to randomization\n- Subjects must have adequate organ and marrow function\n- Adequate respiratory and cardiac function (PaO2 ≥ 60 mm Hg or oxygen saturation ≥ 92% on room air, and 12-lead ECG with normal tracing or non-clinically significant changes that do not require medical intervention)\n- Adequate contraception\n\nExclusion:\n- Besides initial TMZ therapy, patients with prior cytotoxic or non-cytotoxic drug therapy or experimental drug therapy including chemotherapy, hormonal therapy, or immunotherapy for the brain tumor\n- Patients who received prior Gliadel wafers\n- Patients with concurrent stereotactic radiosurgery or brachytherapy\n- Patients with extracranial metastatic disease\n- Patients with leptomeningeal dissemination\n- Progression of GBM during or after the standard-of-care radiotherapy and TMZ 6-week regimen.\n- Subject has evidence of acute intracranial or intratumoral hemorrhage > Grade 1 by MRI. Subjects with resolving hemorrhage changes, punctate hemorrhage, or hemosiderin may enter the study\n- Any condition or comorbidity that, in the opinion of the investigator, would interfere with evaluation of study treatment\n- Participation in another interventional clinical study within the last 1 year\n- Patient has known hypersensitivity to temozolomide or compounds with similar chemical composition to temozolomide\n- Patient with any significant history of non-compliance to medical regimens or with inability to grant reliable informed consent.\n- Patient who has been incarcerated or involuntarily institutionalized by court order or by the authorities.",
-   "sites": [
-    {
-     "facility": "North Estonia Medical Centre Foundation",
-     "city": "Tallinn",
-     "country": "Estonia"
-    },
-    {
-     "facility": "Tartu University Hospital",
-     "city": "Tartu Linn",
-     "country": "Estonia"
-    },
-    {
-     "facility": "Rigas Austrumu kliniska universitates slimnica SIA",
-     "city": "Riga",
-     "country": "Latvia"
-    },
-    {
-     "facility": "Viesosios istaigos Vilniaus universiteto ligonines Santaros kliniku filialas Nacionalinis vezio centras",
-     "city": "Vilnius",
-     "country": "Lithuania"
-    }
-   ],
-   "otherIds": []
   },
   {
    "register": "CTIS",
