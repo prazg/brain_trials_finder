@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-16T00:19:19+00:00",
+ "generated": "2026-12-16T15:23:07+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -16974,7 +16974,7 @@
    "gender": "Female, Male",
    "enrolled": "136",
    "startDate": "2018-03-07",
-   "lastUpdated": "2025-10-10",
+   "lastUpdated": "2026-12-15",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514820-18-00",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -17661,12 +17661,12 @@
    "countries": [
     "Germany"
    ],
-   "statusCode": 2,
+   "statusCode": 3,
    "statusLabel": "Authorised",
    "ageGroup": "18-64 years, 65+ years",
    "gender": "Female, Male",
    "enrolled": "54",
-   "startDate": "",
+   "startDate": "2026-12-15",
    "lastUpdated": "2026-11-20",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-527103-17-00",
    "recruitment": "not_started",
