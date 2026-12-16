@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-14T20:48:49+00:00",
+ "generated": "2026-12-16T00:19:19+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -26,7 +26,7 @@
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
  "count": 163,
- "recruitingCount": 83,
+ "recruitingCount": 84,
  "detailCarriedForward": 0,
  "trials": [
   {
@@ -1604,6 +1604,41 @@
    ],
    "otherIds": [
     "NCT06315010"
+   ]
+  },
+  {
+   "register": "CTIS",
+   "id": "2024-518545-13-00",
+   "title": "A phase II, open label, randomised trial of ipilimumab and nivolumab with concurrent intracranial stereotactic radiotherapy versus ipilimumab and nivolumab alone in patients with melanoma brain metastases",
+   "conditions": "melanoma brain metastases",
+   "sponsor": "Melanoma Institute Australia",
+   "sponsorType": "Hospital/Clinic/Other health care facility",
+   "phase": "Therapeutic exploratory (Phase II)",
+   "countries": [
+    "Italy"
+   ],
+   "statusCode": 4,
+   "statusLabel": "Authorised",
+   "ageGroup": "65+ years, 18-64 years",
+   "gender": "Female, Male",
+   "enrolled": "20",
+   "startDate": "2026-10-21",
+   "lastUpdated": "2026-11-30",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518545-13-00",
+   "recruitment": "recruiting",
+   "recruitingCountries": [
+    "Italy"
+   ],
+   "criteria": "Inclusion:\n- ≥18 years of age\n- Life expectancy of > 30 days\n- Able to undergo MRI with Gadolinium contrast agent\n- Adequate haematological, hepatic and renal organ function\n- Women of childbearing potential with a negative pregnancy test, effective contraception\n- Written informed consent\n- AJCC Stage IV (any T, any N, M1d) histologically confirmed cutaneous, acral or mucosal melanoma, or unknown primary melanoma, with metastases to the brain that are considered unresectable. Patients must have a minimum of one radiological definitive brain metastasis that is ≥ 5mm and ≤40mm, measurable per bm RECIST guidelines. There is no upper limit restriction to the number of brain metastases\n- Known BRAF mutation status prior to randomisation\n- The treating clinician(s) should consider all intracranial lesions (target and non-target) amenable to stereotactic radiotherapy over whole brain radiotherapy. This includes brain metastases ≤5mm diameter\n- No prior radiotherapy for brain metastases (previous surgery for melanoma brain metastases is permitted). Prior radiotherapy for extracranial disease is permitted\n- No prior systemic drug therapy for melanoma, unless given in the neoadjuvant or adjuvant setting and for the treatment of extracranial disease only. Radiological confirmation of the absence of brain metastases throughout prior systemic treatment should be documented. The presenting diagnosis of brain metastases must have occurred ≥ 6 months after stopping systemic therapy (prior anti PD1, anti PD-L1, anti CTLA-4, BRAF/MEK inhibitors or clinical trial agents are acceptable in the setting of neoadjuvant or adjuvant treatment)\n- Asymptomatic from brain metastases at the time of study enrolment without corticosteroids, analgesia or any other treatment for the management of active neurological symptoms. Resolved neurological symptoms are permitted if complete resolution has been sustained for a minimum of 7 days prior to randomisation. Antiepileptics are permitted regardless of the indication, provided the patient is asymptomatic at the time of randomisation\n- ECOG performance status of 0-2\n\nExclusion:\n- Patients whose intracranial disease changes between the eligibility MRI scan and the SRS planning MRI rendering the patient unsuitable for randomised treatment on trial, or requires a specific alternative treatment\n- Any melanoma brain metastasis >40mm\n- Evidence of leptomeningeal disease, with the exception of pathological findings seen at previous resection of brain disease, but no evidence of leptomeningeal disease elsewhere at the time of resection or at study entry\n- Ocular (both uveal and conjunctival) melanoma (mucosal and acral melanoma are eligible)\n- Current neurological symptoms from brain metastases or a requirement for corticosteroids, analgesia or other treatment for the management of symptoms\n- Prior radiotherapy to the brain (prior surgery for melanoma brain metastases permitted)\n- Prior systemic drug therapy for melanoma, unless given in the neoadjuvant or adjuvant setting, prior to the development of any brain metastases and completed ≥ 6 months before enrolment in this study\n- Patients with significant active, known or suspected autoimmune disease requiring past or current immunosuppression\n- Current systemic treatment with corticosteroids, or within 7 days of randomisation, except prednisone at non-immunosuppressive doses of ≤ 10 mg/day (or equivalent)\n- Active infection requiring therapy\n- History of interstitial lung disease\n- Any concurrent malignancy (excluding successful resection or curative treatment of in situ disease, superficial bladder cancer or non-melanoma skin cancer) requiring any treatment or a history of another malignancy, unless the patient has been disease-free for 1 year\n- Serious or unstable pre-existing medical conditions or other conditions that could interfere with the patient’s safety, consent, or compliance\n- Pregnant or breastfeeding females\n- Administration of any form of live vaccine within 30 days of starting the trial and during trial. Other vaccine use is cautionary within 30 days of starting trial and during treatment phase of trial\n- Hypersensitivity to study drug(s) or to any of the excipients listed in the corresponding Investigator's Brochure",
+   "sites": [
+    {
+     "facility": "IRCCS Istituto Nazionale Tumori Fondazione Pascale",
+     "city": "Naples",
+     "country": "Italy"
+    }
+   ],
+   "otherIds": [
+    "NCT03340129"
    ]
   },
   {
@@ -4965,7 +5000,7 @@
    "gender": "Female, Male",
    "enrolled": "36",
    "startDate": "2026-03-01",
-   "lastUpdated": "2026-07-24",
+   "lastUpdated": "2026-12-14",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-522605-37-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -4974,23 +5009,23 @@
    "criteria": "",
    "sites": [
     {
-     "facility": "Odense University Hospital",
-     "city": "Odense",
-     "country": "Denmark"
-    },
-    {
      "facility": "Aalborg University Hospital, Department of Neurosurgery",
      "city": "Gistrup",
      "country": "Denmark"
     },
     {
-     "facility": "Region Midtjylland",
-     "city": "Aarhus N",
+     "facility": "Odense University Hospital",
+     "city": "Odense",
      "country": "Denmark"
     },
     {
      "facility": "Rigshospitalet, Department of Neurosurgery",
      "city": "KBH Ø",
+     "country": "Denmark"
+    },
+    {
+     "facility": "Region Midtjylland",
+     "city": "Aarhus N",
      "country": "Denmark"
     }
    ],
@@ -5329,11 +5364,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
+   "ageGroup": "18-64 years, 65+ years",
    "gender": "Female, Male",
    "enrolled": "247",
    "startDate": "2026-01-16",
-   "lastUpdated": "2026-09-01",
+   "lastUpdated": "2026-12-14",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519404-27-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -5348,31 +5383,6 @@
    ],
    "criteria": "Inclusion:\n- 1. Informed consent\n- 2. Age ≥ 18 years\n- 3. Integrated diagnosis of astrocytoma, IDH-mutant, CNS5 WHO grade 2 or 3, per local assessment, with documented IDH1 or IDH2 mutation based on local testing of tumour tissue.\n- 4. At least 1 prior surgery for glioma.\n- 5. Completed first-line standard of care radiotherapy (minimum 50.4 Gy, photons or protons allowed) followed by SoC adjuvant chemotherapy (i.e., either 4-12 cycles of temozolomide or 2-6 cycles of PCV).\n- 6. Last chemotherapy dose of first line chemoradiotherapy more than 6 weeks and less than 12 weeks before enrolment.\n- 7. Recovered from any clinically relevant toxicity of the previous chemoradiotherapy unless stable and manageable per investigator´s judgement\n- 8. Adequate bone marrow, renal, and hepatic function, including alanine aminotransferase (ALT) and aspartate aminotransferase (AST) at or below ULN.\n- 9. WHO performance status 0-2\n- 10. Stable or decreasing corticosteroid dose, or no use of corticoids, for at least 7 days prior to enrolment.\n- 11. Women of childbearing potential (WOCBP) must have a negative serum pregnancy test within two weeks prior to enrolment; a serum or urine pregnancy test must be conducted and confirmed negative within 72 hours prior to the first dose of study treatment.\n- 12. Participants of childbearing / reproductive potential should use two adequate methods of birth control, including a highly effective method and a barrier method during the study treatment period and for at least 90 days after the last dose of treatment.\n\nExclusion:\n- 1. Presence of 1p19q co-deletion, per local assessment.\n- 2. Tumour recurrence or progression per RANO 2.0 criteria between first day of radiotherapy and enrolment, per local assessment\n- 3. Any prior or concurrent malignancy whose natural history or treatment has the potential to interfere with the safety or efficacy assessment of the investigational regimen.\n- 4. Integrated diagnosis of astrocytoma, IDH-mutated, CNS5 WHO grade 4\n- 5. Ongoing use of medications that are CYP2C8, CYP2C9, CYP2C19, or CYP3A substrates with a narrow therapeutic index. Participants must be transferred to other medications before receiving the first dose of study drug",
    "sites": [
-    {
-     "facility": "Hospices Civils De Lyon",
-     "city": "Bron",
-     "country": "France"
-    },
-    {
-     "facility": "Assistance Publique Hopitaux De Paris",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Universitaire De Bordeaux",
-     "city": "Bordeaux",
-     "country": "France"
-    },
-    {
-     "facility": "Oncopole Claudius Regaud",
-     "city": "Toulouse",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Regional De Marseille",
-     "city": "Marseille",
-     "country": "France"
-    },
     {
      "facility": "Hospital Universitari Vall D Hebron",
      "city": "Barcelona",
@@ -5482,6 +5492,31 @@
      "facility": "Kepler Universitaetsklinikum GmbH",
      "city": "Linz",
      "country": "Austria"
+    },
+    {
+     "facility": "Assistance Publique Hopitaux De Paris",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "Hospices Civils De Lyon",
+     "city": "Bron",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Regional De Marseille",
+     "city": "Marseille",
+     "country": "France"
+    },
+    {
+     "facility": "Oncopole Claudius Regaud",
+     "city": "Toulouse",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire De Bordeaux",
+     "city": "Bordeaux",
+     "country": "France"
     }
    ],
    "otherIds": [
@@ -6568,6 +6603,7 @@
     "Czechia",
     "Denmark",
     "France",
+    "Netherlands",
     "Norway",
     "Spain",
     "Sweden"
@@ -6576,9 +6612,9 @@
    "statusLabel": "Authorised",
    "ageGroup": "0-17 years, 18-64 years",
    "gender": "Female, Male",
-   "enrolled": "135",
+   "enrolled": "170",
    "startDate": "2013-10-18",
-   "lastUpdated": "2026-11-16",
+   "lastUpdated": "2026-12-14",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-515626-92-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -6686,6 +6722,11 @@
      "facility": "Universitair Ziekenhuis Antwerpen",
      "city": "Edegem",
      "country": "Belgium"
+    },
+    {
+     "facility": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
+     "city": "Utrecht",
+     "country": "Netherlands"
     },
     {
      "facility": "Region Midtjylland",
@@ -12410,39 +12451,6 @@
     }
    ],
    "otherIds": []
-  },
-  {
-   "register": "CTIS",
-   "id": "2024-518545-13-00",
-   "title": "A phase II, open label, randomised trial of ipilimumab and nivolumab with concurrent intracranial stereotactic radiotherapy versus ipilimumab and nivolumab alone in patients with melanoma brain metastases",
-   "conditions": "melanoma brain metastases",
-   "sponsor": "Melanoma Institute Australia",
-   "sponsorType": "Hospital/Clinic/Other health care facility",
-   "phase": "Therapeutic exploratory (Phase II)",
-   "countries": [
-    "Italy"
-   ],
-   "statusCode": 3,
-   "statusLabel": "Authorised",
-   "ageGroup": "65+ years, 18-64 years",
-   "gender": "Female, Male",
-   "enrolled": "20",
-   "startDate": "2026-10-21",
-   "lastUpdated": "2026-11-30",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518545-13-00",
-   "recruitment": "not_started",
-   "recruitingCountries": [],
-   "criteria": "Inclusion:\n- ≥18 years of age\n- Life expectancy of > 30 days\n- Able to undergo MRI with Gadolinium contrast agent\n- Adequate haematological, hepatic and renal organ function\n- Women of childbearing potential with a negative pregnancy test, effective contraception\n- Written informed consent\n- AJCC Stage IV (any T, any N, M1d) histologically confirmed cutaneous, acral or mucosal melanoma, or unknown primary melanoma, with metastases to the brain that are considered unresectable. Patients must have a minimum of one radiological definitive brain metastasis that is ≥ 5mm and ≤40mm, measurable per bm RECIST guidelines. There is no upper limit restriction to the number of brain metastases\n- Known BRAF mutation status prior to randomisation\n- The treating clinician(s) should consider all intracranial lesions (target and non-target) amenable to stereotactic radiotherapy over whole brain radiotherapy. This includes brain metastases ≤5mm diameter\n- No prior radiotherapy for brain metastases (previous surgery for melanoma brain metastases is permitted). Prior radiotherapy for extracranial disease is permitted\n- No prior systemic drug therapy for melanoma, unless given in the neoadjuvant or adjuvant setting and for the treatment of extracranial disease only. Radiological confirmation of the absence of brain metastases throughout prior systemic treatment should be documented. The presenting diagnosis of brain metastases must have occurred ≥ 6 months after stopping systemic therapy (prior anti PD1, anti PD-L1, anti CTLA-4, BRAF/MEK inhibitors or clinical trial agents are acceptable in the setting of neoadjuvant or adjuvant treatment)\n- Asymptomatic from brain metastases at the time of study enrolment without corticosteroids, analgesia or any other treatment for the management of active neurological symptoms. Resolved neurological symptoms are permitted if complete resolution has been sustained for a minimum of 7 days prior to randomisation. Antiepileptics are permitted regardless of the indication, provided the patient is asymptomatic at the time of randomisation\n- ECOG performance status of 0-2\n\nExclusion:\n- Patients whose intracranial disease changes between the eligibility MRI scan and the SRS planning MRI rendering the patient unsuitable for randomised treatment on trial, or requires a specific alternative treatment\n- Any melanoma brain metastasis >40mm\n- Evidence of leptomeningeal disease, with the exception of pathological findings seen at previous resection of brain disease, but no evidence of leptomeningeal disease elsewhere at the time of resection or at study entry\n- Ocular (both uveal and conjunctival) melanoma (mucosal and acral melanoma are eligible)\n- Current neurological symptoms from brain metastases or a requirement for corticosteroids, analgesia or other treatment for the management of symptoms\n- Prior radiotherapy to the brain (prior surgery for melanoma brain metastases permitted)\n- Prior systemic drug therapy for melanoma, unless given in the neoadjuvant or adjuvant setting, prior to the development of any brain metastases and completed ≥ 6 months before enrolment in this study\n- Patients with significant active, known or suspected autoimmune disease requiring past or current immunosuppression\n- Current systemic treatment with corticosteroids, or within 7 days of randomisation, except prednisone at non-immunosuppressive doses of ≤ 10 mg/day (or equivalent)\n- Active infection requiring therapy\n- History of interstitial lung disease\n- Any concurrent malignancy (excluding successful resection or curative treatment of in situ disease, superficial bladder cancer or non-melanoma skin cancer) requiring any treatment or a history of another malignancy, unless the patient has been disease-free for 1 year\n- Serious or unstable pre-existing medical conditions or other conditions that could interfere with the patient’s safety, consent, or compliance\n- Pregnant or breastfeeding females\n- Administration of any form of live vaccine within 30 days of starting the trial and during trial. Other vaccine use is cautionary within 30 days of starting trial and during treatment phase of trial\n- Hypersensitivity to study drug(s) or to any of the excipients listed in the corresponding Investigator's Brochure",
-   "sites": [
-    {
-     "facility": "IRCCS Istituto Nazionale Tumori Fondazione Pascale",
-     "city": "Naples",
-     "country": "Italy"
-    }
-   ],
-   "otherIds": [
-    "NCT03340129"
-   ]
   },
   {
    "register": "CTIS",
