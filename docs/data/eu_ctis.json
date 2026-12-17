@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-16T15:23:07+00:00",
+ "generated": "2026-12-17T10:57:40+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -740,7 +740,7 @@
    "gender": "Female, Male",
    "enrolled": "50",
    "startDate": "2026-04-22",
-   "lastUpdated": "2026-12-11",
+   "lastUpdated": "2026-12-16",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509067-24-01",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -749,18 +749,8 @@
    "criteria": "Inclusion:\n- 1. Male or female, 18 years of age or older. 2. ECOG performance status of 0 or 1. 3. 3. Histologically or cytologically confirmed SCLC or advanced (not amenable to curative surgery) non - small cell lung cancer (NSCLC), or advanced /metastatic renal cell carcinoma (RCC, histopathological confirmed clear cell renal cell cancer or with a component of clear cell), which has received at least first (RCC) and second (NSCLC/60 mg)- - line standard care therapies and now requires second, third, or fourth - line therapy). 4. Have at least 1 lesion that meets the criteria for being measurable, as defined by RECIST 1.1. 5. Have a life expectancy of at least 3 months (for SCLC and NSCLC); have a lifeexpectancy of ≥6 months (for RCC).\n\nExclusion:\n- Serious, non-healing wound, ulcer or bone fracture Major surgical procedure within 28 days or minor surgical procedure performed within 7 days prior to treatment Active bleeding or pathologic conditions that carry high risk of bleeding, such as known bleeding disorder, coagulopathy, or tumor involving major vessels Clinically significant cardiovascular disease including uncontrolled hypertension; myocardial infarction or unstable angina within 6 months prior to enrollment; New York Heart Association (NYHA) Grade II or greater congestive heart failure serious cardiac arrhythmia requiring medication; and Grade II or greater peripheral vascular disease Hemoptysis within 3 months prior to enrollment Concomitant treatment with strong inhibitors or inducers of CYP3A4, CYP2C9 and CYP2C19 within 14 days prior to enrollment and during the study unless there is an emergent or life-threatening medical condition that required it.",
    "sites": [
     {
-     "facility": "Hospital Universitario Ramon Y Cajal",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Complexo Hospitalario Universitario A Coruna",
-     "city": "A Coruna",
-     "country": "Spain"
-    },
-    {
-     "facility": "Vall D'hebron Institut De Recerca",
-     "city": "Barcelona",
+     "facility": "Hospital Universitario Y Politecnico La Fe",
+     "city": "Valencia",
      "country": "Spain"
     },
     {
@@ -769,8 +759,18 @@
      "country": "Spain"
     },
     {
-     "facility": "Hospital Universitario Y Politecnico La Fe",
-     "city": "Valencia",
+     "facility": "Vall D'hebron Institut De Recerca",
+     "city": "Barcelona",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Universitario Ramon Y Cajal",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Complexo Hospitalario Universitario A Coruna",
+     "city": "A Coruna",
      "country": "Spain"
     },
     {
@@ -848,7 +848,8 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526472-23-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
-    "Belgium"
+    "Belgium",
+    "Spain"
    ],
    "criteria": "Inclusion:\n- 1. Individuals ≥ 18 years of age.\n- Participants in Part C Only: Received at least 1 and no more than 3 prior systemic lines of therapy for advanced (in the unresectable locally advanced or metastatic setting) NSCLC. Prior adjuvant or neoadjuvant systemic therapy is counted as a line of therapy if progression occurred during treatment or within 6 months of completion.\n- Participants in Part C Only: Have asymptomatic and untreated brain metastases.\n- Participants in Part C Only: At least 1 untreated measurable brain lesion per mRECIST v1.1 with a long axis ≥ 0.5 cm and ≤ 3 cm.\n- Adequate organ function defined by laboratory results listed in the protocol.\n- Recovered from all adverse events (AEs) due to previous therapies to Grade ≤ 1 or baseline, except for alopecia or Grade 2 neuropathy. Participants with endocrine-related AEs Grade ≤ 2 requiring treatment or hormone replacement are eligible. Prior toxicities that resulted in laboratory abnormalities should have resolved to Grade ≤ 1 unless a higher-grade abnormality is allowed by the inclusion criteria. If medical therapy is required for the treatment of a laboratory abnormality, the dose and laboratory value(s) should be stable.\n- Female participants must: Not be a person of childbearing potential (POCBP) (eg, surgically sterilized or postmenopausal), or If a POCBP, the individual must have a negative serum pregnancy test at Screening and within 7 days prior to Study Day 1. The participant must agree not to attempt to become pregnant, must not donate ova, and must agree to use 2 forms of highly effective contraception upon signing consent, during the study, and for at least 6 months after the last dose of study drug, OR use 1 form of highly effective contraception, plus an additional barrier method of contraception upon signing consent, during the study, and for at least 6 months after the last dose of study drug. If a POCBP with same sex partners (abstinence from penile vaginal intercourse), the individual is eligible when this is their preferred and usual lifestyle.\n- Male participants must be willing to not donate sperm and, if engaging in sexual intercourse with a partner who could become pregnant, be willing to use a condom in addition to having the partner use a highly effective contraceptive method upon signing consent, during the study, and for at least 100 days after the last dose of study drug.\n- Must be willing to sign and date an informed consent form (ICF) approved by the Institutional Review Board (IRB)/Independent Ethics Committee (IEC), as appropriate, indicating that they understand the purpose of, and procedures required for, the study and are willing to comply. Consent is to be obtained prior to the performance of any study‑specific procedures or tests that are not part of the standard of care for the participant’s disease.\n- Diagnosis of unresectable locally advanced or metastatic non-small cell lung cancer (NSCLC) based on histopathological evaluation.\n- Measurable disease according to Response Evaluation Criteria in Solid Tumors (RECIST) v1.1. All radiology Screening tests must be performed within 28 days prior to initiation of study treatment.\n- Have a known KRAS G12D mutation. Mutation status should be determined using a validated next generation sequencing (NGS) or polymerase chain reaction (PCR) testing method assessed using fresh biopsy, if feasible. If fresh biopsy is not feasible, KRAS determination from archival tissue or blood will be accepted.\n- Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 or 1.\n- Received prior treatment with a platinum-based chemotherapy regimen and an immune checkpoint inhibitor in the advanced, non-resectable setting.\n- Have documented disease progression during or following their most recent prior line of therapy. Rechallenge of all or part of a regimen following progression or toxicity will not be counted as an additional line of therapy if administered within 6 months of the end of the prior line of therapy.\n- Participants in Part A and B Only: Received at least 1 and no more than 2 prior systemic lines of therapy for advanced (in the unresectable locally advanced or metastatic setting) NSCLC. Prior adjuvant or neoadjuvant systemic therapy is counted as a line of therapy if progression occurred during treatment or within 6 months of completion.\n\nExclusion:\n- 1. NSCLC tumors with any other co-existing common RAS mutation(s).\n- 2. NSCLC tumors harboring known actionable mutation(s), including EGFR, HER2, BRAF, MET (exon 14 skipping)-mutated, or ALK, ROS-1, RET, NTRK-positive NSCLC.\n- 3. History of treatment with direct RAS inhibitors is prohibited in all parts of this study\n- 4. Individuals with a history or current diagnosis of interstitial lung disease (ILD) or pneumonitis that required treatment with systemic steroid or history of drug-induced ILD or pneumonitis. NOTE: A history of prior radiation pneumonitis in the radiation field (fibrosis) is permitted but must have resolved to Grade 1 at least 4 weeks prior to Study Day 1.\n- 5. Underwent major surgical procedure as defined by the Investigator, other than for diagnosis, within 4 weeks prior to Study Day 1, or anticipation of the need for a major surgical procedure during the study. Requires non-major but persistent or repeated procedures for therapeutic or palliative intent (eg, pleural/peritoneal catheter placement or repeat paracentesis for ascites). NOTE: The following procedures are permitted up to 7 days prior to Study Day 1: thoracentesis, paracentesis, laparoscopy, thoracoscopy, tube thoracostomy, bronchoscopy, endoscopic ultrasonographic procedures, mediastinoscopy, skin biopsies, and imaging-guided biopsy.\n- 6. Receipt of chemotherapy, targeted anti-cancer therapy, or radiotherapy (excluding palliative radiation) within 4 weeks or 5 half-lives, whichever is shorter, or immunotherapy within 4 weeks prior to Study Day 1. Palliative radiation of non-target lesions will be allowed up ",
    "sites": [
@@ -6610,11 +6611,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "0-17 years, 18-64 years",
+   "ageGroup": "18-64 years, 0-17 years",
    "gender": "Female, Male",
-   "enrolled": "170",
+   "enrolled": "165",
    "startDate": "2013-10-18",
-   "lastUpdated": "2026-12-14",
+   "lastUpdated": "2026-12-16",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-515626-92-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -6724,11 +6725,6 @@
      "country": "Belgium"
     },
     {
-     "facility": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
-     "city": "Utrecht",
-     "country": "Netherlands"
-    },
-    {
      "facility": "Region Midtjylland",
      "city": "Aarhus N",
      "country": "Denmark"
@@ -6782,6 +6778,11 @@
      "facility": "Region Skane Skanes Universitetssjukhus",
      "city": "Lund",
      "country": "Sweden"
+    },
+    {
+     "facility": "Prinses Maxima Centrum voor Kinderoncologie B.V.",
+     "city": "Utrecht",
+     "country": "Netherlands"
     }
    ],
    "otherIds": [
