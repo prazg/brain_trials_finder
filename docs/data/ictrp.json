@@ -2,8 +2,8 @@
  "schema": 2,
  "source": "WHO International Clinical Trials Registry Platform (ICTRP)",
  "sourceUrl": "https://trialsearch.who.int/",
- "generated": "2026-12-17T11:51:32+00:00",
- "oldestRecord": "2026-12-11",
+ "generated": "2026-12-18T10:55:04+00:00",
+ "oldestRecord": "2026-12-14",
  "terms": [
   "glioblastoma",
   "glioma",

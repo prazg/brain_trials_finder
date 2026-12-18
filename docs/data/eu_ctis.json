@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-17T10:57:40+00:00",
+ "generated": "2026-12-18T10:32:20+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -12237,11 +12237,11 @@
    ],
    "statusCode": 5,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
+   "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "359",
    "startDate": "2024-11-14",
-   "lastUpdated": "2026-08-17",
+   "lastUpdated": "2026-12-17",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508073-87-00",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -12308,21 +12308,6 @@
      "country": "Spain"
     },
     {
-     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
-     "facility": "ASST Grande Ospedale Metropolitano Niguarda",
-     "city": "Milan",
-     "country": "Italy"
-    },
-    {
-     "facility": "Azienda Socio Sanitaria Territoriale Degli Spedali Civili Di Brescia",
-     "city": "Brescia",
-     "country": "Italy"
-    },
-    {
      "facility": "Institut Paoli Calmettes",
      "city": "Marseille",
      "country": "France"
@@ -12341,6 +12326,21 @@
      "facility": "Rigshospitalet",
      "city": "Copenhagen Oe",
      "country": "Denmark"
+    },
+    {
+     "facility": "Azienda Socio Sanitaria Territoriale Degli Spedali Civili Di Brescia",
+     "city": "Brescia",
+     "country": "Italy"
+    },
+    {
+     "facility": "ASST Grande Ospedale Metropolitano Niguarda",
+     "city": "Milan",
+     "country": "Italy"
+    },
+    {
+     "facility": "Fondazione IRCCS Istituto Nazionale Dei Tumori",
+     "city": "Milan",
+     "country": "Italy"
     }
    ],
    "otherIds": [
