@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-18T10:32:20+00:00",
+ "generated": "2026-12-19T10:02:46+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -8125,7 +8125,7 @@
    "gender": "Female, Male",
    "enrolled": "104",
    "startDate": "2024-09-23",
-   "lastUpdated": "2026-09-28",
+   "lastUpdated": "2026-12-18",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-510954-28-01",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -13083,24 +13083,14 @@
    "statusLabel": "Authorised",
    "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
-   "enrolled": "18",
+   "enrolled": "22",
    "startDate": "2024-04-23",
-   "lastUpdated": "2026-12-10",
+   "lastUpdated": "2026-12-18",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-501766-22-01",
    "recruitment": "closed",
    "recruitingCountries": [],
    "criteria": "",
    "sites": [
-    {
-     "facility": "Hospital Universitario 12 De Octubre",
-     "city": "Madrid",
-     "country": "Spain"
-    },
-    {
-     "facility": "Hospital Del Mar",
-     "city": "Barcelona",
-     "country": "Spain"
-    },
     {
      "facility": "Goethe University Frankfurt",
      "city": "Frankfurt Am Main",
@@ -13115,6 +13105,16 @@
      "facility": "Universitaetsklinikum Tuebingen AöR",
      "city": "Tuebingen",
      "country": "Germany"
+    },
+    {
+     "facility": "Hospital Universitario 12 De Octubre",
+     "city": "Madrid",
+     "country": "Spain"
+    },
+    {
+     "facility": "Hospital Del Mar",
+     "city": "Barcelona",
+     "country": "Spain"
     },
     {
      "facility": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)",
@@ -14675,7 +14675,7 @@
    "gender": "Female, Male",
    "enrolled": "426",
    "startDate": "",
-   "lastUpdated": "2026-12-10",
+   "lastUpdated": "2026-12-18",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525513-31-00",
    "recruitment": "not_started",
    "recruitingCountries": [],
@@ -14722,76 +14722,6 @@
      "country": "Finland"
     },
     {
-     "facility": "Universitaetsmedizin der Johannes Gutenberg-Universitaet Mainz KöR",
-     "city": "Mainz",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsmedizin Goettingen",
-     "city": "Goettingen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Rostock University Medical Center",
-     "city": "Rostock",
-     "country": "Germany"
-    },
-    {
-     "facility": "Augusta-Kranken-Anstalt gGmbH",
-     "city": "Bochum",
-     "country": "Germany"
-    },
-    {
-     "facility": "Medical Center - University Of Freiburg",
-     "city": "Freiburg Im Breisgau",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Essen AöR",
-     "city": "Essen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Regensburg AöR",
-     "city": "Regensburg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Carl Gustav Carus Dresden an der Technischen Universitaet Dresden AöR",
-     "city": "Dresden",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Bonn AöR",
-     "city": "Bonn",
-     "country": "Germany"
-    },
-    {
-     "facility": "Goethe University Frankfurt",
-     "city": "Frankfurt Am Main",
-     "country": "Germany"
-    },
-    {
-     "facility": "Klinikum Lippe GmbH",
-     "city": "Lemgo",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaet Des Saarlandes",
-     "city": "Homburg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Schleswig-Holstein AöR",
-     "city": "Kiel",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Tuebingen AöR",
-     "city": "Tuebingen",
-     "country": "Germany"
-    },
-    {
      "facility": "North Estonia Medical Centre Foundation",
      "city": "Tallinn",
      "country": "Estonia"
@@ -14825,6 +14755,81 @@
      "facility": "Viesosios istaigos Vilniaus universiteto ligonines Santaros kliniku filialas Nacionalinis vezio centras",
      "city": "Vilnius",
      "country": "Lithuania"
+    },
+    {
+     "facility": "Klinikum Lippe GmbH",
+     "city": "Lemgo",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Schleswig-Holstein AöR",
+     "city": "Kiel",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsmedizin Goettingen",
+     "city": "Goettingen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Carl Gustav Carus Dresden an der Technischen Universitaet Dresden AöR",
+     "city": "Dresden",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsmedizin der Johannes Gutenberg-Universitaet Mainz KöR",
+     "city": "Mainz",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaet Des Saarlandes",
+     "city": "Homburg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Tuebingen AöR",
+     "city": "Tuebingen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Rostock University Medical Center",
+     "city": "Rostock",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Essen AöR",
+     "city": "Essen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Augusta-Kranken-Anstalt gGmbH",
+     "city": "Bochum",
+     "country": "Germany"
+    },
+    {
+     "facility": "Medical Center - University Of Freiburg",
+     "city": "Freiburg Im Breisgau",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Regensburg AöR",
+     "city": "Regensburg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Goethe University Frankfurt",
+     "city": "Frankfurt Am Main",
+     "country": "Germany"
+    },
+    {
+     "facility": "Charite Universitaetsmedizin Berlin KöR",
+     "city": "Berlin",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Bonn AöR",
+     "city": "Bonn",
+     "country": "Germany"
     },
     {
      "facility": "Sykehuset I Vestfold HF",
@@ -14912,12 +14917,12 @@
     "Slovenia",
     "Spain"
    ],
-   "statusCode": 2,
+   "statusCode": 3,
    "statusLabel": "Authorised",
    "ageGroup": "65+ years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "150",
-   "startDate": "",
+   "startDate": "2026-12-10",
    "lastUpdated": "2026-12-03",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-522985-60-00",
    "recruitment": "not_started",
