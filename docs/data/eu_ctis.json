@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-21T11:47:10+00:00",
+ "generated": "2026-12-22T11:31:07+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -26,7 +26,7 @@
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
  "count": 163,
- "recruitingCount": 84,
+ "recruitingCount": 83,
  "detailCarriedForward": 0,
  "trials": [
   {
@@ -4341,6 +4341,7 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506027-29-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
+    "Austria",
     "Belgium",
     "Denmark",
     "France",
@@ -6962,59 +6963,6 @@
   },
   {
    "register": "CTIS",
-   "id": "2024-514567-26-00",
-   "title": "NAVIG-1 : New adjuvant vaccine in glioblastoma, a Phase 1/2a study",
-   "conditions": "glioblastoma",
-   "sponsor": "Assistance Publique Hopitaux De Paris",
-   "sponsorType": "Hospital/Clinic/Other health care facility",
-   "phase": "Phase I and Phase II (Integrated)- First administration to humans",
-   "countries": [
-    "France"
-   ],
-   "statusCode": 4,
-   "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 65+ years",
-   "gender": "Female, Male",
-   "enrolled": "90",
-   "startDate": "2024-11-08",
-   "lastUpdated": "2026-05-11",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514567-26-00",
-   "recruitment": "recruiting",
-   "recruitingCountries": [
-    "France"
-   ],
-   "criteria": "Inclusion:\n- Age between 18 and 75 years old\n- Free, informed and written consent signed\n- Histologically confirmed glioblastoma\n- Patients previously treated with concurrent radiotherapy (at least 45 Gy) with concomitant temozolomide, before the beginning of the 6 additional monthly cycles of temozolomide. Radiation therapy must have been completed 28 to 45 days prior to the first study treatment.\n- Karnofsky Performance Status ≥ 60%\n- Phase 1 only : Patients must be human leukocyte antigen (HLA)-A2 positive\n- Phase 1 only : PTPRZ1 expression in the tumor\n- Available tumor tissue for post hoc (retrospective) assessment of TERT promoter mutations and MGMT promoter methylation status\n- Life expectancy ≥ 3 months\n- Adequate organ function laboratory values within 15 days before initiation of treatment (see table in section 6.1)\n- Women or Male of childbearing potential (WOCBP) must use contraceptive methods during and for 180 days after the last dose of temozolomide or up to 120 days after the last dose of vaccine, whichever is longer (see section 6.3). No sperm donation during the study and until 7 months after the end of the treatment period.\n- Patient affiliated to the social security scheme\n\nExclusion:\n- Known extracranial metastatic or leptomeningeal disease\n- Grade 4 astrocytoma IDH mutant\n- Steroid requirement >10 mg prednisone daily (or equivalent) at time of inclusion\n- Patients with prior malignancy active within the last 3 years\n- Patients receiving immunomodulatory or immunosuppressive therapy\n- Carmustine wafers (GliadelR) implantation during surgery\n- Phase 1 only: patient eligible and willing to be treated with Optune (TTF fields)\n- History of autoimmune disease (lupus, rheumatoid arthritis, inflammatory bowel disease...)\n- Previous treatment with bevacizumab or other Vascular Endothelial Growth Factor (VEGF) antagonists\n- Patient with any medical or psychiatric condition or disease, which would make the patient inappropriate for entry into this study\n- Uncontrolled active systemic fungal, bacterial, viral, or other infection within the previous 4 weeks or requirement for intravenous (IV) antibiotics within the last two weeks\n- Breast-feeding or pregnant women\n- Contra-indications to MRI\n- Contra-indications to investigational medicinal product and/or to auxiliary medicinal products\n- Participation to another interventional clinical trial, clinical investigation or another interventional study or being in the exclusion period at the end of a previous study\n- Patient unable to follow the procedures and constraints of the protocol\n- Patient under legal protection (protection of the court, or in curatorship or guardianship)",
-   "sites": [
-    {
-     "facility": "Assistance Publique Hopitaux De Paris",
-     "city": "Paris",
-     "country": "France"
-    },
-    {
-     "facility": "Centre Hospitalier Regional De Marseille",
-     "city": "Marseille",
-     "country": "France"
-    },
-    {
-     "facility": "CHU Besancon",
-     "city": "Besancon",
-     "country": "France"
-    },
-    {
-     "facility": "Centre De Lutte Contre Le Cancer Eugene Marquis",
-     "city": "Rennes Cedex",
-     "country": "France"
-    },
-    {
-     "facility": "Assistance Publique Hopitaux De Paris",
-     "city": "Paris Cedex 13",
-     "country": "France"
-    }
-   ],
-   "otherIds": []
-  },
-  {
-   "register": "CTIS",
    "id": "2022-502051-56-00",
    "title": "ONC201 for the Treatment of Newly Diagnosed H3 K27M-mutant Diffuse Glioma Following Completion of Radiotherapy: A Randomized, Double-Blind, Placebo-Controlled, Multicenter Study (The ACTION Study)",
    "conditions": "H3 K27M-mutant diffuse glioma",
@@ -8053,11 +8001,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "0-17 years, 18-64 years",
+   "ageGroup": "18-64 years, 0-17 years",
    "gender": "Female, Male",
    "enrolled": "20",
    "startDate": "2026-03-04",
-   "lastUpdated": "2025-12-11",
+   "lastUpdated": "2026-12-21",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-521180-13-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -16319,6 +16267,57 @@
    "otherIds": [
     "NCT04614493"
    ]
+  },
+  {
+   "register": "CTIS",
+   "id": "2024-514567-26-00",
+   "title": "NAVIG-1 : New adjuvant vaccine in glioblastoma, a Phase 1/2a study",
+   "conditions": "glioblastoma",
+   "sponsor": "Assistance Publique Hopitaux De Paris",
+   "sponsorType": "Hospital/Clinic/Other health care facility",
+   "phase": "Phase I and Phase II (Integrated)- First administration to humans",
+   "countries": [
+    "France"
+   ],
+   "statusCode": 5,
+   "statusLabel": "Authorised",
+   "ageGroup": "18-64 years, 65+ years",
+   "gender": "Female, Male",
+   "enrolled": "90",
+   "startDate": "2024-11-08",
+   "lastUpdated": "2026-05-11",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514567-26-00",
+   "recruitment": "closed",
+   "recruitingCountries": [],
+   "criteria": "Inclusion:\n- Age between 18 and 75 years old\n- Free, informed and written consent signed\n- Histologically confirmed glioblastoma\n- Patients previously treated with concurrent radiotherapy (at least 45 Gy) with concomitant temozolomide, before the beginning of the 6 additional monthly cycles of temozolomide. Radiation therapy must have been completed 28 to 45 days prior to the first study treatment.\n- Karnofsky Performance Status ≥ 60%\n- Phase 1 only : Patients must be human leukocyte antigen (HLA)-A2 positive\n- Phase 1 only : PTPRZ1 expression in the tumor\n- Available tumor tissue for post hoc (retrospective) assessment of TERT promoter mutations and MGMT promoter methylation status\n- Life expectancy ≥ 3 months\n- Adequate organ function laboratory values within 15 days before initiation of treatment (see table in section 6.1)\n- Women or Male of childbearing potential (WOCBP) must use contraceptive methods during and for 180 days after the last dose of temozolomide or up to 120 days after the last dose of vaccine, whichever is longer (see section 6.3). No sperm donation during the study and until 7 months after the end of the treatment period.\n- Patient affiliated to the social security scheme\n\nExclusion:\n- Known extracranial metastatic or leptomeningeal disease\n- Grade 4 astrocytoma IDH mutant\n- Steroid requirement >10 mg prednisone daily (or equivalent) at time of inclusion\n- Patients with prior malignancy active within the last 3 years\n- Patients receiving immunomodulatory or immunosuppressive therapy\n- Carmustine wafers (GliadelR) implantation during surgery\n- Phase 1 only: patient eligible and willing to be treated with Optune (TTF fields)\n- History of autoimmune disease (lupus, rheumatoid arthritis, inflammatory bowel disease...)\n- Previous treatment with bevacizumab or other Vascular Endothelial Growth Factor (VEGF) antagonists\n- Patient with any medical or psychiatric condition or disease, which would make the patient inappropriate for entry into this study\n- Uncontrolled active systemic fungal, bacterial, viral, or other infection within the previous 4 weeks or requirement for intravenous (IV) antibiotics within the last two weeks\n- Breast-feeding or pregnant women\n- Contra-indications to MRI\n- Contra-indications to investigational medicinal product and/or to auxiliary medicinal products\n- Participation to another interventional clinical trial, clinical investigation or another interventional study or being in the exclusion period at the end of a previous study\n- Patient unable to follow the procedures and constraints of the protocol\n- Patient under legal protection (protection of the court, or in curatorship or guardianship)",
+   "sites": [
+    {
+     "facility": "Assistance Publique Hopitaux De Paris",
+     "city": "Paris",
+     "country": "France"
+    },
+    {
+     "facility": "Centre Hospitalier Regional De Marseille",
+     "city": "Marseille",
+     "country": "France"
+    },
+    {
+     "facility": "CHU Besancon",
+     "city": "Besancon",
+     "country": "France"
+    },
+    {
+     "facility": "Centre De Lutte Contre Le Cancer Eugene Marquis",
+     "city": "Rennes Cedex",
+     "country": "France"
+    },
+    {
+     "facility": "Assistance Publique Hopitaux De Paris",
+     "city": "Paris Cedex 13",
+     "country": "France"
+    }
+   ],
+   "otherIds": []
   },
   {
    "register": "CTIS",
