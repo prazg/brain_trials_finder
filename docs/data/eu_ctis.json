@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-22T11:31:07+00:00",
+ "generated": "2026-12-23T11:29:21+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -2323,7 +2323,7 @@
     "Romania",
     "Spain"
    ],
-   "statusCode": 3,
+   "statusCode": 4,
    "statusLabel": "Authorised",
    "ageGroup": "18-64 years, 65+ years",
    "gender": "Female, Male",
@@ -2333,13 +2333,17 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-522818-23-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
+    "Austria",
     "Belgium",
     "Czechia",
+    "Denmark",
     "France",
+    "Germany",
     "Greece",
     "Italy",
     "Netherlands",
     "Poland",
+    "Romania",
     "Spain"
    ],
    "criteria": "Inclusion:\n- 1. Histologically or cytologically confirmed SCLC. Mixed histology and/or transformed SCLC from non-small cell lung cancer are not allowed.\n- 2. Received 1L platinum-based systemic therapy and had documented disease progression during or after the most recent systemic therapy. Prior lines of systemic therapies are defined as follows: − Prior 1L therapy should be platinum-based chemotherapy in combination with an anti-PD-(L)1 agent. o Exception: combination with an anti-PD-(L)1 agent is not required in cases where the participant is considered to be ineligible to receive an anti-PD-(L)1 agent. o Maintenance therapy with an anti-PD-(L)1 agent and/or lurbinectedin and/or tarlatamab does not count as a separate line of therapy. o Platinum-based systemic therapy for limited-stage SCLC is considered 1L systemic therapy if disease progression occurs within 6 months of completion of platinum-based chemotherapy. − 2L systemic therapy is not allowed, except for tarlatamab.\n- 3. Measurable disease according to RECIST v1.1.\n- 4. Participants with a history of treated and stable CNS metastases are eligible.\n- 5. Participants with untreated and asymptomatic CNS metastases must not require steroids and/or anti-convulsants, nor local therapy as determined by the investigator per local guidelines.\n- 6. Eastern Cooperative Oncology Group performance status of 0 or 1.\n- 7. Life expectancy of at least 3 months.\n- 8. Adequate organ and marrow function.\n- 9. Must be willing to undergo a tumor biopsy or must provide archived tumor tissue sample at Screening.\n\nExclusion:\n- 1. Received more than one line of systemic therapy, other than tarlatamab, for SCLC.\n- 2. Received any prior ADC with a topoisomerase I inhibitor payload.\n- 3. History of (non-infectious) ILD/pneumonitis that required corticosteroids, current ILD/pneumonitis of any grade, or suspected ILD/pneumonitis that cannot be ruled out by imaging at Screening.\n- 4. Clinically severe pulmonary compromise (including but not limited to baseline oxygen saturation of <90% on room air) resulting from intercurrent pulmonary illnesses including but not limited to any underlying pulmonary disorder and potential pulmonary involvement caused by any autoimmune, connective tissue, or inflammatory disorders. Participants who have prior pneumonectomy resulting in severe pulmonary compromise or who require continuous supplemental oxygen.\n- 5. Received radiotherapy within 2 weeks to non-thoracic area or within 4 weeks to the thoracic area prior to the first dose of study treatment or received >30 Gy of thoracic radiotherapy.",
@@ -6430,7 +6434,7 @@
    "gender": "Female, Male",
    "enrolled": "54",
    "startDate": "2021-10-12",
-   "lastUpdated": "2026-04-09",
+   "lastUpdated": "2026-12-22",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514068-14-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -15868,11 +15872,11 @@
    ],
    "statusCode": 5,
    "statusLabel": "Authorised",
-   "ageGroup": "0-17 years, 18-64 years",
+   "ageGroup": "18-64 years, 0-17 years",
    "gender": "Female, Male",
    "enrolled": "245",
    "startDate": "2023-04-19",
-   "lastUpdated": "2026-12-07",
+   "lastUpdated": "2026-12-22",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-510742-13-00",
    "recruitment": "closed",
    "recruitingCountries": [],
@@ -16064,66 +16068,6 @@
      "country": "Denmark"
     },
     {
-     "facility": "Charite Universitaetsmedizin Berlin KöR",
-     "city": "Berlin",
-     "country": "Germany"
-    },
-    {
-     "facility": "University Medical Center Hamburg-Eppendorf",
-     "city": "Hamburg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Frankfurt AöR",
-     "city": "Frankfurt Am Main",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Heidelberg AöR",
-     "city": "Heidelberg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaet Leipzig",
-     "city": "Leipzig",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Erlangen AöR",
-     "city": "Erlangen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Medizinische Hochschule Hannover",
-     "city": "Hanover",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Augsburg",
-     "city": "Augsburg",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Essen AöR",
-     "city": "Essen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Evangelisches Klinikum Bethel gGmbH",
-     "city": "Bielefeld",
-     "country": "Germany"
-    },
-    {
-     "facility": "Universitaetsklinikum Tuebingen AöR",
-     "city": "Tuebingen",
-     "country": "Germany"
-    },
-    {
-     "facility": "Medical Center - University Of Freiburg",
-     "city": "Freiburg Im Breisgau",
-     "country": "Germany"
-    },
-    {
      "facility": "Medical University Of Vienna",
      "city": "Vienna",
      "country": "Austria"
@@ -16147,6 +16091,66 @@
      "facility": "UZ Leuven",
      "city": "Leuven",
      "country": "Belgium"
+    },
+    {
+     "facility": "Charite Universitaetsmedizin Berlin KöR",
+     "city": "Berlin",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Essen AöR",
+     "city": "Essen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Evangelisches Klinikum Bethel gGmbH",
+     "city": "Bielefeld",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Heidelberg AöR",
+     "city": "Heidelberg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Medizinische Hochschule Hannover",
+     "city": "Hanover",
+     "country": "Germany"
+    },
+    {
+     "facility": "University Medical Center Hamburg-Eppendorf",
+     "city": "Hamburg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Erlangen AöR",
+     "city": "Erlangen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Augsburg",
+     "city": "Augsburg",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaet Leipzig",
+     "city": "Leipzig",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Frankfurt AöR",
+     "city": "Frankfurt Am Main",
+     "country": "Germany"
+    },
+    {
+     "facility": "Universitaetsklinikum Tuebingen AöR",
+     "city": "Tuebingen",
+     "country": "Germany"
+    },
+    {
+     "facility": "Medical Center - University Of Freiburg",
+     "city": "Freiburg Im Breisgau",
+     "country": "Germany"
     }
    ],
    "otherIds": [
