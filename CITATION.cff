@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Brain Cancer Trials Finder: Multi-Register Neuro-Oncology Clinical Trials Discovery and Ranking Suite"
+message: "If you use Brain Cancer Trials Finder in your neuro-oncology research or clinical trial workflows, please cite this software."
+type: software
+authors:
+  - family-names: "Ghimire"
+    given-names: "Prajwal"
+    orcid: "https://orcid.org/0000-0003-2884-956X"
+    affiliation: "The Francis Crick Institute; King's College London (KCL-BMEIS); King's College Hospital, London; NAAMII Nepal"
+version: "2.2.0"
+date-released: "2026-12-28"
+license: Apache-2.0
+repository-code: "https://github.com/prazg/brain_trials_finder"
+url: "https://prazg.github.io/brain_trials_finder/"
+keywords:
+  - neuro-oncology
+  - glioblastoma
+  - brain-cancer
+  - clinical-trials
+  - medulloblastoma
+  - meningioma
+  - open-science
+abstract: >-
+  Brain Cancer Trials Finder discovers actively recruiting neuro-oncology
+  clinical trials across public international trial registers (ClinicalTrials.gov,
+  ISRCTN, EU CTIS, and WHO ICTRP) and ranks them with transparent, explainable
+  patient-factor heuristics across web, Streamlit, and desktop interfaces.
