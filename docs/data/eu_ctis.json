@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-28T13:01:34+00:00",
+ "generated": "2026-12-29T12:27:50+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -25,7 +25,7 @@
  ],
  "failedTerms": [],
  "note": "Recruitment state is derived per member state from dated notification events (latest of start/restart versus end/halt/termination) and the recorded recruitment end date. CTIS does not publish a single recruitment field. 'uncertain' means the notifications and the trial-level status disagree.",
- "count": 163,
+ "count": 164,
  "recruitingCount": 82,
  "detailCarriedForward": 0,
  "trials": [
@@ -8293,11 +8293,11 @@
    ],
    "statusCode": 4,
    "statusLabel": "Authorised",
-   "ageGroup": "18-64 years, 0-17 years",
+   "ageGroup": "0-17 years, 18-64 years",
    "gender": "Female, Male",
    "enrolled": "894",
    "startDate": "2015-06-02",
-   "lastUpdated": "2026-11-30",
+   "lastUpdated": "2026-12-28",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-512222-28-00",
    "recruitment": "recruiting",
    "recruitingCountries": [
@@ -14600,6 +14600,37 @@
    "otherIds": [
     "NCT05135858"
    ]
+  },
+  {
+   "register": "CTIS",
+   "id": "2025-523747-35-00",
+   "title": "Dose finding and safety study on the adenovirus XVir-N-31 in patients with\nglioblastoma",
+   "conditions": "Glioblastoma",
+   "sponsor": "Goethe University Frankfurt",
+   "sponsorType": "Educational Institution",
+   "phase": "Human Pharmacology (Phase I)- First administration to humans",
+   "countries": [
+    "Germany"
+   ],
+   "statusCode": 2,
+   "statusLabel": "Authorised",
+   "ageGroup": "65+ years, 18-64 years",
+   "gender": "Female, Male",
+   "enrolled": "24",
+   "startDate": "",
+   "lastUpdated": "2026-12-28",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523747-35-00",
+   "recruitment": "not_started",
+   "recruitingCountries": [],
+   "criteria": "",
+   "sites": [
+    {
+     "facility": "Goethe University Frankfurt",
+     "city": "Frankfurt Am Main",
+     "country": "Germany"
+    }
+   ],
+   "otherIds": []
   },
   {
    "register": "CTIS",
