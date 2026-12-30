@@ -2,7 +2,7 @@
  "schema": 2,
  "source": "EU Clinical Trials Information System (CTIS)",
  "sourceUrl": "https://euclinicaltrials.eu/ctis-public/search",
- "generated": "2026-12-29T12:27:50+00:00",
+ "generated": "2026-12-30T11:52:39+00:00",
  "terms": [
   "glioblastoma",
   "glioma",
@@ -2287,6 +2287,7 @@
     "Greece",
     "Italy",
     "Netherlands",
+    "Norway",
     "Poland",
     "Romania",
     "Spain"
